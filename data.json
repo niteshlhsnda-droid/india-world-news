@@ -1,14 +1,16 @@
 {
-  "generated_at": "2026-12-19 11:54 UTC",
-  "feeds_ok": 28,
-  "feeds_failed": [],
+  "generated_at": "2026-12-19 12:24 UTC",
+  "feeds_ok": 27,
+  "feeds_failed": [
+    "India Today"
+  ],
   "feed_health": [
     {
       "feed": "Google News — India",
       "ok": true,
       "items": 104,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:16 PM IST",
+      "newest_ist": "19 Dec 2026, 05:50 PM IST",
       "error": null
     },
     {
@@ -16,7 +18,7 @@
       "ok": true,
       "items": 104,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:21 PM IST",
+      "newest_ist": "19 Dec 2026, 05:44 PM IST",
       "error": null
     },
     {
@@ -32,7 +34,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 03:40 PM IST",
+      "newest_ist": "19 Dec 2026, 04:21 PM IST",
       "error": null
     },
     {
@@ -48,7 +50,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:12 PM IST",
+      "newest_ist": "19 Dec 2026, 05:32 PM IST",
       "error": null
     },
     {
@@ -56,7 +58,7 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:23 PM IST",
+      "newest_ist": "19 Dec 2026, 05:47 PM IST",
       "error": null
     },
     {
@@ -101,18 +103,18 @@
     },
     {
       "feed": "India Today",
-      "ok": true,
-      "items": 133,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:20 PM IST",
-      "error": null
+      "newest_ist": null,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "feed": "Hindustan Times",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 04:40 PM IST",
+      "newest_ist": "19 Dec 2026, 05:19 PM IST",
       "error": null
     },
     {
@@ -128,7 +130,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:00 PM IST",
+      "newest_ist": "19 Dec 2026, 05:41 PM IST",
       "error": null
     },
     {
@@ -144,7 +146,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 02:37 PM IST",
+      "newest_ist": "19 Dec 2026, 04:54 PM IST",
       "error": null
     },
     {
@@ -184,7 +186,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:15 PM IST",
+      "newest_ist": "19 Dec 2026, 05:35 PM IST",
       "error": null
     },
     {
@@ -192,7 +194,7 @@
       "ok": true,
       "items": 22,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 01:34 PM IST",
+      "newest_ist": "19 Dec 2026, 05:25 PM IST",
       "error": null
     },
     {
@@ -208,7 +210,7 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:00 PM IST",
+      "newest_ist": "19 Dec 2026, 05:40 PM IST",
       "error": null
     },
     {
@@ -228,139 +230,257 @@
       "error": null
     }
   ],
-  "generated_at_ist": "19 Dec 2026, 05:24 PM IST",
+  "generated_at_ist": "19 Dec 2026, 05:54 PM IST",
   "story_count": 90,
   "india_count": 72,
   "world_count": 18,
   "method": "RSS (Google News + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; world stories flagged needs_india_angle",
   "stories": [
     {
-      "id": "provide-data-or-apologise-for-misleading-nation-cong-to-shah",
-      "headline": "Provide data or apologise for misleading nation: Cong to Shah on infiltrator remark - Press Trust of India",
+      "id": "wb-mine-blast-rescue-teams-reach-areas-where-20-workers-fear",
+      "headline": "WB mine blast: Rescue teams reach areas where 20 workers feared trapped; 34 of 42 bodies recovered - Press Trust of India",
       "summary": "",
       "date": "2026-12-19",
       "scope": "india",
       "topics": [
-        "india"
+        "india",
+        "sport"
       ],
       "needs_india_angle": false,
       "india_angle_in_headline": true,
       "sources": [
         {
-          "outlet": "Press Trust of India",
+          "outlet": "Reuters",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdUdSN3dNYmVkZ1RwcktILUVjS3E2VVFCV2ZXUmMwaWEtUDVZRUZlQVl2Z3lOenlqLTNZS0VYdHBja1M5NzJkbnRaYTRkcmRxWl9feWw2aXFvbDFnYUZRMjFHbVY4aENjcDc0RVJFd0FpNS1MTFV4UHl3ekhVaXVXOGFBY29VaHFfR21FQWQ1Z0k2emFHV0NscmVydHlRdUJvd1BkRmxDY0xUa2JrenRpNGZUUUVaMGJzb0I3d000cnlWREFpcEFVeA?oc=5"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/national/provide-data-or-apologise-for-misleading-nation-congress-to-shah-on-infiltrator-remark/article71834521.ece"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/provide-data-or-apologise-congress-attacks-amit-shah-over-detect-delete-deport-remark-on-sir/articleshow/136871488.cms"
-        },
-        {
-          "outlet": "The Siasat Daily",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcGlLam9UaTdyRkR2bk13dF9qdF90SjV4TndaY3VvNjNOQ25MTEQxUHlKd3RBS0JfbjZYUVdlQzJPaS1BaXNKdXl3SFdDcnpoMVd4SVRVck95SGZNdG5PNmtWSEFUWmlTdk1ndXk3NEswT2hpbG1IUkQxMW1iMjA4OW4tdlU0Uk9lOF9xVDJyZjFBNXZ6UXlfUy1Bb9IBoAFBVV95cUxOaGE4dUpUY1Zfa1lIM3dnTzZVbEgweGJpRkFNT29GcktHNUpjS3VNeW5TcE1mOTlxcmt5ZlhsaXJOakhScU1qNjNiSXR5Yi1aVGJPYTdlX19Ta2pNcndHaWctTVAxVGk1Y20tLUliMVVVblMtdEZyQ1RnZDB1YU9mbVJhbk15N1A1bmd4SjBOdmNHYUFVY1BRR0dNZTY3dGF1?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "19 Dec 2026, 05:23 PM IST",
-      "brief": "Provide data or apologise for misleading nation: Cong to Shah on infiltrator remark. Covered by 4 outlets, including Press Trust of India and The Hindu.",
-      "image": "images/provide-data-or-apologise-for-misleading-nation-cong-to-shah.jpg",
-      "image_kind": "photo",
-      "image_credit": "The Hindu"
-    },
-    {
-      "id": "delhi-court-directs-police-to-register-fir-over-sonia-gandhi",
-      "headline": "Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll inclusion before acquiring Indian citizenship",
-      "summary": "",
-      "date": "2026-12-19",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZGg4MUZnazZTd05WQS16c3FwNUNHWmxuSzdtYjlJenE4UG5yVFJJTm5ZR2tZLVNBN3ZYbmhkWDNnUTNoNmtqXzV6eE9LSm90QVNldWlXdWhIWUxLeGVjMVEzcE5TM3BxY0QxUjZ2MVJQZGVSUE03REJEejI4b2k3dzJyN194Q0V0Z2xWTVdZczBYWFZNNW9QRU4yWkMtNzRIREZkNzZrM1A2S011YTdGVUQ2MTJ6R05ob2tHc2o0NmNvSmNMWWg0YU9MWk3SAdQBQVVfeXFMT0ZHT0FsMVNRR3poUW50WXM2OUhyMnB4ckdLQWlGLWJmRlFFVGRiZGMyQVJGTTF5dDd0cWk4RkNDbUxwd052MkxVZ1UxTjdnbVI2bWMza21UOW5HSDRrQUZsSTE1SV9WR05xem1qaDdYdE9YZ1hPNVZGZTVteFc5TlQtemFITFNpUUw5M3c3Nk9LdWVKSzZackR1QXd1X2hKaGJyWDVWcVllS29SMjlhZGYtcEM1aGhJWEJmeExPal96UTJ2cXFMaTBDenE3dDAyei1lMHk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5"
         },
         {
           "outlet": "U.S. News & World Report",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY2JUc01MWjJSd2YwX1RNZE5TVTViMlZxZktYdTU3WDBRZzJiaUFfUkFtMHg2Y1RCcEl3dGNiMU9pc3JMZVl2cU5NUTZYLXh0N3RPakJhTjVMYk9tZElqOEdoUGVEeUp6X242NEVmVnppZHRXM25OU2F0cjZVaFR6bDl3bE9yNkpibUF3UGhsQ0tyejhLMEZxZk9VaUh2clNhZlpZUFNpTDNGZWlGMVVUM1JvNmpXSlJweFJPb3JNVkY4Q0NVYmdvanBpSnNybnd6cmZuU1hYYmNkLUZv?oc=5"
-        },
-        {
-          "outlet": "The Siasat Daily",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcjlZdFNFRDlMVlQzWGM2eGV0RGpxU09yZGhMc1lLOHlHeVZfaGJLMlpzcm5qWkJfSlhmeFo0VTNBaTZzZnRURTAxOGt2UDJETFpYVmc2WkZ0U0xkdGw5UU1VQlRuUlRqTHc0STJVaHJjcHFuMVlnM0Y5TWR0LTFYWkdpN01YWnJTQ3dVdDBEZkNMNmx2LS1WcjdNYUlzd9IBowFBVV95cUxQalcySTNXdm9EUmhJZTJCSTl4M21sRk9taW9wdE5OamZoSVo2ZWZPWk1aaEs5QVJCRExRS0VWLWJDOUk3dkZuQ1hCaUNibjNYWm5sQkpWaFA3Z0R4eS1sR3R3eEtSZllCU1V2bXhYcnI3MXNtLTlTN1JkLWVOTy1QRE9ReUd0QXh6X1JZMkZnSkJ2elZ1bkNibmF1aWNyYmdxdXRV?oc=5"
-        },
-        {
-          "outlet": "ANI News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZ3VHd01NN1hoVW9ybk5GOEdHbG8wOHlfeC12SXBaWk15VnpTVVYtU2YzODNwRk9xODNSd3otNVRyTWhsdXJfcm9yMDB5V3ZoNTBXNV8ybVJTYTlQNjNBNW1IbHpxWlRmUmpuQnRpODJTczJlcXExWW9xd2V5cXhaeGJNeFFwTWJfNjZ6VjktOHBza1N3Q0hfczJ2N3p0UnhwVHJsd3hvN2dkNHJISEJxUFZsdE5zdkhPeF9sS244a0xHb09CSlJzZGxOZ2RiekJ1ZzlYeU5BX0dwakY1SEg0UmFGZTdxYkU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2N5QW5aSHhUR3lCREJRUG1ORjBfdmt6MlF1TXhjWWV2RHZFcVh4Qkg4MEJWS0NJOUVpb1FMN0NxY01Sdm1hSnBGVUttc0tnbE9uenJPeEZPaVJGT0RVMjkxdDA5WW9UNVRCenNMYURkUjNSOHpjdWhIa1VuR2hJaGFHbEdsVTlBV1VGak53bVBndEEzcHl3Z2xUeFMyUGdpd2NhQ1Q2WXdlLWY1MktXMU5WUW5YNU0?oc=5"
         },
         {
           "outlet": "The Hindu",
           "type": "news",
-          "url": "https://www.thehindu.com/news/national/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-voter-roll-entry-before-citizenship/article71834588.ece"
+          "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece"
         },
         {
-          "outlet": "NDTV",
+          "outlet": "The Hindu",
           "type": "news",
-          "url": "https://www.ndtv.com/india-news/sonia-gandhi-voter-list-case-delhi-court-orders-fir-against-sonia-gandhi-in-voter-list-case-12486619#publisher=newsstand"
-        },
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://www.indiatoday.in/india/law-news/story/court-allows-fir-against-sonia-gandhi-in-voter-id-case-over-alleged-enrolment-before-indian-citizenship-3064749-2026-12-19?utm_source=rss"
+          "url": "https://www.thehindu.com/news/national/west-bengal/at-asansols-chinakuri-mine-cheap-coal-cheaper-lives/article71830863.ece"
         },
         {
           "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/blatant-attempt-to-manufacture-criminal-case-congress-slams-modi-govt-after-fir-order-against-sonia-gandhi-101797672572589.html"
+          "url": "https://www.hindustantimes.com/india-news/moments-after-asansol-mine-blast-caught-on-camera-local-recounts-chaos-people-scurrying-all-across-101797665438567.html"
         },
         {
           "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/delhi-court-orders-fir-against-sonia-gandhi-over-alleged-inclusion-in-voter-list-3-years-before-citizenship-101797669354948.html"
+          "url": "https://www.hindustantimes.com/india-news/west-bengal-asansol-coal-mine-blast-live-updates-death-tolls-rescue-operation-cm-suvendu-adhikari-families-victim-modi-101797642247278.html"
         },
         {
           "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/delhi-court-likely-to-pass-order-on-plea-seeking-criminal-action-against-sonia-gandhi-over-alleged-electoral-roll-fraud-101797649000505.html"
+          "url": "https://www.hindustantimes.com/india-news/toxic-gases-flooding-and-no-power-hamper-rescue-at-west-bengal-coal-mine-as-blast-toll-reaches-asansol-latest-news-101797588412580.html"
         },
         {
-          "outlet": "Times of India",
+          "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/fir-against-sonia-gandhi-congress-cries-political-vendetta-bjp-takes-asli-vote-chor-dig/articleshow/136873827.cms"
+          "url": "https://www.hindustantimes.com/india-news/what-is-hampering-india-s-rescue-effort-after-deadly-coal-mine-blast-101797583440789.html"
         },
         {
-          "outlet": "Times of India",
+          "outlet": "News On AIR",
           "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/trouble-for-sonia-gandhi-court-orders-fir-over-pre-citizenship-voter-registration-row/articleshow/136872445.cms"
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLWZ4ejBvZTZ0ekswWEEtcUtxbXJlT1Nkc3BvRGtxUTlEcUE3Z1RtMVVUOTAyQ2Jhbl82S19fc0pJUGdpM3hWYWhlclMtOE1YcjN6dkZOR2tsSE9PZy1tamZxSV9PX0oxakpsejNLUVUtd0Vnc1hKbl9tQmg4cF9VREF5ZEZLWERlQ3ZCaXRhTUNrV2NDWnZsVWw0Y1l1czJvcm82Vzhyek4xdXB3cTN3U1lFNFpMbGRydGlLLU1SY0htUDRFRFh0ellrOGs5RUxoN3lGTnlBbTQyMk1ubTRr?oc=5"
         },
         {
-          "outlet": "NDTV",
+          "outlet": "News On AIR",
           "type": "news",
-          "url": "https://www.ndtv.com/india-news/obviously-completely-political-in-sonia-gandhi-fir-order-congress-senses-opportunity-priyanka-rahul-see-vendetta-12487092#publisher=newsstand"
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ05xRm5sR0hHRFdIMUF4Vnc3S0t5UmVmNzZpek1CT1BFOG5jSzJOaXhpbWZxRXFRQkpYbWNDMncxNkRIMFBENUtVaGYzQ3ZYZXlKaUMtUEJibmRmazI4TWM5TDRaNFhUa3hwMVVUTGktVE4ySUEwQUVic3NGUmVSc3dkQXpJaVBFaEJXZk9DbTViYXRsT2tlbHFIOXZwWGEx?oc=5"
+        },
+        {
+          "outlet": "Reuters",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5"
+        },
+        {
+          "outlet": "Reuters",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM1RHcEk2bHdrRUYtc2RQQXYza1RnSVRxVl9KX2dteEI4YVF6Ry1yUGhTZmZ6THBhYnpKTHhMSjBfcktIOFJtMWNvMG4wX1JmQW1XMDZrdFFmVnFEakRNaXB1elU1RHI5NmhpbVZYeVFtREFSMU5aQW5fS2lzZmFhQzc1c211b2s3VFplT2pMR0RHdzQ?oc=5"
+        },
+        {
+          "outlet": "AP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDhnMjFTOFYyV3RLem9DLUxKZ2xQbHhsSW8xTS1QQ2VEMFZnU284ZWlYNE1sNGI4aWphcHlUc3g2cXlDQnNOTEgzV2VCMGtuVnFCNEhxb29tNW1lWHZVX3NFYW5nUjd6YmlnbW5Hd1BsYXZLYV8zNzM3VDVDX3A3R0RkWjJVQkRjVUZJV3VNOEowNk9pTXV6XzVqSWppdzQ0NDJ3amVB?oc=5"
+        },
+        {
+          "outlet": "AP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkZHaVZjY01pUS1Wbi13aHJ4aGRzM3FHR1VEMkY3UnJ6YTc5X0VidkZacENzZ3dDaVZ5ZU9FMUNpdUhwZTFCNzlLMTZDUlRPTW0ySU5ZemRpS0NCV3N4S08tMnF3LUhINEQ3V2V4NmNVV3ZyVW5HMWJmcHB0SXNzQVRvSUlWSWNDdVd3SnN0MmtmcTg1NHEtWWVWd2RwSEtidDRqVGRn?oc=5"
+        },
+        {
+          "outlet": "AP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0JRTl9TYjlSOUdmLXp0Nmd6N2gyVnpXcllCbndyR3RlRmVtZmhJM3lHS2VWNzlIdURlNkZQVXJWX0lPaTRMajJ5SkVyUjJGQmd1NERiQ2YzZnJFcTlhR0xFMjltTXRhNExFSEV0RFNTaUNMcnY1Z2M4eFFnSVl3OXF5MEJkYkRnR2dFaHAzVXNRRlVsRG1EN1BJQy1fQk9kRF9tdm0zNnNFZ2lORGhB?oc=5"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3dtT3dVM0FzVWVBU0ZqM2hBWHVGRFBEbW5wRXpZRE5jSFdqY3NZYjBxYTBGc3VtdnZMOTZueWpRcU0zZE00ZkdMLU05TXNaZnE4UmlHOG1jMXJvWG4yQmlmVTl6ZGZhanFRbnpWczB1WlhkeHMwZ1pKbzNRZlNBemRIV0dJUHZ4MFJxV2c2T1JaWjFNaEwzUXl3Y9IBoAFBVV95cUxOcDRKZFA5Y3BCdmVUU2ZCR29QT3EyMUR5RGhjU0gyVWVFaF80UWRzdEpBSnkySGxiRFhndkM2WHBiSWRYS2hYZ1dHeXRRUkVZZ2lyMTlUS3pGbjIxX0JRN0NlYV9QOTdBaXVIc083YndpeEJJNnVSMTAtTFNIb1gwVWhrZlo5cDRkU3NJR0RES1NMSGhNb2I2T01kaEVfWms0?oc=5"
+        },
+        {
+          "outlet": "World Socialist Web Site",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tTEwzZlNDd29GbDh4emt4WHBmU3ZJbkVVaWpUUjVUOHdVUGRONkU3MDlNMFlDM0xzUHBaSE5ObmlUYXhOejhlX2d0UXF2ZkdwOHRoZXVZbURhUDk0VVd3UE1VbkliSm9r?oc=5"
+        },
+        {
+          "outlet": "Press Trust of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZklPWlcyYWJfaEtYdXk5Nnd2VUthRVhGQlBZSkRWQloyenQ1Ul9PX1poRW85SDdPTGRja0pGM1phdUx5NHVEN19JczFLYzNGcmJfM2NXY29pajZkZldaZ1pkLUstTk1FeGgzNnVHeHRYQ0ViYVdmbTVKVVl0VGVoTmJFVHNYSHoxSVF2UHd2TEkyV2xZT1dablJVaU9hM0Q3b0hLbW9UM1kzSnBmN1lxMDVXRkIzYXgzN2dLLW5xaTVnUTVSNEhCdUNpWExJSUdPS0lB?oc=5"
+        },
+        {
+          "outlet": "Press Trust of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYWRwVHVSQzBaQnExY2FfWndKNjFQb0h2TEZEN0RGbjVFcER1bm1lbE5EdE5iWExrT0FvcnJIbHEtRnZMeVRWYjNtWlJwOFlDRHVNV0JFR0N0aXNsZzMzeV9TaEkzRUxaMFJfZ2IydDVfdzZpNTR4RUFEQ1ZEcjVIZlJCZzYxZDBQamtLODduemRkZEZ2blhCb2xZdG9uMzB1VmdVeEtTMFZmbU0zM2lqYVdZX3VHMDg?oc=5"
+        },
+        {
+          "outlet": "The Siasat Daily",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnUzSDgwVzNSODVpU1pzVmw0YXNQX2JpX0tGdzlSeS1OMmRWdVVPR3FsYWRkODB5X29JWlhSMDNkVFVWeWtLSUw4S3R5eWtDVjZFSDBUV2JHc2FyV3E0dW0tU1dBZFpPbkxPN3U3b0NEWWZLR0J4aDhrUWt4TGU2ajVTanMzR05kcy01RTVnd9IBlAFBVV95cUxNaUZtRXM1NFFpUURWRm5QbEZEUXVaSW5mdWxfRzh2b0IyZjR3djBDY2ZTVmoyTDRBUkFxOUU5WnFqUXVUck5PWkFqTjJPQmttVnd5X0x3bU5tTEFkckZYVjRmRklLek9BWDFWVDRIX2kwRUFaYkdrYnZZeHZib3cwMHVzTjFQMF8zVHN2OXhwNV94UnNH?oc=5"
+        },
+        {
+          "outlet": "Press Trust of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWZGZlpiWVY3THFMdDFIci1XVXZ0SFFWNHMxanE5bi1IaEpYVWpmbEprV2dOY0Z5WHpsNU1mNHp1NjV4NDR4aGd2Ylo3RnNwd2J0YjNQMUdzVjhLdEs5OXJqTzFzR1R0TzVoLXpqaU9EX2plNU1Vb085VWJ0ME1qZUdaRXRoRmgxbVdrWHBKVld3MDhENUtoLWF1dU5oM2xaZmwzUmZUcEpPbWxMdG9HZm13ekgzVW5PQm5YenNlTFRUcmVpWWhDTHdUQXhDdjJI?oc=5"
+        },
+        {
+          "outlet": "The Siasat Daily",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcm5tcmRTQkllelIzdm9haFJXdTRET2FtUjkxdFlCUnNHbDJ0NWNIZDdjM1F4bVRMVnJYRmE3TE1kRTE1dGhRWGQyRzJvcTBnV0c2al8tQWZoejY5SzRFbHQycWplSmEtVVJFTEkzQW1xay1KSEFfVnRHVnJWU3hVS2pLaHI4dG1DWTU4MEt5RmI4Y3lIQ0HSAZsBQVVfeXFMTXdNUUtrSnNxWHFkUjVqZXdFb1N6dFE2bDRPMW9xZi00aWFUdmtSdzVEblZJTXFfVmRvUzMtYUNya3pCd3hmU1ZaNDRxMG1aSDhwS3VxYUZlZjJMd2VXSlY3aVFkaUQtdEQ0b2NneHFNUzc2dkhiQWZHQTZESkVWRExsWkFzZEtaNlNvUkgzNFRkVlBSR21JMlFCMG8?oc=5"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-death-updates-december-18/article71834279.ece"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/india-news-live-updates-19-december-2026-delhi-mumbai-lucknow-weather-up-punjab-election-cm-kamal-yojana-up-aadhaar-11012419/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/bengal-mine-blast-deaths-rise-rescue-challenges-equipment-11011103/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/breaking-news-updates-17-december-2026-india-bengal-coal-mine-blast-delhi-fog-aqi-uttar-pradesh-poll-rally-11009293/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/india-news-updates-16-december-2026-delhi-mumbai-lucknow-rain-up-weather-breaking-news-punjab-elections-11007710/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/bengal-coal-mine-explosion-live-updates-death-toll-workes-trapped-in-paschim-bardhaman-news-suvendu-adhikari-11004644/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/bengal-mine-blast-rescue-teams-inches-closer-to-pockets-where-remaining-miners-could-be-trapped-101797656315334.html"
+        },
+        {
+          "outlet": "Press Trust of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ2FZRzVXYlhWaGdUMnhYdlZOMXlwWWplU3ZyN1JLSFo0UDFHM0FEWlJRYjJ0WVpHaUtDaWJscUVRQmJCeTNuOEp2X2lUVVMzVzNBT2N2QUM0bDRrdFFYcGd1M2lVWl90SWFzWDJBdWRveDhaTHNydEJ0S05yZ18zLVRvX3k3UEFZQ2lmazBwaERaalg5dUlObTVwWm9RUWwwa3U2a0t4b0pnMnRQQjBLWUNxbHN5N3NmdGpkTlZHY0lTSUU3QjRBdDhraVVVcGdFV3ZlTjhlcUVleG9aRjVn?oc=5"
+        },
+        {
+          "outlet": "Press Trust of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY3J2UE5zWF82UmN5LS1fc3oyNE1fV3M0Ql94VkVhd3dtVXFPY2VCenktZm5FejFYN2kwRDFFWTlKckppQVVNZUp0czZraWwyX2paU2lucGRaYVU0TW01Q1ZEdkttY2NzWVNROVM3QVdEbkJ1OTJyN2xfa2JocllkbjhmOE1JbzhSaWE4N1pFOTdaQkc5c0NXcHFqT1lCRDZMdXV6eE1qRmdmSUphcjFvVlU5bWNWZ2pMX3VMb2otT0xqQWFRRG0xMGJjOEdhUnFQcE5wdE83Z01kdw?oc=5"
         }
       ],
-      "source_count": 8,
+      "source_count": 11,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "19 Dec 2026, 05:23 PM IST",
-      "brief": "Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll inclusion before acquiring Indian citizenship. Covered by 8 outlets, including NDTV and U.S. News & World Report.",
+      "published_at_ist": "19 Dec 2026, 05:45 PM IST",
+      "brief": "WB mine blast: Rescue teams reach areas where 20 workers feared trapped; 34 of 42 bodies recovered. Covered by 11 outlets, including Reuters and U.S. News & World Report.",
+      "image": "images/wb-mine-blast-rescue-teams-reach-areas-where-20-workers-fear.jpg",
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
+    },
+    {
+      "id": "ex-dsp-s-son-found-dead-under-mysterious-circumstances-at-co",
+      "headline": "Ex-DSP’s son found dead under mysterious circumstances at Congress MP Tariq Anwar’s Patna guest house",
+      "summary": "",
+      "date": "2026-12-19",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/retired-police-officer-son-found-dead-at-congress-mp-tariq-anwar-guest-house-in-patna-bihar-11012886/"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/ex-dsps-son-found-dead-under-mysterious-circumstances-at-congress-mp-tariq-anwars-patna-guest-house/articleshow/136876064.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 05:41 PM IST",
+      "brief": "Ex-DSP’s son found dead under mysterious circumstances at Congress MP Tariq Anwar’s Patna guest house. Covered by The Indian Express and Times of India.",
+      "image_credit": "The Indian Express",
+      "image": "images/ex-dsp-s-son-found-dead-under-mysterious-circumstances-at-co.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "four-jem-associates-held-in-j-k-s-pulwama-ak-rifles-four-chi",
+      "headline": "Four JeM ‘associates’ held in J&K's Pulwama; AK rifles, four ‘Chinese’ hand grenades recovered",
+      "summary": "",
+      "date": "2026-12-19",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/four-jem-associates-held-in-jks-pulwama-ak-rifles-four-chinese-hand-grenades-recovered/article71834909.ece"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/we-will-hunt-you-4-jem-associates-arrested-in-pulwama-arms-grenades-recovered/articleshow/136875897.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 05:31 PM IST",
+      "brief": "Four JeM ‘associates’ held in J&K's Pulwama; AK rifles, four ‘Chinese’ hand grenades recovered. Covered by The Hindu and Times of India.",
       "image_credit": "The Hindu",
-      "image": "images/delhi-court-directs-police-to-register-fir-over-sonia-gandhi.jpg",
+      "image": "images/four-jem-associates-held-in-j-k-s-pulwama-ak-rifles-four-chi.jpg",
       "image_kind": "photo"
     },
     {
@@ -376,74 +496,29 @@
       "india_angle_in_headline": false,
       "sources": [
         {
-          "outlet": "Al Jazeera",
+          "outlet": "PM India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcXdKN1dkcTJnYUw0eDhjVjFCS1NBQmNDV0ZnV1E0d1l2SlpCRkZFM1QybHRFcWVFeUpjQm50aTNOVVdWOHE2bUxfLVk5MU1TSEZxSU9wNkNaMlZhU3B2RFlwdHJISjdUQktGUktpaTJnSEdvQTdaNFZkdmtiNEhNbW4waWFrZzJvV1g2VlpxTnhCX211TTdHUkllNndmb3pfLVhQLVMzVklGTTTSAbABQVVfeXFMTkdnaDhCV2NyWnkxZWl4NVVnbkxfMThNbDQyV0RrcGFOaUtydzRMSWZwYW9lSGo3clN0VFE2QkxkNmFkTG1kN28xX2tBNG1oSm1yazl1WWIzTFVXXzJ0aUt0QktON09Ta3J2MVdtWEFxSVY0b1M5Y3Vhd3g3UjdWWm1SMk5NTnhycWFzQmZ3bXpfSHk5cE9yY2NnLW01NV9WSWxYQWpGUXNtMl83MVh1V3k?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYi1RZl9tbUpKcWhid1hkclNqQ18zZzhIZkoyUE1VQ2MzaUoxNjNYVG02TzcyS0d6QUtpX2gyZ2Z4MHQ4RS1qQWo2N0N5QU5pdWhlSWdmZHcxdUp0ZVRDNTZWU2FTWGR2MkZGak01SGtpTXFiU2NyR0VXNk85N0lRVWJJaDVBQzBIUlhzam5oSTBPMmlUMTVZV1VyZ2FmaldMTjVSR3I5aHhfaV9OVUZkMWZNOTJibzBJakgxUERRdWw3ZGpDNURWek85eVlYMkhTNmp2TFRqQnd3d1k?oc=5"
         },
         {
-          "outlet": "Reuters",
+          "outlet": "Awaz The Voice",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc?oc=5"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/india-eu-european-union-free-trade-agreement-signing-brussels-narendra-modi-2-billion-market-11006264/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/india-us-trade-deal-signed-narendra-modi-donald-trump-11005811/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/india-canada-conclude-48-billion-cepa-trade-pact-modi-mark-carney-ottawa-11003392/"
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlg2ajR6RGw1OFYxSGRqd1JvLWliZ0luMmxhYmk3SURRdTJUS0M1TmJPWi1UQWUwZGcwLUlVNjY2V1pHN0hoempuaGluY3BTOE1VdmZNcHItMVFqYVhZNV95NlhSYnBpVkdQNnNvRnlNdjQyX3JjZTQweng1ZVc3Yk8yVE1fUVY4V21ReEI3bmFyNkI4SFMzSmZWUjVZZHJqdEJuejg2OHZCUQ?oc=5"
         },
         {
           "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/canada-to-invest-250-billion-in-india-over-15-years-under-trade-pact-says-piyush-goyal-101797611308724.html"
+          "url": "https://www.hindustantimes.com/india-news/pm-modi-speaks-to-new-israel-pm-gadi-eisenkot-congratulates-him-on-taking-charge-101797599282461.html"
         },
         {
-          "outlet": "Hindustan Times",
+          "outlet": "Times of India",
           "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/piyush-goyal-says-india-s-trade-pacts-with-us-eu-canada-will-benefit-labour-intensive-sectors-101797583348788.html"
-        },
-        {
-          "outlet": "Press Information Bureau",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNMjJWUHA0SGJydXdSdUhfdFRrOEZEQ3prYkR4QndqQTBfR19qSTJrSG8ycVctZThxRE5PenlQb2g5OWk1WXpiTmw2SUxvNTFDUzgzbU5PNkFsQ0ZIMDNkREpYZFFLdTlwODByaUpURHYxbHR1X0U4bzFRTlI1QQ?oc=5"
+          "url": "https://timesofindia.indiatimes.com/india/deep-affection-for-india-pm-modi-congratulates-dominica-pm-skerrit-on-re-election/articleshow/136874583.cms"
         },
         {
           "outlet": "Press Information Bureau",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKSTFiRC0xX1NZbTJOWUhoNW9aTWppaEVHbGlNUmhPbF85d2F1MV84dlJSVDdjczFzZ0UwWldyVDhFOWVIcGYxemE0WGs3ZlFJQlJ3LU4wZ1NuejdCSWZvRXMxZWJIbzg2aFVTbUVnQ2RueTUxS2hNb2xPbkdVQQ?oc=5"
-        },
-        {
-          "outlet": "Press Information Bureau",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHVkpINUh3VjFJbkxyUTV1dHRxYml3NV90dUtUbG41ZEw1ZVdWUHhTTUpNZzNPTFNBc1VBbHU3TEdGdi1yZ2NTQ1V2WTMtWWFGTkFLLXdkU0s0cVp2V0xIOGRqT0prd3JTcWExaU9kV05MLVE?oc=5"
-        },
-        {
-          "outlet": "Press Information Bureau",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdGZqaVg2cjN6c1I4N0Z0c2V2TFBLV2s3ZndIQzVBRzRJZ1JLOUdnSXNxOVlYMWZNcC1IWjFra254cUdhclFYTnZoRTZZZFZfdmJnV0lIb3dmS0FqNlNhS2hYakZKQS1UU29lbTVCN0txMHBYTTlZdXo5bFZGaEg5TFI3cFhnRElHQlZjdThJNWIzbW9ZcG85UUlqU3dnc3Y4bGRRS2RB?oc=5"
-        },
-        {
-          "outlet": "Press Information Bureau",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TVWVhWFg4VjhtUGxOdTJpeFVJNzU5cjhlMngxOHZ4clpaTzBjOHZ6ZmFYUUJSZEVqbTdzX1FmZHJCSm9VTVp5S19sSVd4Rk1YRTlSbkdCQlhtQ1J3NjA0VG1zdWtaQldsQkRF?oc=5"
-        },
-        {
-          "outlet": "Press Information Bureau",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sR3JxTFQzdUc0NmRoTEM5bFo1ZmstRUZFZmM2c2M4VnZkaGxmWm80c1BZaHYxbTZwTXJSTFQ1MEx5S1p0b0lMbGdldHlqNnpOT0hPYktuS2g1Rl9uT3NxNFB1UlRiUVliWng0N25lbGp4Y1FfdzhR?oc=5"
-        },
-        {
-          "outlet": "Press Information Bureau",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUpBVERDVXNWNTZKMW5PVzZRLVVhblVhSnRkMXZsRmdGTjhGVTkweG5ZTGNjVVB4ZlpNNUpQVTA1MDhWZG9QYUFGNTM1U2lWVVJXVzFWbm9vdnlfeU9SdGtDVVltNkxmVGxTd21BZm5yNW1YNDFoeS1iU0QzdzhjdmJNeHB4TFk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45QUc1ekl2cXZnbjZOQWZndDRPX1NvSHB0ZlVVUXF1MGt0QzFybGg0WTlucmdIRE9lQTFaZVBYaW9kMzR5RVJGZG1sYjhTLWVFQUNyMzE5eHltSnJlSEUwNHdSSnZrWnk0bTg0?oc=5"
         },
         {
           "outlet": "Press Information Bureau",
@@ -473,6 +548,11 @@
         {
           "outlet": "Press Information Bureau",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuUDZ0ZXdUZlFtMmZXSU9JSVpEd3VzS0N0S256OGNGampDd0VCeEhYV29RVXdCY1NEOXp3YUJsNjdYTUZndUhyRnpXaXhvTWVIZldmWFJfMDQwaWQyMkgxVE1wUGZtTVZaOEJVYzU2eFNOYTNhOXFN?oc=5"
+        },
+        {
+          "outlet": "Press Information Bureau",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fWjQ1X2JLMFp4SFduVGltdHdwZnNkcE1NSmVuNU1qT3ZSdDJuNlBrTEl4OTJvOWRjdzRUSGF6SGw5TTdISV83WWt5QndvQUV2NVFGdFB6MUxRZUVyUk5tb0Y1WWVQR19wMlZB?oc=5"
         },
         {
@@ -483,22 +563,22 @@
         {
           "outlet": "Press Information Bureau",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBucTZUWXZWY2hubDFJWW02elZ0bzkwc3hxTUZ5Nm1adDJDRHV4VTJyUy1NWGxLRGdVMTIwRjY0OE9sUmIweXBwV2pwMG5Jd0JrcHQ1OF9wRnZsTndRWlEzRXpTSDFBT0xkdHktaDJlaGgyWUpmRGtTRA?oc=5"
+        },
+        {
+          "outlet": "Press Information Bureau",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zN3J1enRORG56SHV2ZUY2aWZjLTBZLS1pQ0JCTWppVU9JVlMwemV4dlZKUmZmM2J2dzRaR01JaEIxQXQ0VTlYUVc0YWhMVU11UzZ1Nkl3SjFMYzk1MDk2TERTdw?oc=5"
         },
         {
           "outlet": "Press Information Bureau",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zNG1oV0FDSlJScU1zVGRVaVhnMEZ4TXpzczVmNFJYYVJuR2lTeWZDb214U3pnNjFFdDJoczc4RFZyVnJQZzJmREVKY3BQWERLR0Y5dk9DLUxxOG9vMDJNN2gxWGk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdEFqRjcxUW5BeDRnUUNGTXZGc0ZTQVdDTDJYdDNvUG5xM01mTjlQWWtjUjBwd0hLMFN2WGNtNGJUcHdubnk4VGU0emk0YWpMUFYxdlFRWWRDWEdJcTRTM1pINzd6c29yQVNKaFNwYUtZWW1NOGdXR3VQS2xjNDFBcnZJUFlIcUxueUNEdTJkeVZrZ2I4VDdmSUQxbGdycTFNVHc?oc=5"
         },
         {
           "outlet": "Press Information Bureau",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOUllVdTc1TUZtX3ZNZ01kWWpadG5kVXY4bmszdENYQVNVWDRMWnpIN1VzMUFxdXlpWTBHb3BXMS1TaVdXTkNaUWtKOThzOTJXQTI0b3F6MS14VFptSGJrbXZDYjZQa1FUYVU3VnFlemN5LXgxRUhFRE9uQnE5SHFFRWo4VDJHV0xDZGFXOXZHOE1TQ0dqNkNDVGdUM0xiTDFOM1B2NDBmZDRkSkpabDBNLVQxY0twU1NGZlYwaUx2TGFWX05CSF9pcGRvSW1nRUFTYVlnSThUNnVabUYwWVF5OEo5SHlnZVlXYVFVUl9KN2JvdzJoVkh3T21wTk8weGM1SEE5S3QtMEJrYUc5R21UVFk0RkFGOWNjNmZZdVUxbGxENUh5cmNCd1ZPU25aaXJhNnBfZEFGTTc5WjVyS1JHYXR0YzEtamYwc3JweW9hY3hsZll3al9IZl81ZkdGMElZVmwtWnJvd2taWE5iQmhGNjB1QjR2aTd6cU1nVw?oc=5"
-        },
-        {
-          "outlet": "Press Information Bureau",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYUVF2UGp0WDh4WVRkZ1BfQll3R2duM1RFN2gzaklkeFVUcnd0eEVCWjJxczV3ZndWekl1em1vOHBaUTVIa1hFbC14Skw4ZHNkZ0RnUEVIQVZ2NkVPVklvdkVHTUljVjJYcHFn?oc=5"
         },
         {
           "outlet": "Press Information Bureau",
@@ -524,11 +604,6 @@
           "outlet": "Press Information Bureau",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPUk5aNjdJVTMwQmNuTHB6X3JzQlpBZ1dFOGhBVnpUTTlDZUxneThmZWt0N2w5Y2JKOEVMSllmVWhMdVJuTmE2cVhiZHgwdFZRX0JiWWVSTVd6b1F6UmZ0Yng0MkpvbWZoTHhJMVhmWG9WdkhGdGl4VjMyX3ozZlZCOER1U09RT00yS3NMZXlnMzJvdHY1ZGpzWV9mWWtTUGV0enEtN0lSbmJfb0s3MnNYYWV4NjFwZ1MyWG4zbVF2dkw2WW5PaGpmRnIxRGxUOGswSGhrM3lLUFF1T1ZhaGZfcFpYRDB5Rk05RE1EeHNIX0hJSU5Wd3VNWUhhSGtQZlVMYUFCMlhVb05uejdyei1vbVU4TGZoeU1qLW9ZWDAyNTJ3b1BxTXZrTFBpNlJYX0xZRzZ3X1JOMEYyMUR2d1VNM3pXNDVQdFJsSHZYTTRkM1YwYkxyMWhXX19XTXdIU1I3em9uSGp5c1N5RnB6bnZYOFFWdEFNYmhwaFZSSg?oc=5"
-        },
-        {
-          "outlet": "Press Information Bureau",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93TF9Ud3ZfYTBPQ0Njd0lzWGRkOUhSb0J1ZVlNREwtVzZHM29lVHNBckVTNkhWTE9tQmMzY1RXZk9Hd19aeUNKX1dkUlg2V29NN29OOWVRTkZkOTVucWJHOXluUXBPVXNObG1B?oc=5"
         },
         {
           "outlet": "Press Information Bureau",
@@ -623,32 +698,17 @@
         {
           "outlet": "Press Information Bureau",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNanFJaGtRNlRsOExKVEtweHg2dEJQbktIaWhPWXlFcVhjODdFWnlNaXI5NnotZUl5clhaa0k2UWw2UHFzUk1OTGVQQjdMcmRFU0VJalo5OG5TY19iWGF3TEJ0ZS02cV92UUJIYmNDZGV3b0oxVDhGcFBLMFF3V1d3V0xJQ1UzakRZYy1JQ3ktM2dxR0JESW10Z3poWjFWbm8?oc=5"
+        },
+        {
+          "outlet": "Press Information Bureau",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RWmxoNklLc2tHRi1MUUZHbU9NZlc2eEJyRU42Vm1icFhBcVJXQ1RGYVlWVjFuU0ZzbXp3M3g0V1FUSk9XU29SRm1iYjBlMGs0WGJJWEt5ZW1lRlJGeHF3TTBJVHc4eUN4WDM4?oc=5"
         },
         {
           "outlet": "Press Information Bureau",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPQ2FFSGgyeU5ON1lZSFNQazJ3RFVySG43dmFmc3QwVWUxTGxYV0I2cEFYemRnMjBYN0VwZDhaTWd6aTRPN19SX1NmVHNwNGxQYURfbE80YW1iczRIbUVCY2hDVXNmQ1FEU3NJ?oc=5"
-        },
-        {
-          "outlet": "Press Information Bureau",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LNnNlSl9yZGdpLVZjcGdPaEJSWHZaYndxcUUtZ3VxaU4tX0Y5eklZWFctYnBjLWxNZG96REhCLUprbVg4MGZSZUlEZUM4WU9qdUtCTWtFNlJvVFhuQWV5UVg1VWxkN2Ftc1Vn?oc=5"
-        },
-        {
-          "outlet": "Press Information Bureau",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fckd0clBWdWRFS205SXBWTWVNaHFINWlya1dGU3lFRnlvOTZ1aWZwNEE2akQ2UkpMM19WQXZsMjhZUGFJNWptV0RnQndhTEk0WS14blluUXFJYVpvRmZxSkdQZW80TU95NWRCUw?oc=5"
-        },
-        {
-          "outlet": "Press Information Bureau",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHZzk3a3J2TmE1UTdwMTF6c19KMlBGUnVqcjEzRUI1MUZaNll6YmdxRHVZbTVNQU4wcTh4djV1NUNSNzdiZ1RHRklzeUpqeDJRalVPMFhIOWZHdWZkXzdwU24wVldWRlVWY1VB?oc=5"
-        },
-        {
-          "outlet": "Ministry of External Affairs",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNnhnbmxMaE5nejliVTFIWWhya0pqdDRGeHBIMlQ4TUExaVB4Q252b2p3OG9iejl6Z0NpTzBWU2NHMUp5QUJuZEN3RC1xcVRlZjV1UzNTYlA0T3IxbkNFaTUxQnVDTmRpNlpKYVNmYUZENE5aMDQyY3UxUmtMTFBhOUc1VlNHdHFtcnlzZUxRakhiUVZPSGxOcjNyU1AxZ2VuY0hfUG9oZVFBUHk0eW01T1A2elM5N2p6V2h3NDloRVlTRUltSnhYdi1PVnhvQTJjMU5kdVE4OWcwX05mbTFJWlI0bjBncU5FTnIya0c1ZlFFa0VPdnV3?oc=5"
         },
         {
           "outlet": "Ministry of External Affairs",
@@ -669,11 +729,6 @@
           "outlet": "Ministry of External Affairs",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZzRBa2JSeGNRa1JIR3RKdlZ4ZjBHZHlFTU1sejlRNmp2bENWdjJqNUQ4TngyYllEWXgzdlJHSkNZb2FWcTlCLWpEM1BRblJ2ZGVhSUNMU3JoTDBSQUNxZnlpMWd2a1g2U3RGaGRNZFM1T3pHb2FjNWlCcjVtdGZpbzctRDEtdmFFaGtPWWN5WTZLT1RsQUdIRERid3lDVF91ZXdiVUxuRUxyV0VKUW9SX3FSLS1Gb256enBGWFVQbExVYUJIYy16RHdaUDQzcFVBaGRvZmRnSVpxSUYyc2dWVW1n?oc=5"
-        },
-        {
-          "outlet": "Ministry of External Affairs",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQVi1IQm1VRkdNSFdLSzJta1poclRiQTZkS3d1RDNWY1c0U1MyT2l4M2xQZFVxbVRncVFDeUtpMU9TajRJaktPV05ZRTRYX3E3bEhFVGVSeERtNjc3azFHV011U0pOejNIN1kzSzNNRHlxVFR2cUdDeExRNkdlazNGdTlsMXhESEg0cU1XM0NfZDdrSVEzT1R6MENVa2wwMzBJSHRtRy1xVDU5azRNckM5U0JZVXFmcUtKS1lJa0Z5V0ZTTUxtc2tzSmJHRUNZMS02TF9OeVctWEpTLWxTdFB1TFMzdzh1TkhpbzVzclZTUG1sUlpwdjBYdXFZdFpDWm1iRnhtSDd0QmNRZFZ0VEdSQkV0QmMzcUxBZGNDaHBKYktjWTN2aXoxTTZKUEJQNVp2RUE3NnRydExYaWRu?oc=5"
         },
         {
           "outlet": "Ministry of External Affairs",
@@ -803,6 +858,11 @@
         {
           "outlet": "Ministry of External Affairs",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jUDhod282UUlzbnI4WVRpb2JzRHZZZ0lOa3o1QWFsWXRxQnMybzJpM1RfRnpKM0Q1aWRDdE1mdVgxeUx3QkxkWnI1M3NweTFwOEJwOGMzT1lHYk9xekpZVl9ZYW9Ucms?oc=5"
+        },
+        {
+          "outlet": "Ministry of External Affairs",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTFpLYUJlUmZXdGc1TFVJNmV3TzMzMG9MSkR2dW1yc2lSaW5JZHhpZXVkWkpGSVZmbTlzWVRjSVBqc3g2WWk1cDBVc3FJN19tWnIwSk5TdkVPXzRSYTE0VVBIUl9DSGViRkhsNEtrM3U3WHpiNkNPZ0NCYzJtdXlfMVNjeEtyZVBBOXZsSFNiSGJhZnplUWlzNGVTS0owY2lkNF80YXpEN3NXS1pmR0ZxOUE3YTliRmVabzEta01kVEh4TkVIMkE?oc=5"
         },
         {
@@ -819,6 +879,11 @@
           "outlet": "Ministry of External Affairs",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54WlRMSU1ySVBOd1RJMVc4S2dvbVVLckRrUVdBeVZsU280aXgyVjE5T1ZDWmhOUjVBaUdsVndyeTVpakwxb1dENlFlbFp0RHJjb1FCVVQ4V3B6TXdJblc4eFZyNVBkRFRq?oc=5"
+        },
+        {
+          "outlet": "Ministry of External Affairs",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSVhZTExObi1ZZHdHT2pUdkNxR1ptc3hYSGo0d1hGc0Zzek5YQk5XRW9HdUVKa2JVb3pSWl95N0lhdzhTZlZJSVROcDBGYlpPUW5NZzhVQWhrSExJbmhoZzJmTHppYmk4NndtVUhRRlJ3VjNLaGg2elE4WVBZcVVCTnB6ZzVDOFNOS19nWWgwNVJ5REtpZDg5TktBbXZRU3pyVnFYRnBRWDVQdUhKOVVWaDZQaXFsMUUyTGxxQVpENUw4elhlZFBLTndUZW5RWDNHM0c1Q1dDNWpiQzRxQWpMN2NBLU1kc19JdUJRVk85T2l1azMxUjNGdUR4NEFRUzBGQVk4WDI2S0RxWEVMUi1hbW9ubzFpRVEyUHF3?oc=5"
         },
         {
           "outlet": "Ministry of External Affairs",
@@ -951,26 +1016,6 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTG92RjAtZXVrMUR0YjBKY2pDeDFjNHN6WVl2OVpoOUhsZTZXRWo2a3hYWHJnVk0tU3QwdHJWbklQb2tNWE5VY3dBX0h3NDU0TC0zWG1IVmN5OE1QZlFWYmt6VlRleVZqQWY2WmQzQjJ0bHI0UmtIcDFCRFdDRDZoQVhieFV1Nmc?oc=5"
         },
         {
-          "outlet": "Ministry of External Affairs",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbHRqRElGenFIb3FzYmNmTGgwMDdNZDF6X3RXWS1ITVZHeW5GNzN4RjBvYWxRaV9UR05VdlQyWG5KSkllb2pxZ0NDOTBMdy1ZNWQwbnRXZjFoaXJOMl9UZkVHVTlpSW16WUx6WWVoS3JfOUJZMk9CTEdMM2o5NXgwam5nNzFJSjE2M2JHS0tVczFjTHRzRl9EdTVSdXFSdi1vel9XT20tS19sd21BRnlOSldjTUJpZHM2X3ZuaTR2cmpVVlc1OHd2ckhWYjk?oc=5"
-        },
-        {
-          "outlet": "News On AIR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbEUwc3hKMndiZnlMSk40V3VwZ3I4b1gwV29hbDVueTQxUFk5TzdKOU1KQkZNUjhTTzdsMXc4YmpoSWRScnNOa2I1TlhwMnpNVzMzUTJsQWhxT09sQ3MzVzV3YXQwa0cySm5FdGRtcDhfNzgzRDRHSExqYnlJMG9EQlJGMTJleDFUS0lJdE4yTk1GYklxMXBYQmVyZU1Zd3BCX0IzZTAwTXh4bG14b1hVbzlkdG5qWkMzV2dNZkRFY1JQa0E?oc=5"
-        },
-        {
-          "outlet": "DD News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObXdSSV9EanF3dUFsQjlLdnFpb193dktyYkVrUGNBOFE1dVZkOGNYQmhSWVNDSHVnSEQ5TVR6V0otWTNWVUFHVktUVndVY3Y0RXFNdnU3WmQ3bjBTTzVoUTFBZ2Zfa2k2U1gyd3M1TU1iZWlKc3ZKWkRkQk1vaFJYT3ktUGVsRVZsUU1pejVzYmdhUDQxOVRTT3h1N3BsSUlSUUNkOUd3bURtSzBKX1k4Zy13OUtwSVZVbl9PSA?oc=5"
-        },
-        {
-          "outlet": "Reuters",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG9SX1lYVE56T0lFU3U2VWRUSWJfLUVsVXBGUThCTTNLVGtuS294S0FQQU4yNEZ0clhFVkZxRXdqbkVKdEVYckI4U3FzSGpicms5WnlJbW9xM1k1bTgwRll0Qi1NWlpXM0t3a29HWUxYUGVzMVg3cl9MSjBJeUk3aHhHNnZ2bnpHaHBFV3l6SHJORVVYUjhFalYtRGF1MEpaT3E5MFZQSGdCVFlqZUE?oc=5"
-        },
-        {
           "outlet": "Council, European Union",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLU54SDVYdS1QWWl4ZWxkX3JSZndheUZob0MwcTd3NUFIcmVCcHhTbHNrMXhhTXE1OENjdkpSeWZsdFBSeGh0cjQ4dWdEYUJlM1RfOEhjakN2ZlU0dXA3VnFNVHlkLWlxU212OVY3ZW1KeEdMLVRHNjZKRUI1RXpHQ3FJMmM1MlJlY3B2Y05RTDA2ZDVGdzFMWUJ1LTRmWHdIWUJpcUVBZzM4N0R0ZFA0aHpLSFI5aFNYSUFqY1dQdUhnMEtk?oc=5"
@@ -984,16 +1029,6 @@
           "outlet": "Press Information Bureau",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mQXZTQTRLR1VmM1pCMklPNjZEeG9pdmhMeDRJN3Mzd1BvQldRMENSLXhDNEh3d0JUVkJlMGtBc0lvYlF5dExiVFFUR0Foc1lNajI0QldlN09YMzhjQ1hneXdqQmE2Uk5NQ0JnSHRDcWRPb05IRDFzOWNn?oc=5"
-        },
-        {
-          "outlet": "News On AIR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclhENFhhbFZLdXIwYXg4dUNFOUFtYWYyZExIUXdjWTYxUkNsVkFsbnBCQ3lYS2xCNW81Y01zMDNvWEs1VHV2YlQ1ZUZ0SmkzU2kzLTl6MzljeWRIMUNSUUxmN1dDdllCejA1SWNydWQyTmJXZFUtS1FlNmNuRWFUYnhNakdieHVKLU85NFNkM1pHdw?oc=5"
-        },
-        {
-          "outlet": "News On AIR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU0Zndk15Mk1CZXhhS2hQeHNuaGJWdkFHMzdVSkNKUkNiMm5JX0FISjlqVGtMWXhFdjljMnQ0RWRDZzlUeWo3UW5vSHZnYkx5WmpOLTdUU1BZNXVxZkd0VEp1RmpGazhsR0dQVXdMSC1RcHNxZFVkSWMxWXJNUEdBTlBNcHJ0c0EwcGhhVDZwbkM3QQ?oc=5"
         },
         {
           "outlet": "Press Information Bureau",
@@ -1016,16 +1051,6 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wRHlvNHRZQWxBNm51b3NFTmlUbG1tUE5Zbmx2ck9rallpZXNITC1JUmxCSmgtN0JGVXRnSE43ZHN5MFQ2Yk4ybW1FTzY1eGJMMUk3X2xOdWtkN2hn0gFiQVVfeXFMUE53TUEtWWN4Q1lzVXpZN240NVVKM3E5NjdKaHZlTFNITHc1T1hnNWhPWk1qbGZ5dTdQVlc3eFlxYktmVTVndXRmRThqeVltZXRDaWdPUGdxSVBOYk5BdHpHUVE?oc=5"
         },
         {
-          "outlet": "Drishti IAS",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamRoY28xZC1EdlVkTkx0Qm8xQVlNUTU2emJYLURzNkY3R3Q3R1hqank2U190cm5fNEhJWFJ5aHJNNzU2NG00TEZSNDIyQmpESFpITjh6enlQTVVRZkctbzUweFo3N25QTUFXRTBXbkdlZEM4Y3BZUVBJVEZaR2FQZTl0QVJqclNBcG1fb0hkTEJJamF4OHBxSG1KWFpGYm1vZkVtUDRJVTQyQlRKLUE?oc=5"
-        },
-        {
-          "outlet": "ANI News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV2ktNlJZb0c1VUl6NHN1b09aQ016dWRQRHFpMmg3bVlvbjBIendJbmhSZlgtOXZwM2hmelBjOGhfVjBNcWpFRnR6UmFWOFdnbGdxZmgtZEVvdWd6TUpZMDBpNjl6QkU0cm5xVk9wVXI4OWNqZjNwQ0ZyLXVjT0t6VTQydlR5ZWcxOW1jTVZJcVZ2V1FyZEJ4VkFmZTg4LW1MdGs4cXpnbUdnR21RVmtNZ1VtTkh0QjZyS1phZ3BPNEJtejNhUUNFQkx5dUZ0dHBZRXFZbGZORHprRkt6cTI0?oc=5"
-        },
-        {
           "outlet": "Press Information Bureau",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkF2aDlqRW5kQlZBeDNYYVRnX0g4bDVwb002YnFhQ2xlaWFPRUwzUC1MMnZYbHk5MTdIWmpIQWJ3aDdvTTZlSzJlSmNYdWgweFN1SDViMW0xUXdKQUFGcENrcEhSOXBQVWN6d3VMTXc4TjJjM1BDR0U2U29qYS1RWldoSFBWdE0wRVE?oc=5"
@@ -1036,39 +1061,19 @@
           "url": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece"
         },
         {
-          "outlet": "The Indian Express",
+          "outlet": "The Hindu",
           "type": "news",
-          "url": "https://indianexpress.com/article/india/india-us-navies-sign-pact-for-submarine-rescue-assistance-11012135/"
+          "url": "https://www.thehindu.com/news/national/modi-new-israel-pm-talk-over-phone-both-reaffirm-further-strengthening-ties/article71831460.ece"
         },
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/india/modi-mark-carney-finalise-cepa-ottawa-india-canada-trade-target-48-billion-usd-11003501/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/world/india-canada-trade-deal-conclude-cepa-tariff-cut-95-percent-modi-carney-11003403/"
-        },
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://www.indiatoday.in/diu/story/india-eu-trade-deal-tariff-cuts-carbon-tax-indian-steel-3062305-2026-12-16?utm_source=rss"
-        },
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://www.indiatoday.in/diu/story/india-us-trade-deal-17-percent-tariff-500-billion-purchases-farm-access-3061762-2026-12-15?utm_source=rss"
+          "url": "https://indianexpress.com/article/india/narendra-modi-gadi-eisenkot-phone-call-india-israel-ties-11011903/"
         },
         {
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/india-news/uidai-deactivates-over-3-crore-aadhar-numbers-linked-to-deceased-individuals-to-curb-identity-fraud-101797654669759.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/india-us-sign-memorandum-of-arrangement-for-mutual-submarine-rescue-support-cooperation-101797584542923.html"
         },
         {
           "outlet": "Press Information Bureau",
@@ -1088,7 +1093,27 @@
         {
           "outlet": "Press Information Bureau",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNMjJWUHA0SGJydXdSdUhfdFRrOEZEQ3prYkR4QndqQTBfR19qSTJrSG8ycVctZThxRE5PenlQb2g5OWk1WXpiTmw2SUxvNTFDUzgzbU5PNkFsQ0ZIMDNkREpYZFFLdTlwODByaUpURHYxbHR1X0U4bzFRTlI1QQ?oc=5"
+        },
+        {
+          "outlet": "Press Information Bureau",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKSTFiRC0xX1NZbTJOWUhoNW9aTWppaEVHbGlNUmhPbF85d2F1MV84dlJSVDdjczFzZ0UwWldyVDhFOWVIcGYxemE0WGs3ZlFJQlJ3LU4wZ1NuejdCSWZvRXMxZWJIbzg2aFVTbUVnQ2RueTUxS2hNb2xPbkdVQQ?oc=5"
+        },
+        {
+          "outlet": "Press Information Bureau",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHVkpINUh3VjFJbkxyUTV1dHRxYml3NV90dUtUbG41ZEw1ZVdWUHhTTUpNZzNPTFNBc1VBbHU3TEdGdi1yZ2NTQ1V2WTMtWWFGTkFLLXdkU0s0cVp2V0xIOGRqT0prd3JTcWExaU9kV05MLVE?oc=5"
+        },
+        {
+          "outlet": "Press Information Bureau",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ua01HUTZlS1RhS1pCVGZ0VzVjM2NGOG9MRTI0MWZZQjNnVl83eC13RmFncG0zenREQTEtekJMSi1CelAzTXplaG5iTVdjNVJiX1k4aUlqS3A1ZGFpT3FxYWhlNEF6V1A0?oc=5"
+        },
+        {
+          "outlet": "Press Information Bureau",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdGZqaVg2cjN6c1I4N0Z0c2V2TFBLV2s3ZndIQzVBRzRJZ1JLOUdnSXNxOVlYMWZNcC1IWjFra254cUdhclFYTnZoRTZZZFZfdmJnV0lIb3dmS0FqNlNhS2hYakZKQS1UU29lbTVCN0txMHBYTTlZdXo5bFZGaEg5TFI3cFhnRElHQlZjdThJNWIzbW9ZcG85UUlqU3dnc3Y4bGRRS2RB?oc=5"
         },
         {
           "outlet": "Press Information Bureau",
@@ -1098,12 +1123,27 @@
         {
           "outlet": "Press Information Bureau",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TVWVhWFg4VjhtUGxOdTJpeFVJNzU5cjhlMngxOHZ4clpaTzBjOHZ6ZmFYUUJSZEVqbTdzX1FmZHJCSm9VTVp5S19sSVd4Rk1YRTlSbkdCQlhtQ1J3NjA0VG1zdWtaQldsQkRF?oc=5"
+        },
+        {
+          "outlet": "Press Information Bureau",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00cTFYTC10bmdyRGh0Z2hKaklrMG1LVjVENjBLYWVSajRxbl9wNjRDeHF4NTEyQzR6a2FwbTJDQWNrWnY3LWhLeVRoM2VPdXFzRGdlVl90cFE5TFR2T3lKX1FId3RoNHQ0aHA4?oc=5"
         },
         {
           "outlet": "Press Information Bureau",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sR3JxTFQzdUc0NmRoTEM5bFo1ZmstRUZFZmM2c2M4VnZkaGxmWm80c1BZaHYxbTZwTXJSTFQ1MEx5S1p0b0lMbGdldHlqNnpOT0hPYktuS2g1Rl9uT3NxNFB1UlRiUVliWng0N25lbGp4Y1FfdzhR?oc=5"
+        },
+        {
+          "outlet": "Press Information Bureau",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aVFVIVmVPbFhjSHRqazJRLXpQV1hJUkxQTHlpU0VvLVlUME9MV3JkYTlRTVkzMS1Lc2owMG4xbDV6MDZJNV8teUtqLXF0cmhma2xOX0RhN2VJZWRBdHhKYmdjXzZaY19VYXpn?oc=5"
+        },
+        {
+          "outlet": "Press Information Bureau",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUpBVERDVXNWNTZKMW5PVzZRLVVhblVhSnRkMXZsRmdGTjhGVTkweG5ZTGNjVVB4ZlpNNUpQVTA1MDhWZG9QYUFGNTM1U2lWVVJXVzFWbm9vdnlfeU9SdGtDVVltNkxmVGxTd21BZm5yNW1YNDFoeS1iU0QzdzhjdmJNeHB4TFk?oc=5"
         },
         {
           "outlet": "Press Information Bureau",
@@ -1118,7 +1158,7 @@
         {
           "outlet": "Press Information Bureau",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TcHJnemdidTZxNVRNR295cVRvYjZLazV6Ykx0RkwwX2dyQXFiR3lNSFBZUWZsRjNiUGkwX3JMblJmS1RJZzZoLVVwRzZDMmdCZnZkaE8wUlp2cTR6eGlWWGMzOXlhdFZfX1dn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYUVF2UGp0WDh4WVRkZ1BfQll3R2duM1RFN2gzaklkeFVUcnd0eEVCWjJxczV3ZndWekl1em1vOHBaUTVIa1hFbC14Skw4ZHNkZ0RnUEVIQVZ2NkVPVklvdkVHTUljVjJYcHFn?oc=5"
         },
         {
           "outlet": "Press Information Bureau",
@@ -1144,6 +1184,11 @@
           "outlet": "Ministry of External Affairs",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUN2WWREODJ6dlIxTXc0aGJqRkV1eG1LVGxUT196Ri1leF9JbDBPR2x3LTZwSzRFZEZZVkJ0VHpQdkZHWDl6VDl2V0tXaXBJQjM2dmNKYVVLcGhDNExFbTZpMllCdUNjcnpwM3E0Q2lyemZSUU9COTNjRk9ycl84Y0NUVWNZSWlsbUtZZWpnbzE?oc=5"
+        },
+        {
+          "outlet": "Ministry of External Affairs",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnk4Z2RjZjMxMDA3cElyeUdWSEpvTnBFdXZFT1BiTWUzRjNvdlY3X3dNODljQ2JhNHhnS1R1YTZFVEFGX1Z6V1Z2Zzd4WFA1ZER2TGtXandvUU1tdXFXTTdtSG85ekJYNmZNcVA0blZ2OWJOWGVKemJKVEFVSHNyaU4zZEgzU25XVGlxRVhHYlVCb05EenBnRkEtSUM1dkFp?oc=5"
         },
         {
           "outlet": "Ministry of External Affairs",
@@ -1183,32 +1228,263 @@
         {
           "outlet": "Ministry of External Affairs",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNGNQamdIMDhtZE9sSUpqbHktUUhHSDBTb3ZvVXVnUElWcGFnTmR0VEI2V2tneHZsNTdtS2FVMFdZRWpOc25sLUR4U19sTUd3WWxiWmhoSU9Ra0IzeV9fS1NRWFBodlFUVFhocWtueW1JTFRsZnZFVGhJUW4yOVhNWW5tUlNlYVlPbFhDUzU5VW1kNjJxck15VXNfUUhIVmZpYnpyUHRoY0ZtLVhOYlBqS2JMbEJOVVA2eHl5a0pzUm0wUGxWWVhuQ0I5czVtNkt3SzFEc1h5UkY5S1k?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQVi1IQm1VRkdNSFdLSzJta1poclRiQTZkS3d1RDNWY1c0U1MyT2l4M2xQZFVxbVRncVFDeUtpMU9TajRJaktPV05ZRTRYX3E3bEhFVGVSeERtNjc3azFHV011U0pOejNIN1kzSzNNRHlxVFR2cUdDeExRNkdlazNGdTlsMXhESEg0cU1XM0NfZDdrSVEzT1R6MENVa2wwMzBJSHRtRy1xVDU5azRNckM5U0JZVXFmcUtKS1lJa0Z5V0ZTTUxtc2tzSmJHRUNZMS02TF9OeVctWEpTLWxTdFB1TFMzdzh1TkhpbzVzclZTUG1sUlpwdjBYdXFZdFpDWm1iRnhtSDd0QmNRZFZ0VEdSQkV0QmMzcUxBZGNDaHBKYktjWTN2aXoxTTZKUEJQNVp2RUE3NnRydExYaWRu?oc=5"
         },
         {
-          "outlet": "BBC Asia",
+          "outlet": "Ministry of External Affairs",
           "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss"
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNGNQamdIMDhtZE9sSUpqbHktUUhHSDBTb3ZvVXVnUElWcGFnTmR0VEI2V2tneHZsNTdtS2FVMFdZRWpOc25sLUR4U19sTUd3WWxiWmhoSU9Ra0IzeV9fS1NRWFBodlFUVFhocWtueW1JTFRsZnZFVGhJUW4yOVhNWW5tUlNlYVlPbFhDUzU5VW1kNjJxck15VXNfUUhIVmZpYnpyUHRoY0ZtLVhOYlBqS2JMbEJOVVA2eHl5a0pzUm0wUGxWWVhuQ0I5czVtNkt3SzFEc1h5UkY5S1k?oc=5"
         },
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/world/us-india-trade-deal-signed-modi-trump-17-percent-tariff-who-benefits-framers-workers-11005844/"
+          "url": "https://indianexpress.com/article/india/india-eu-european-union-free-trade-agreement-signing-brussels-narendra-modi-2-billion-market-11006264/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/india-us-trade-deal-signed-narendra-modi-donald-trump-11005811/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/india-canada-conclude-48-billion-cepa-trade-pact-modi-mark-carney-ottawa-11003392/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/canada-to-invest-250-billion-in-india-over-15-years-under-trade-pact-says-piyush-goyal-101797611308724.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/piyush-goyal-says-india-s-trade-pacts-with-us-eu-canada-will-benefit-labour-intensive-sectors-101797583348788.html"
+        },
+        {
+          "outlet": "Press Information Bureau",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QXzFBWkZaeEdlUTFuLTVkOTFVSlN5RlZtUnR4S054UkhuRFktb3NkbTI2UHdSMkFyd21tbm01azFLNHlRaF9vaUxKM2RSQmJ2ZzhDOVhOOVFQZllHNVFkb3B5Y0tGWWZYSy03QkRYWkt6eVhuRmNFdUVHY00?oc=5"
+        },
+        {
+          "outlet": "Ministry of External Affairs",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNnhnbmxMaE5nejliVTFIWWhya0pqdDRGeHBIMlQ4TUExaVB4Q252b2p3OG9iejl6Z0NpTzBWU2NHMUp5QUJuZEN3RC1xcVRlZjV1UzNTYlA0T3IxbkNFaTUxQnVDTmRpNlpKYVNmYUZENE5aMDQyY3UxUmtMTFBhOUc1VlNHdHFtcnlzZUxRakhiUVZPSGxOcjNyU1AxZ2VuY0hfUG9oZVFBUHk0eW01T1A2elM5N2p6V2h3NDloRVlTRUltSnhYdi1PVnhvQTJjMU5kdVE4OWcwX05mbTFJWlI0bjBncU5FTnIya0c1ZlFFa0VPdnV3?oc=5"
         },
         {
           "outlet": "News On AIR",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSURpRE4wdjlPM3UxLTkyQ0JCX0JoMkF2YTdGWjE4RG5Ea0gxM0h5Q0kyS1JMSm9iTHVONnJ6UFlzTzRmazUxMkVJdWx3cVU3MnRSTHd3eERuWlB4QTU4Y3lIYnZlQVFFTUR4QVhjdmFCUGxJbnBFT1Y4Um1kWERYd1ZKWnptYTNvMWJpRmNhSFBUTUYza2hGczBSb3VlNEh2c2FFeGxHemFlQTkwcDVhUlctcnR2RFREN2xZMQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbEUwc3hKMndiZnlMSk40V3VwZ3I4b1gwV29hbDVueTQxUFk5TzdKOU1KQkZNUjhTTzdsMXc4YmpoSWRScnNOa2I1TlhwMnpNVzMzUTJsQWhxT09sQ3MzVzV3YXQwa0cySm5FdGRtcDhfNzgzRDRHSExqYnlJMG9EQlJGMTJleDFUS0lJdE4yTk1GYklxMXBYQmVyZU1Zd3BCX0IzZTAwTXh4bG14b1hVbzlkdG5qWkMzV2dNZkRFY1JQa0E?oc=5"
+        },
+        {
+          "outlet": "Reuters",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG9SX1lYVE56T0lFU3U2VWRUSWJfLUVsVXBGUThCTTNLVGtuS294S0FQQU4yNEZ0clhFVkZxRXdqbkVKdEVYckI4U3FzSGpicms5WnlJbW9xM1k1bTgwRll0Qi1NWlpXM0t3a29HWUxYUGVzMVg3cl9MSjBJeUk3aHhHNnZ2bnpHaHBFV3l6SHJORVVYUjhFalYtRGF1MEpaT3E5MFZQSGdCVFlqZUE?oc=5"
+        },
+        {
+          "outlet": "News On AIR",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclhENFhhbFZLdXIwYXg4dUNFOUFtYWYyZExIUXdjWTYxUkNsVkFsbnBCQ3lYS2xCNW81Y01zMDNvWEs1VHV2YlQ1ZUZ0SmkzU2kzLTl6MzljeWRIMUNSUUxmN1dDdllCejA1SWNydWQyTmJXZFUtS1FlNmNuRWFUYnhNakdieHVKLU85NFNkM1pHdw?oc=5"
+        },
+        {
+          "outlet": "News On AIR",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU0Zndk15Mk1CZXhhS2hQeHNuaGJWdkFHMzdVSkNKUkNiMm5JX0FISjlqVGtMWXhFdjljMnQ0RWRDZzlUeWo3UW5vSHZnYkx5WmpOLTdUU1BZNXVxZkd0VEp1RmpGazhsR0dQVXdMSC1RcHNxZFVkSWMxWXJNUEdBTlBNcHJ0c0EwcGhhVDZwbkM3QQ?oc=5"
+        },
+        {
+          "outlet": "ANI News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV2ktNlJZb0c1VUl6NHN1b09aQ016dWRQRHFpMmg3bVlvbjBIendJbmhSZlgtOXZwM2hmelBjOGhfVjBNcWpFRnR6UmFWOFdnbGdxZmgtZEVvdWd6TUpZMDBpNjl6QkU0cm5xVk9wVXI4OWNqZjNwQ0ZyLXVjT0t6VTQydlR5ZWcxOW1jTVZJcVZ2V1FyZEJ4VkFmZTg4LW1MdGs4cXpnbUdnR21RVmtNZ1VtTkh0QjZyS1phZ3BPNEJtejNhUUNFQkx5dUZ0dHBZRXFZbGZORHprRkt6cTI0?oc=5"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/india-us-navies-sign-pact-for-submarine-rescue-assistance-11012135/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/modi-mark-carney-finalise-cepa-ottawa-india-canada-trade-target-48-billion-usd-11003501/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/world/india-canada-trade-deal-conclude-cepa-tariff-cut-95-percent-modi-carney-11003403/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/india-us-sign-memorandum-of-arrangement-for-mutual-submarine-rescue-support-cooperation-101797584542923.html"
         }
       ],
       "source_count": 13,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "19 Dec 2026, 05:16 PM IST",
-      "brief": "Immediately upon return from four nation visit, PM chairs high-level meeting at airport to review ongoing rescue and recovery operations at Chinakuri No. 3 Mine of Eastern Coalfields Limited in Asansol. Covered by 15 outlets, including Al Jazeera and Reuters.",
+      "published_at_ist": "19 Dec 2026, 05:27 PM IST",
+      "brief": "Immediately upon return from four nation visit, PM chairs high-level meeting at airport to review ongoing rescue and recovery operations at Chinakuri No. 3 Mine of Eastern Coalfields Limited in Asansol. Covered by 13 outlets, including PM India and Awaz The Voice.",
       "image": "images/immediately-upon-return-from-four-nation-visit-pm-chairs-hig.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "provide-data-or-apologise-for-misleading-nation-cong-to-shah",
+      "headline": "Provide data or apologise for misleading nation: Cong to Shah on infiltrator remark - Press Trust of India",
+      "summary": "",
+      "date": "2026-12-19",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "Press Trust of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdUdSN3dNYmVkZ1RwcktILUVjS3E2VVFCV2ZXUmMwaWEtUDVZRUZlQVl2Z3lOenlqLTNZS0VYdHBja1M5NzJkbnRaYTRkcmRxWl9feWw2aXFvbDFnYUZRMjFHbVY4aENjcDc0RVJFd0FpNS1MTFV4UHl3ekhVaXVXOGFBY29VaHFfR21FQWQ1Z0k2emFHV0NscmVydHlRdUJvd1BkRmxDY0xUa2JrenRpNGZUUUVaMGJzb0I3d000cnlWREFpcEFVeA?oc=5"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/provide-data-or-apologise-for-misleading-nation-congress-to-shah-on-infiltrator-remark/article71834521.ece"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/provide-data-or-apologise-congress-attacks-amit-shah-over-detect-delete-deport-remark-on-sir/articleshow/136871488.cms"
+        },
+        {
+          "outlet": "The Siasat Daily",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcGlLam9UaTdyRkR2bk13dF9qdF90SjV4TndaY3VvNjNOQ25MTEQxUHlKd3RBS0JfbjZYUVdlQzJPaS1BaXNKdXl3SFdDcnpoMVd4SVRVck95SGZNdG5PNmtWSEFUWmlTdk1ndXk3NEswT2hpbG1IUkQxMW1iMjA4OW4tdlU0Uk9lOF9xVDJyZjFBNXZ6UXlfUy1Bb9IBoAFBVV95cUxOaGE4dUpUY1Zfa1lIM3dnTzZVbEgweGJpRkFNT29GcktHNUpjS3VNeW5TcE1mOTlxcmt5ZlhsaXJOakhScU1qNjNiSXR5Yi1aVGJPYTdlX19Ta2pNcndHaWctTVAxVGk1Y20tLUliMVVVblMtdEZyQ1RnZDB1YU9mbVJhbk15N1A1bmd4SjBOdmNHYUFVY1BRR0dNZTY3dGF1?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "19 Dec 2026, 05:23 PM IST",
+      "brief": "Provide data or apologise for misleading nation: Cong to Shah on infiltrator remark. Covered by 4 outlets, including Press Trust of India and The Hindu.",
+      "image": "images/provide-data-or-apologise-for-misleading-nation-cong-to-shah.jpg",
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
+    },
+    {
+      "id": "delhi-court-directs-police-to-register-fir-over-sonia-gandhi",
+      "headline": "Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll inclusion before acquiring Indian citizenship",
+      "summary": "",
+      "date": "2026-12-19",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTkN5YjdTUlR1NkpSNGdXanJYc05xbHA0R2ZEamZrTnVrZ3ZjZDVjN1pQTlZRd3NNbmstMGdidVNzQ3VWbXB3MlhhYkx1NDEtWjZfVl9PaDZtOUFJOWhjSUV6SEtQQ0ZhZjAxdWxZTEVzMGstQjNJakRUZFhmS1dOaVctbWhpeWJlUld5VUZmaTdyWHlVN1hkU1BpSTBhbjF3SmpMZlJuRnJVQTFvR1d4NHlpNE5BMW43M2ZLdnZaVDZ3ZlRFU2dJb2k5QWZOMlgyZlg3RllIQkFEQXlueTUzdmU5OUlZZjVY0gHwAUFVX3lxTFBaSlVBeTc2and0UVVOSmJmb0pIT0xybnk4Z0tZR0h3LU1MOWJyRGczYXRhYjc1dkl1YWdkZE1mVWVnYk1mSjRid3NGZFZuV1Z5QjZGcHN4LUJkdk15S2RGUUUyQWdyeUJhajNQa0dvUmRtUjBfY0RZYU9UVktlQTItNl9XMFJOWUFOekNMTERGaUZhUWg1VVJiZkZMOE1ZUWpHY002Q2VHc0xXZ01CcUdud090N28yR3BKdDU4OThRQU1KV0JpQ3NSVEx6UU5ET0NLYU5HRl9oRjRtemxyUXRqNURXTW9FcUZKMTFUZWtrMA?oc=5"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/india-news/obviously-completely-political-in-sonia-gandhi-fir-order-congress-senses-opportunity-priyanka-rahul-see-vendetta-12487092#publisher=newsstand"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/blatant-attempt-to-manufacture-criminal-case-congress-slams-modi-govt-after-fir-order-against-sonia-gandhi-101797672572589.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/fir-against-sonia-gandhi-congress-cries-political-vendetta-bjp-takes-asli-vote-chor-dig/articleshow/136873827.cms"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/india-news/sonia-gandhi-voter-list-case-delhi-court-orders-fir-against-sonia-gandhi-in-voter-list-case-12486619#publisher=newsstand"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/delhi-court-orders-fir-against-sonia-gandhi-over-alleged-inclusion-in-voter-list-3-years-before-citizenship-101797669354948.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/delhi-court-likely-to-pass-order-on-plea-seeking-criminal-action-against-sonia-gandhi-over-alleged-electoral-roll-fraud-101797649000505.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/trouble-for-sonia-gandhi-court-orders-fir-over-pre-citizenship-voter-registration-row/articleshow/136872445.cms"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZGg4MUZnazZTd05WQS16c3FwNUNHWmxuSzdtYjlJenE4UG5yVFJJTm5ZR2tZLVNBN3ZYbmhkWDNnUTNoNmtqXzV6eE9LSm90QVNldWlXdWhIWUxLeGVjMVEzcE5TM3BxY0QxUjZ2MVJQZGVSUE03REJEejI4b2k3dzJyN194Q0V0Z2xWTVdZczBYWFZNNW9QRU4yWkMtNzRIREZkNzZrM1A2S011YTdGVUQ2MTJ6R05ob2tHc2o0NmNvSmNMWWg0YU9MWk3SAdQBQVVfeXFMT0ZHT0FsMVNRR3poUW50WXM2OUhyMnB4ckdLQWlGLWJmRlFFVGRiZGMyQVJGTTF5dDd0cWk4RkNDbUxwd052MkxVZ1UxTjdnbVI2bWMza21UOW5HSDRrQUZsSTE1SV9WR05xem1qaDdYdE9YZ1hPNVZGZTVteFc5TlQtemFITFNpUUw5M3c3Nk9LdWVKSzZackR1QXd1X2hKaGJyWDVWcVllS29SMjlhZGYtcEM1aGhJWEJmeExPal96UTJ2cXFMaTBDenE3dDAyei1lMHk?oc=5"
+        },
+        {
+          "outlet": "U.S. News & World Report",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY2JUc01MWjJSd2YwX1RNZE5TVTViMlZxZktYdTU3WDBRZzJiaUFfUkFtMHg2Y1RCcEl3dGNiMU9pc3JMZVl2cU5NUTZYLXh0N3RPakJhTjVMYk9tZElqOEdoUGVEeUp6X242NEVmVnppZHRXM25OU2F0cjZVaFR6bDl3bE9yNkpibUF3UGhsQ0tyejhLMEZxZk9VaUh2clNhZlpZUFNpTDNGZWlGMVVUM1JvNmpXSlJweFJPb3JNVkY4Q0NVYmdvanBpSnNybnd6cmZuU1hYYmNkLUZv?oc=5"
+        },
+        {
+          "outlet": "The Siasat Daily",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcjlZdFNFRDlMVlQzWGM2eGV0RGpxU09yZGhMc1lLOHlHeVZfaGJLMlpzcm5qWkJfSlhmeFo0VTNBaTZzZnRURTAxOGt2UDJETFpYVmc2WkZ0U0xkdGw5UU1VQlRuUlRqTHc0STJVaHJjcHFuMVlnM0Y5TWR0LTFYWkdpN01YWnJTQ3dVdDBEZkNMNmx2LS1WcjdNYUlzd9IBowFBVV95cUxQalcySTNXdm9EUmhJZTJCSTl4M21sRk9taW9wdE5OamZoSVo2ZWZPWk1aaEs5QVJCRExRS0VWLWJDOUk3dkZuQ1hCaUNibjNYWm5sQkpWaFA3Z0R4eS1sR3R3eEtSZllCU1V2bXhYcnI3MXNtLTlTN1JkLWVOTy1QRE9ReUd0QXh6X1JZMkZnSkJ2elZ1bkNibmF1aWNyYmdxdXRV?oc=5"
+        },
+        {
+          "outlet": "ANI News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZ3VHd01NN1hoVW9ybk5GOEdHbG8wOHlfeC12SXBaWk15VnpTVVYtU2YzODNwRk9xODNSd3otNVRyTWhsdXJfcm9yMDB5V3ZoNTBXNV8ybVJTYTlQNjNBNW1IbHpxWlRmUmpuQnRpODJTczJlcXExWW9xd2V5cXhaeGJNeFFwTWJfNjZ6VjktOHBza1N3Q0hfczJ2N3p0UnhwVHJsd3hvN2dkNHJISEJxUFZsdE5zdkhPeF9sS244a0xHb09CSlJzZGxOZ2RiekJ1ZzlYeU5BX0dwakY1SEg0UmFGZTdxYkU?oc=5"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-voter-roll-entry-before-citizenship/article71834588.ece"
+        }
+      ],
+      "source_count": 7,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "19 Dec 2026, 05:23 PM IST",
+      "brief": "Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll inclusion before acquiring Indian citizenship. Covered by 7 outlets, including NDTV and Hindustan Times.",
+      "image": "images/delhi-court-directs-police-to-register-fir-over-sonia-gandhi.jpg",
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
+    },
+    {
+      "id": "bjp-criticises-kanhaiya-kumar-s-fashion-week-remark-against-",
+      "headline": "BJP criticises Kanhaiya Kumar's 'fashion week' remark against Smriti Irani, says 'shows anti-woman stance of Congress'",
+      "summary": "",
+      "date": "2026-12-19",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/india-news/petty-political-attacks-bjp-shreds-kanhaiya-kumars-fashion-week-jibe-at-smriti-irani-12486476#publisher=newsstand"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/bjp-criticises-kanhaiya-kumars-fashion-week-remark-against-smriti-irani-says-shows-anti-woman-stance-of-congress-101797676531794.html"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 05:19 PM IST",
+      "brief": "BJP criticises Kanhaiya Kumar's 'fashion week' remark against Smriti Irani, says 'shows anti-woman stance of Congress'. Covered by NDTV and Hindustan Times.",
+      "image_credit": "Hindustan Times",
+      "image": "images/bjp-criticises-kanhaiya-kumar-s-fashion-week-remark-against-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "india-news-highlights-14-december-2026-rajasthan-passes-ucc-",
@@ -1301,54 +1577,6 @@
       "image_credit": "The Hindu"
     },
     {
-      "id": "china-cancels-premiere-early-screenings-of-dune-part-three-o",
-      "headline": "China Cancels Premiere, Early Screenings of 'Dune: Part Three' Over Reported Dalai Lama Link - U.S. News & World Report",
-      "summary": "",
-      "date": "2026-12-19",
-      "scope": "india",
-      "topics": [
-        "india",
-        "science"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "U.S. News & World Report",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQakpnd09VZWhEZEs2Z3F4S1ZXX3Q5NnA3MGVrX3BpRUpYYWlmbUJKQ1k3NDl5Rm1DYWo1eWtOZHhKNDgxMGQ2S1RhNmY5aGs3Ty00TVBkekphcHBZMjRLODdPSENReWNpbWFqT1d3QU9jVkZfQlVWWkNWeHZadGs5RDBtaDIzTTAxenRjX0dtSWJ5SUtwQUIxZXdMc2JadUU0RzlkOU1aZzIyVHN6Skt1U2w5d1diYUh1aXhvYm9jTDEwWjFWT25NYS1uU0NXUXEtZko4eWxtUmhJdw?oc=5"
-        },
-        {
-          "outlet": "The Guardian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM3RyTmI4ZWlIZ18zY2NqNWlSdUo0ZVdqMjdOQzBKQy1fRlRJZnE3WWNUMUhici1zUWtRWnJtbHU4NnM2Wl9CUmk5MU9tQmNaWWUyVkpvZGtCOTlrMGFwajREUkJkcENTZWcxclhEWlZJV1phTDZxQ0E4RkR5ZlJXc29hOEhWb0hMa2ZsWWQ3emZHTUNSdUNRWVljNlA2d1d1ZC1WWGx1YmQ1TDI4SkxOQW5iaXp6VXlyVjJKQk5tYlVTcEZ0U2toZ2R3cXhDVEk?oc=5"
-        },
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://www.indiatoday.in/movies/hollywood/story/dalai-lama-row-hits-dune-part-three-china-cancels-premiere-and-screenings-3064841-2026-12-19?utm_source=rss"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/china-cancels-premiere-early-screenings-of-dune-part-three-over-reported-dalai-lama-link-101797675440555.html"
-        },
-        {
-          "outlet": "BBC World",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "19 Dec 2026, 05:06 PM IST",
-      "brief": "China Cancels Premiere, Early Screenings of 'Dune: Part Three' Over Reported Dalai Lama Link - U.S. News & World Report. Covered by 5 outlets, including U.S. News & World Report and The Guardian.",
-      "image": "images/china-cancels-premiere-early-screenings-of-dune-part-three-o.jpg",
-      "image_kind": "photo",
-      "image_credit": "Hindustan Times"
-    },
-    {
       "id": "irctc-india-tv-hindi",
       "headline": "वंदे भारत ट्रेन में यात्री को खाने में रबर बैंड दिखा, शिकायत मिलते ही IRCTC ने लिया एक्शन; वायरल हुई पोस्ट - India TV Hindi",
       "summary": "",
@@ -1371,6 +1599,11 @@
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY29NSDFpZzlKQTdPMUNsMVZ4OVVCSV9tN1ozX1RpeFppbnhxVWpjblYwa1BiYWFuQ3dRYVhSa29YcUZzRkh2ajJPV0wwVE1wV3lDdFdOSTVXMkxuTHlsZDBLMjdQYkZJNklzcDUxWVJySEd0b0hYaDJoeGtzVDFrNndLVnpYbWo1NDUtQVRielNSZGZnS19FYzBPRENtZXh6RGtHbXBDamMtUjZqMzBIT1l6ekd4SmNleFFpVTZ0Yk1zNW91N0JEX29JQnNFeFR3ZzBwQw?oc=5"
         },
         {
+          "outlet": "India TV Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWi1FMlFqZWgtVjgtRnh5cV9Id2lKd1o3Y29DeklnZ3g0Q0dPQktMQU5LLUk1RFZMR0ZYRkpxdmdNNV9DbFAzM1U3TjIyZzdpOGdoMFlkRjE1b2htc0pRUlBwSU8zR1k0UENmQUJCRUJ6UldGU0VyWm9zVE5zM2ZONW9nd2c1NVJxSDhrMXU2emFZaURHWTFVYWtlSmYzQ2VzQ2xNRkQ2RmItQW9BRUVvUU5ubkZnY2FRRXFubFY2RFJCMFp6eVJnVkEzN1NnUHBOYlhBMFBod3MyM0tnbDdzRk9RaXdWbVJfbzVMOElB0gHzAUFVX3lxTE12Q0Y0ZWhWaFBELXhPVExYbkdlQnE1dkRqd0hYS2tpYXMwVkdNVndiS2M4aHY4eVY4X3JEMEZNbVIxUjR1TTdKSGpPQk8yZ3hUdmc1ekhNZ1hSMTdZX0dwcExyRTlPS1c1X3MzZ0FLSW9TYUlIUjA0MUxEeWtMLXRPRmJNNFJOR0hsRm9yMzVSQ0ZrNHZFSkpIME1haE43V3E4TTAyQzN3M09WdjFhME8tNkZaYWlqLXU4UU43U2M4cHE0WE1OanlrMEltWHA5QkZIcHJSWXJJczVZSWVrc0dDTnN1V0pPajQ2RHA0czVLV3RPTQ?oc=5"
+        },
+        {
           "outlet": "Amar Ujala",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYU9oZjVadXRDNkdrcm9PbmozLWxsT2x2NExLb1JhYjN5dmZzZWhKa2dWSWtYdC1lVE9SVVFXdm52NjVvZzBIMG9vM2gyTENwZ1JHNnFjU0Q4YXljZjAzREJBZmFuXzdvVTF1ZjlRVzNzVmlxWnhVSGM0OF9tTXY2ZUZOUXJHNFRiUUlBMEZXR0FPeEh0TU43bmdHcU5lcHpleW14dVJ4a2FUTkxybVlERnhlb3ByamNFNkttV2JnUlIzdW5FdGp5RjZ4NUVJRzVRaUtWaGh5eGtBclctc0VUc3Ytc20yalV5dVhLU2NBUk7SAfYBQVVfeXFMT2J2VTMxZ3dXbEplZnA5YmV3YXJMcVBwX3dqOGlZWUo5RXlvaS1zaGNHRVhsTWFGOWVqZFU1dXJacG9nRXdMNF9aT3dNMWdWOGlnYmFiekxUZkhhcTNKZGQyNFdrQk4xNVJSX3lKeDQ3d1lPdlpJaHVqdTNhdXFSakxIOHpUMmVINnZtZ2NaOGpmWEJxZnVUWnNnSERTTDVJSEE4VkF1RVFPU2w3MUFHdTh6QTZGYk9DOFhJRzY3RDdVWkdURm4xeXl2S3Q0VGpjYmZsUWdzdVdfMW9qSmRGSXFJeFFtQmN5NlJJUGxsbFloOEVfaDFR?oc=5"
@@ -1379,11 +1612,6 @@
           "outlet": "ABP News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY183S281NXVScmZ2c2RSeWEyUUNkZE04YWs3c3d0VGRoRzJCME1RZWp5SjZ6S0VqWEx1ZUN3cDVsLUVvQmdoMUdiQ0xKdk50Y2xtRkVhdXJQUmxwTEY3U3d4VUNTNjJSWUd2XzNxdVpzX3ZxNW12c3dNbUtGd0NLZzNEcldaeHZQbHNGRVFSQ0pfOVRQa1RfZDdZaURTR284eDlmaW9EaVJnMEZjTlHSAbMBQVVfeXFMUEw1S29oUktELTVlcTZraG0zSC1mN1I0OEtBQ2NmUmNRVy01bnpvdUJiTHNwZXZxeWZSZzNnbHhNRnZLcXdxQjJXWi1BbkxFTXFSdWRWbjhyUWlTWl9QSm5lTFUtU2x5aHpEZXBORnFNWk9lS2FHTFpIb05CVUlvaTBZMmx3emNmMGtuemplUnQweWFadi1jOFlUdEVLekYyaEduOFZneDZpRXpZeVIxN21NMHc?oc=5"
-        },
-        {
-          "outlet": "India TV Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWi1FMlFqZWgtVjgtRnh5cV9Id2lKd1o3Y29DeklnZ3g0Q0dPQktMQU5LLUk1RFZMR0ZYRkpxdmdNNV9DbFAzM1U3TjIyZzdpOGdoMFlkRjE1b2htc0pRUlBwSU8zR1k0UENmQUJCRUJ6UldGU0VyWm9zVE5zM2ZONW9nd2c1NVJxSDhrMXU2emFZaURHWTFVYWtlSmYzQ2VzQ2xNRkQ2RmItQW9BRUVvUU5ubkZnY2FRRXFubFY2RFJCMFp6eVJnVkEzN1NnUHBOYlhBMFBod3MyM0tnbDdzRk9RaXdWbVJfbzVMOElB0gHzAUFVX3lxTE12Q0Y0ZWhWaFBELXhPVExYbkdlQnE1dkRqd0hYS2tpYXMwVkdNVndiS2M4aHY4eVY4X3JEMEZNbVIxUjR1TTdKSGpPQk8yZ3hUdmc1ekhNZ1hSMTdZX0dwcExyRTlPS1c1X3MzZ0FLSW9TYUlIUjA0MUxEeWtMLXRPRmJNNFJOR0hsRm9yMzVSQ0ZrNHZFSkpIME1haE43V3E4TTAyQzN3M09WdjFhME8tNkZaYWlqLXU4UU43U2M4cHE0WE1OanlrMEltWHA5QkZIcHJSWXJJczVZSWVrc0dDTnN1V0pPajQ2RHA0czVLV3RPTQ?oc=5"
         }
       ],
       "source_count": 5,
@@ -1392,300 +1620,6 @@
       "published_at_ist": "19 Dec 2026, 05:05 PM IST",
       "brief": "वंदे भारत ट्रेन में यात्री को खाने में रबर बैंड दिखा, शिकायत मिलते ही IRCTC ने लिया एक्शन; वायरल हुई पोस्ट। इसे 5 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और Nai Dunia शामिल हैं।",
       "image": "images/irctc-india-tv-hindi.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "three-trade-deals-in-one-week-to-boost-india-s-exports-by-15",
-      "headline": "Three trade deals in one week to boost India's exports by $150 billion, create over 40 lakh jobs: CTI - ETHRWorld",
-      "summary": "",
-      "date": "2026-12-19",
-      "scope": "india",
-      "topics": [
-        "india",
-        "economy"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "ETHRWorld",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQN1NZYkFyRnJreTEwOHNzY1dObmp1am9hUTI3VlMxaHdfODVBN0tGVHdIajhCbGJwYmJYV19kNEZsalJLNnJ2VWczQ1JMVmJrMlUxZkJEa3o5YkNnTVl4SlJ4eHZrbXdRRzVJYlJzWTBKQ0lLXzQtdkJEckUxVndRaU1oZlB2Q3FmMG41aEpIRlNQb0o5azZ5RHBxek9XOTZPN1d0dHB2c0lQcnFSRGpVUG4zUzdNS3d2OFVZYkhJRnozNDYwMkJRbkViMlpIX3pST0hTMkFpS2I2eGV1OGJLWE5EQzkwR1Q2ZlBUWnBhUHoxT1XSAfgBQVVfeXFMTVlLTnJwMDFrLWJ2RlVZWkZWeDFFUHUxR0FhLUVUYS13WllDWGNzTE9tbS1PLXEzLV8zTk44djUtVTU4Y0ZvVW9sZGVkQm9FZkxOeFdzcFhadVdLMHFxTXBqcGpuVTl5SllmRDJaaERZbGhZZGJ2elpmYUNQS2c5ZVc2QXBCT05FQWRHYU5NdzF4cG9RZExaYXNQb0xSWnVrVy03Y1FXa2syM0tPSDgwS18zdFhQMU56ZTJqYml3aUlUaTBaajZENUl1WHhqbEZLLXJaazEyUDZvVzctTEVuM3YyN0l5cHZBZnd5M1MxaVZCLWc5OFMzejE?oc=5"
-        },
-        {
-          "outlet": "Awaz The Voice",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzdSLVM3YUUxNms3Zkxtc1U4eUNSb3NVWEFVczRCaFpGTUI0RzRLYjFOeUFJdmxCb2tNd0hKenlpR2NmS2VJV1pNdm9zSE50QWZhcWxxc2VXZDQ1bDc0VjExaFpKNTk2bkhYUGpHcVJySEE5NE9RNU9GMGMyOWdFTUxuRzlUOVhsN1ZORVpNeDhUN1BqT1VGbkdFQmdIa0dMeV9Ldk9RYk56c0RZd1RweQ?oc=5"
-        },
-        {
-          "outlet": "Business Standard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE1Wd3RzelFGNjRmSVJjU083NXVpblFLZVUzaWZCU0ZZaTRHZ1NrSkZhaVgwZVM2RXFTQ2paQ2tSeUhVN2hrN0wxZVo0Ymd4eGdZV2FkeWxzdGRETE9oLU9Od3RZMlgtUnY4UDJQZGlkUFU0R0w2OEUwNnFaSV9CTWNiRnp3Z0ZmR3hBbVpLbG44UzdxcTJBQVc4NElyNzVxWU43Ym55YUswd0ppdDRobHhncGZOR190U2NxTkJmWXBVRWVFSlRzRnVXYXdDNk1WM1RST1Vn0gHbAUFVX3lxTE1wclU4MzNwVVVWeWZ6N1hubGJYRDRBUTY1SFVfSlR5UDl4SENueThXekVNVnZXbE43TTQ2OEJFUDU0d1BSSkdrTVBUNDVYYmpzNnN3WnJYU0lMMGdyTUxWdTZBRTRFV3psRUxWQ21DejNRZnNZY1RQTkcxVXF0cGdXSV9ZQmtsNXFhYlpFZGlYaFQydnRKWEJZTHlvaGhsRmR4eWZSYUNqQUVvaVBJdjlIcG42ZUFYcDZXUmhDQmZDbXZPdTFoLU54Snp5a1ZvOC1maFhXYVZoekhJcw?oc=5"
-        },
-        {
-          "outlet": "DD News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTHkta0lQdEs2VjJYOG5wbVhIdzVwSDVqNDF6T0pRalNBSmVRdXdqbDBnem9ZSDhHelo0aFExam4zSnJETmVuaDNzWVJXTGRsSFNrbExEWU9wSUJWWG5NM29MaGZjcWE5THBfNGR0NHNaYnZNRHZDZ0J2VTFUVlZUbnpzVjUxN0V3ODJ3TzhwZzNMWmE5WjdvbEloSGFPTUQ1NGVmbkFLZW9lbWpTRjcxd3RYRE1pb0Q1TU5WQg?oc=5"
-        },
-        {
-          "outlet": "The New Indian Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT3dDSnhFY0g5cmxkaE8weTFESmRGdUlmOVoyX2JmM21aaExHeWdVaE9EcEMzYzJ0T0F3cUJjUGdCTmMtM1Y2TF9JZE5mLVVxUzJfQVR5dVRfZTlzME5yMWluOW5KZ3Yxc2ZiYUJmRXVoYUVJbE5KMlNmYlBMQUV3UDQzQmNOVjA1U19TajU2cEdNMGRsNDNyT0h1WEUza0o3OE1WZW81X0dNa01id0tTdWpyZVpxWV9sQ0YtZ1N3eUVQNmhlWTZfc3lFYlY2cmPSAdwBQVVfeXFMT3pKT3dRb3JsVm1UYXhhZnBsM0RYdkZiUFIxSmR2VEFPeEZaVjZJSjRySHNjQ1RPaXhWMW5HQUkwZnZvYXdUaGR4NlNCX2FnTUlzdkNoeFJEM3I1ak5XQ0hydTdTeUptNU1qRjNkdk93SkdzMkVWclJWS0RqbmtPWjdfalZrUjJZYjF5S2V4VktNQzJhMExxMFhQeDJIUFFOVHV6M3hSMmhQSGZXMFR4elRxRW1PaTY5TW5uWnlIcVpoQkZUZWJiei1QMXdXYlR3X293T3FqUmVoZUVpZA?oc=5"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR01QeUNDZ2g0T3l1b19UZTZKQXMwY1JfWTFKXzBLOU56elIyallyVmpKVEYwdWlnX09jT3A4RGJ5YTZoMm9Lb3pJWm5BTGxaZnRKVC1qX1hvSktxVjZycVR3b0NwdWtGYi1YUEZqdUhTY21CN21HTkFpeEtRSzZNOVB5aUROZkhhNndiQTJxVGRlUjVSVWhiTHRReEhjT1I1amR0b0lkRXdKYmd5Q05JeXgtN3l0UzFsLUJ6MFFMb2Ryd9IByAFBVV95cUxQck5sZkVYZVJkZ2dpQTUtTnZYZDFFRmZGeEhod0VRLXdvWm1xWnZNUTdBOVc1UWx5OU9FWDNWY0pGVWJZQmZkUWVoXzhkWjA5U2RyNXNlX0cyLWdSeHB6ekRoMzJxdlVSeTN0NXc2ZnhQSXNXZTE5R1dsam9QSWFnVnVjcm8tYm1ldU45WkZvUk44TDRtblhEeE5oZmZSTDY5MWpoTUZzaFhpTkV5a0Jrcld0VE1ydUZ6Vnl1VDVnT241eUFBVjZ4LQ?oc=5"
-        }
-      ],
-      "source_count": 6,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "19 Dec 2026, 05:04 PM IST",
-      "brief": "Three trade deals in one week to boost India's exports by $150 billion, create over 40 lakh jobs: CTI. Covered by 6 outlets, including ETHRWorld and Awaz The Voice.",
-      "image": "images/three-trade-deals-in-one-week-to-boost-india-s-exports-by-15.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "wb-mine-blast-rescue-teams-reach-areas-where-20-workers-fear",
-      "headline": "WB mine blast: Rescue teams reach areas where 20 workers feared trapped; 34 of 42 bodies recovered - Press Trust of India",
-      "summary": "",
-      "date": "2026-12-19",
-      "scope": "india",
-      "topics": [
-        "india",
-        "sport"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "Reuters",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5"
-        },
-        {
-          "outlet": "U.S. News & World Report",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2N5QW5aSHhUR3lCREJRUG1ORjBfdmt6MlF1TXhjWWV2RHZFcVh4Qkg4MEJWS0NJOUVpb1FMN0NxY01Sdm1hSnBGVUttc0tnbE9uenJPeEZPaVJGT0RVMjkxdDA5WW9UNVRCenNMYURkUjNSOHpjdWhIa1VuR2hJaGFHbEdsVTlBV1VGak53bVBndEEzcHl3Z2xUeFMyUGdpd2NhQ1Q2WXdlLWY1MktXMU5WUW5YNU0?oc=5"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/national/west-bengal/at-asansols-chinakuri-mine-cheap-coal-cheaper-lives/article71830863.ece"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/moments-after-asansol-mine-blast-caught-on-camera-local-recounts-chaos-people-scurrying-all-across-101797665438567.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/toxic-gases-flooding-and-no-power-hamper-rescue-at-west-bengal-coal-mine-as-blast-toll-reaches-asansol-latest-news-101797588412580.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/what-is-hampering-india-s-rescue-effort-after-deadly-coal-mine-blast-101797583440789.html"
-        },
-        {
-          "outlet": "News On AIR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLWZ4ejBvZTZ0ekswWEEtcUtxbXJlT1Nkc3BvRGtxUTlEcUE3Z1RtMVVUOTAyQ2Jhbl82S19fc0pJUGdpM3hWYWhlclMtOE1YcjN6dkZOR2tsSE9PZy1tamZxSV9PX0oxakpsejNLUVUtd0Vnc1hKbl9tQmg4cF9VREF5ZEZLWERlQ3ZCaXRhTUNrV2NDWnZsVWw0Y1l1czJvcm82Vzhyek4xdXB3cTN3U1lFNFpMbGRydGlLLU1SY0htUDRFRFh0ellrOGs5RUxoN3lGTnlBbTQyMk1ubTRr?oc=5"
-        },
-        {
-          "outlet": "News On AIR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ05xRm5sR0hHRFdIMUF4Vnc3S0t5UmVmNzZpek1CT1BFOG5jSzJOaXhpbWZxRXFRQkpYbWNDMncxNkRIMFBENUtVaGYzQ3ZYZXlKaUMtUEJibmRmazI4TWM5TDRaNFhUa3hwMVVUTGktVE4ySUEwQUVic3NGUmVSc3dkQXpJaVBFaEJXZk9DbTViYXRsT2tlbHFIOXZwWGEx?oc=5"
-        },
-        {
-          "outlet": "Reuters",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5"
-        },
-        {
-          "outlet": "Reuters",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM1RHcEk2bHdrRUYtc2RQQXYza1RnSVRxVl9KX2dteEI4YVF6Ry1yUGhTZmZ6THBhYnpKTHhMSjBfcktIOFJtMWNvMG4wX1JmQW1XMDZrdFFmVnFEakRNaXB1elU1RHI5NmhpbVZYeVFtREFSMU5aQW5fS2lzZmFhQzc1c211b2s3VFplT2pMR0RHdzQ?oc=5"
-        },
-        {
-          "outlet": "AP News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDhnMjFTOFYyV3RLem9DLUxKZ2xQbHhsSW8xTS1QQ2VEMFZnU284ZWlYNE1sNGI4aWphcHlUc3g2cXlDQnNOTEgzV2VCMGtuVnFCNEhxb29tNW1lWHZVX3NFYW5nUjd6YmlnbW5Hd1BsYXZLYV8zNzM3VDVDX3A3R0RkWjJVQkRjVUZJV3VNOEowNk9pTXV6XzVqSWppdzQ0NDJ3amVB?oc=5"
-        },
-        {
-          "outlet": "AP News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkZHaVZjY01pUS1Wbi13aHJ4aGRzM3FHR1VEMkY3UnJ6YTc5X0VidkZacENzZ3dDaVZ5ZU9FMUNpdUhwZTFCNzlLMTZDUlRPTW0ySU5ZemRpS0NCV3N4S08tMnF3LUhINEQ3V2V4NmNVV3ZyVW5HMWJmcHB0SXNzQVRvSUlWSWNDdVd3SnN0MmtmcTg1NHEtWWVWd2RwSEtidDRqVGRn?oc=5"
-        },
-        {
-          "outlet": "AP News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0JRTl9TYjlSOUdmLXp0Nmd6N2gyVnpXcllCbndyR3RlRmVtZmhJM3lHS2VWNzlIdURlNkZQVXJWX0lPaTRMajJ5SkVyUjJGQmd1NERiQ2YzZnJFcTlhR0xFMjltTXRhNExFSEV0RFNTaUNMcnY1Z2M4eFFnSVl3OXF5MEJkYkRnR2dFaHAzVXNRRlVsRG1EN1BJQy1fQk9kRF9tdm0zNnNFZ2lORGhB?oc=5"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3dtT3dVM0FzVWVBU0ZqM2hBWHVGRFBEbW5wRXpZRE5jSFdqY3NZYjBxYTBGc3VtdnZMOTZueWpRcU0zZE00ZkdMLU05TXNaZnE4UmlHOG1jMXJvWG4yQmlmVTl6ZGZhanFRbnpWczB1WlhkeHMwZ1pKbzNRZlNBemRIV0dJUHZ4MFJxV2c2T1JaWjFNaEwzUXl3Y9IBoAFBVV95cUxOcDRKZFA5Y3BCdmVUU2ZCR29QT3EyMUR5RGhjU0gyVWVFaF80UWRzdEpBSnkySGxiRFhndkM2WHBiSWRYS2hYZ1dHeXRRUkVZZ2lyMTlUS3pGbjIxX0JRN0NlYV9QOTdBaXVIc083YndpeEJJNnVSMTAtTFNIb1gwVWhrZlo5cDRkU3NJR0RES1NMSGhNb2I2T01kaEVfWms0?oc=5"
-        },
-        {
-          "outlet": "Arab News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRktfek1wNzFxMGs1Sk9xbnY0dTZOaGZUQlFkZk1KcU9MaldyamRleXZyUzFsZGtzTUppcUZnbWpzUGJsYy11OXRZUDkyUV9sUUdiWW5jYUowUUloQjA3RzBabGdrTHpUem1tTFd0Tmw5SndCWGNGbklkd0d0ZnZ4dTVsbVlQZWJqMldsa0l4dXhNZncxdjdMaQ?oc=5"
-        },
-        {
-          "outlet": "World Socialist Web Site",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tTEwzZlNDd29GbDh4emt4WHBmU3ZJbkVVaWpUUjVUOHdVUGRONkU3MDlNMFlDM0xzUHBaSE5ObmlUYXhOejhlX2d0UXF2ZkdwOHRoZXVZbURhUDk0VVd3UE1VbkliSm9r?oc=5"
-        },
-        {
-          "outlet": "Yeni Safak English",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlRCRGs4czdDVmE1VEZiTkJleUs4amZOeEdqdTFTSnJKT195X2pVemw0dUhQSWhjdWQ3blhJZTN1Mk05dHAzVkcwYVlpdFlfOTVfLWJ6U0tzcW5ERmxpS0JmSUE5QVdaZlpqTmdGd2VXbVNLWjRDWHpaeUJld2xUMTRsbnU0ODZvdlV4dkdoTnVjSUJkZEUw?oc=5"
-        },
-        {
-          "outlet": "The Siasat Daily",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcm5tcmRTQkllelIzdm9haFJXdTRET2FtUjkxdFlCUnNHbDJ0NWNIZDdjM1F4bVRMVnJYRmE3TE1kRTE1dGhRWGQyRzJvcTBnV0c2al8tQWZoejY5SzRFbHQycWplSmEtVVJFTEkzQW1xay1KSEFfVnRHVnJWU3hVS2pLaHI4dG1DWTU4MEt5RmI4Y3lIQ0HSAZsBQVVfeXFMTXdNUUtrSnNxWHFkUjVqZXdFb1N6dFE2bDRPMW9xZi00aWFUdmtSdzVEblZJTXFfVmRvUzMtYUNya3pCd3hmU1ZaNDRxMG1aSDhwS3VxYUZlZjJMd2VXSlY3aVFkaUQtdEQ0b2NneHFNUzc2dkhiQWZHQTZESkVWRExsWkFzZEtaNlNvUkgzNFRkVlBSR21JMlFCMG8?oc=5"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/india-news-live-updates-19-december-2026-delhi-mumbai-lucknow-weather-up-punjab-election-cm-kamal-yojana-up-aadhaar-11012419/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/breaking-news-updates-17-december-2026-india-bengal-coal-mine-blast-delhi-fog-aqi-uttar-pradesh-poll-rally-11009293/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/india-news-updates-16-december-2026-delhi-mumbai-lucknow-rain-up-weather-breaking-news-punjab-elections-11007710/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/bengal-coal-mine-explosion-live-updates-death-toll-workes-trapped-in-paschim-bardhaman-news-suvendu-adhikari-11004644/"
-        },
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://www.indiatoday.in/india/story/asansol-coal-mine-blast-rescue-operation-live-updates-west-bengal-undergound-explosion-death-toll-suvendu-adhikari-3064592-2026-12-19?utm_source=rss"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/west-bengal-asansol-coal-mine-blast-live-updates-death-tolls-rescue-operation-cm-suvendu-adhikari-families-victim-modi-101797642247278.html"
-        },
-        {
-          "outlet": "The Siasat Daily",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnUzSDgwVzNSODVpU1pzVmw0YXNQX2JpX0tGdzlSeS1OMmRWdVVPR3FsYWRkODB5X29JWlhSMDNkVFVWeWtLSUw4S3R5eWtDVjZFSDBUV2JHc2FyV3E0dW0tU1dBZFpPbkxPN3U3b0NEWWZLR0J4aDhrUWt4TGU2ajVTanMzR05kcy01RTVnd9IBlAFBVV95cUxNaUZtRXM1NFFpUURWRm5QbEZEUXVaSW5mdWxfRzh2b0IyZjR3djBDY2ZTVmoyTDRBUkFxOUU5WnFqUXVUck5PWkFqTjJPQmttVnd5X0x3bU5tTEFkckZYVjRmRklLek9BWDFWVDRIX2kwRUFaYkdrYnZZeHZib3cwMHVzTjFQMF8zVHN2OXhwNV94UnNH?oc=5"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-death-updates-december-18/article71834279.ece"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/bengal-mine-blast-deaths-rise-rescue-challenges-equipment-11011103/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/bengal-mine-blast-rescue-teams-inches-closer-to-pockets-where-remaining-miners-could-be-trapped-101797656315334.html"
-        },
-        {
-          "outlet": "Press Trust of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ2FZRzVXYlhWaGdUMnhYdlZOMXlwWWplU3ZyN1JLSFo0UDFHM0FEWlJRYjJ0WVpHaUtDaWJscUVRQmJCeTNuOEp2X2lUVVMzVzNBT2N2QUM0bDRrdFFYcGd1M2lVWl90SWFzWDJBdWRveDhaTHNydEJ0S05yZ18zLVRvX3k3UEFZQ2lmazBwaERaalg5dUlObTVwWm9RUWwwa3U2a0t4b0pnMnRQQjBLWUNxbHN5N3NmdGpkTlZHY0lTSUU3QjRBdDhraVVVcGdFV3ZlTjhlcUVleG9aRjVn?oc=5"
-        },
-        {
-          "outlet": "Press Trust of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY3J2UE5zWF82UmN5LS1fc3oyNE1fV3M0Ql94VkVhd3dtVXFPY2VCenktZm5FejFYN2kwRDFFWTlKckppQVVNZUp0czZraWwyX2paU2lucGRaYVU0TW01Q1ZEdkttY2NzWVNROVM3QVdEbkJ1OTJyN2xfa2JocllkbjhmOE1JbzhSaWE4N1pFOTdaQkc5c0NXcHFqT1lCRDZMdXV6eE1qRmdmSUphcjFvVlU5bWNWZ2pMX3VMb2otT0xqQWFRRG0xMGJjOEdhUnFQcE5wdE83Z01kdw?oc=5"
-        },
-        {
-          "outlet": "Press Trust of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYWRwVHVSQzBaQnExY2FfWndKNjFQb0h2TEZEN0RGbjVFcER1bm1lbE5EdE5iWExrT0FvcnJIbHEtRnZMeVRWYjNtWlJwOFlDRHVNV0JFR0N0aXNsZzMzeV9TaEkzRUxaMFJfZ2IydDVfdzZpNTR4RUFEQ1ZEcjVIZlJCZzYxZDBQamtLODduemRkZEZ2blhCb2xZdG9uMzB1VmdVeEtTMFZmbU0zM2lqYVdZX3VHMDg?oc=5"
-        },
-        {
-          "outlet": "Press Trust of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRXFPNWYyNk42aEt1dVZJMDdYNWRlT1pBMndpMTFJckUzRlVwdGZLRE1ZNnhpYTkyaGxQRTl4a1VENm0zT0lhUnV0OUVHSjdtWlVhUXUyMU5CdnpOQTE2aXNUZHh4SEg2NXhGWVpmXzRvX0lHZy1DZ1BXbHNLTnhyVUcwWVdtSDk5ZTRkSzdOT3gzeUtPdEtFa0I0am1TeV9aWGxFUGp3YU1mLVB6aUJBeUVQRGtCOXVqa0tpdVRFazdFQlVlVWM0TmRuZlJuN1JJTEE?oc=5"
-        },
-        {
-          "outlet": "Press Trust of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWZGZlpiWVY3THFMdDFIci1XVXZ0SFFWNHMxanE5bi1IaEpYVWpmbEprV2dOY0Z5WHpsNU1mNHp1NjV4NDR4aGd2Ylo3RnNwd2J0YjNQMUdzVjhLdEs5OXJqTzFzR1R0TzVoLXpqaU9EX2plNU1Vb085VWJ0ME1qZUdaRXRoRmgxbVdrWHBKVld3MDhENUtoLWF1dU5oM2xaZmwzUmZUcEpPbWxMdG9HZm13ekgzVW5PQm5YenNlTFRUcmVpWWhDTHdUQXhDdjJI?oc=5"
-        },
-        {
-          "outlet": "Press Trust of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZklPWlcyYWJfaEtYdXk5Nnd2VUthRVhGQlBZSkRWQloyenQ1Ul9PX1poRW85SDdPTGRja0pGM1phdUx5NHVEN19JczFLYzNGcmJfM2NXY29pajZkZldaZ1pkLUstTk1FeGgzNnVHeHRYQ0ViYVdmbTVKVVl0VGVoTmJFVHNYSHoxSVF2UHd2TEkyV2xZT1dablJVaU9hM0Q3b0hLbW9UM1kzSnBmN1lxMDVXRkIzYXgzN2dLLW5xaTVnUTVSNEhCdUNpWExJSUdPS0lB?oc=5"
-        }
-      ],
-      "source_count": 14,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "19 Dec 2026, 05:01 PM IST",
-      "brief": "WB mine blast: Rescue teams reach areas where 20 workers feared trapped; 34 of 42 bodies recovered. Covered by 14 outlets, including Reuters and U.S. News & World Report.",
-      "image": "images/wb-mine-blast-rescue-teams-reach-areas-where-20-workers-fear.jpg",
-      "image_kind": "photo",
-      "image_credit": "The Hindu"
-    },
-    {
-      "id": "maharashtra-maintains-lead-in-8th-khelo-india-youth-games-20",
-      "headline": "Maharashtra maintains lead in 8th Khelo India Youth Games 2026 medal tally - News On AIR",
-      "summary": "",
-      "date": "2026-12-19",
-      "scope": "india",
-      "topics": [
-        "india",
-        "sport"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "Olympics",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmFNOWZyQ0tpT3czUXR2T0tiQjlHVnJjZVQwd0pjNGRlcjFBcGFFS3RMdUxMZ1k0YTFDTG9MZ1huS0o1aVkydDJxSnhYT0JYWXpZamdPZnJlNVd1VWhQMVFTUV9GT2xScGpKOUFkSmdvLTcybHY1eEFnMV9aUTFIZGNzOERjamU1QURqaXhFVWV4UQ?oc=5"
-        },
-        {
-          "outlet": "News On AIR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbWk5aGlUdkw0LTF1Z0FqRlBRNU05R3l1aURHdTFkSlZWazVaZl9MLXFic09Lc2lYYnFIZkJsbGRpdEI3UnNGRDVMdWhRYWJiOTIyOEY5VDhMZTlqMUpzWWhyd3Y1NDk4Sl9GQVRRang0dlF1UlJUcERhRXdUYWtaZUZQbzJST1NHWnczV1BoOHdTWF9mOTVfNzlXaUdqSVNBUFE?oc=5"
-        },
-        {
-          "outlet": "ANI News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNek80THgyZF9oYUk2eHJSN3BCaTNueGxxU25BN2g3aUpXUnc0ck1IV0hLVkNUQjdpX2Uza0hNMl9iR0N0VUEyZF9MRldjZHU5Z3NMV3I1NUNzLVppZDF4NGpNSm1WX0Y4VXhOdDR5Z0ZFTnozdEZ5dHVWQktYNUh2NXRQZndVTTZxXzMxNFkyU1FWQTRhVTVkRF8xbDEyMmlkeDRqWWljUVVWR205UFA3ems0Q2FjRjV3?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "19 Dec 2026, 04:43 PM IST",
-      "brief": "Maharashtra maintains lead in 8th Khelo India Youth Games 2026 medal tally. Covered by 3 outlets, including Olympics and News On AIR.",
-      "image": "images/maharashtra-maintains-lead-in-8th-khelo-india-youth-games-20.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
     },
@@ -1812,54 +1746,6 @@
       "image_credit": ""
     },
     {
-      "id": "modi-eisenkot-agree-to-strengthen-ties-in-first-phone-call-a",
-      "headline": "Modi, Eisenkot agree to strengthen ties in first phone call after change of guards in Israel",
-      "summary": "",
-      "date": "2026-12-19",
-      "scope": "india",
-      "topics": [
-        "india",
-        "sport"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "Awaz The Voice",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlg2ajR6RGw1OFYxSGRqd1JvLWliZ0luMmxhYmk3SURRdTJUS0M1TmJPWi1UQWUwZGcwLUlVNjY2V1pHN0hoempuaGluY3BTOE1VdmZNcHItMVFqYVhZNV95NlhSYnBpVkdQNnNvRnlNdjQyX3JjZTQweng1ZVc3Yk8yVE1fUVY4V21ReEI3bmFyNkI4SFMzSmZWUjVZZHJqdEJuejg2OHZCUQ?oc=5"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/pm-modi-speaks-to-new-israel-pm-gadi-eisenkot-congratulates-him-on-taking-charge-101797599282461.html"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/deep-affection-for-india-pm-modi-congratulates-dominica-pm-skerrit-on-re-election/articleshow/136874583.cms"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/national/modi-new-israel-pm-talk-over-phone-both-reaffirm-further-strengthening-ties/article71831460.ece"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/narendra-modi-gadi-eisenkot-phone-call-india-israel-ties-11011903/"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "19 Dec 2026, 04:23 PM IST",
-      "brief": "Modi, Eisenkot agree to strengthen ties in first phone call after change of guards in Israel. Covered by 5 outlets, including Awaz The Voice and Hindustan Times.",
-      "image": "images/modi-eisenkot-agree-to-strengthen-ties-in-first-phone-call-a.jpg",
-      "image_kind": "photo",
-      "image_credit": "The Hindu"
-    },
-    {
       "id": "falling-energy-prices-reversal-in-global-rate-hikes-could-li",
       "headline": "Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank - ANI News",
       "summary": "",
@@ -1902,22 +1788,17 @@
       "headline": "Oklahoma becomes first state to sue Trump administration over withheld Epstein files | Hindustan Times - Hindustan Times",
       "summary": "",
       "date": "2026-12-19",
-      "scope": "india",
+      "scope": "world",
       "topics": [
-        "india"
+        "world"
       ],
-      "needs_india_angle": false,
+      "needs_india_angle": true,
       "india_angle_in_headline": false,
       "sources": [
         {
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMHBDVkhCYXdlSW9PMGpIODJ5UHQzblpNc1ZjYVduWHRCM2dJS1JBTGJLVFhWYlNHZlliNnVza1ozZnkwLVQyUUNqX0o3eW5kZzNiZGJaMHplWGlVcWRUdXJady15VFRUTlpvdmgyR3FubkRuYTVFTG1FSndiN1FUYU1ITVlHT3E3MElhZnEySENIeHZlRFhIaExFSUxhdkFpUEN2U2l6Z3ZfLVU5U19fQTVjamh3N0JWZTdiR0RqWUFhek9za1kweGdSbW5QYkpEVzZlVTgydTVEU3JmVWfSAeMBQVVfeXFMTVJlOFlZM0VFOFFYcDJxTENRdEE1OEpvU1o3WFg3em0zdkVMOWdmdkFpN2YzeEhRUzBDVFE0aG1OSEY3TU9rdmN3ZDZDOUp4UzFpTDJFZE40UUVNM1NuWTNRNVJaTVIxOWtyR3RSNHJQbU9wRWJtRnFsTFd2WXZDQ2RPU0h4X1ZvekdkUml5elhFUHhUcnJGT3paWkJjcGF5NUVpdlZ0Y0NIMm85ODFQRTVTZHVpOWNHcHZpd3E4ZDdJQTJQcjNaMHN3XzNkYnVENDhTX3JMUHNsZUdnTDR0LURSYk0?oc=5"
-        },
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://www.indiatoday.in/world/us-news/story/republican-led-oklahoma-sues-trump-administration-over-epstein-files-after-congress-blow-3064607-2026-12-19?utm_source=rss"
         },
         {
           "outlet": "Hindustan Times",
@@ -1955,13 +1836,14 @@
           "url": "https://www.ndtv.com/world-news/epstein-case-deserves-transparency-so-does-minab-massacre-iran-us-iran-war-12485817#publisher=newsstand"
         }
       ],
-      "source_count": 6,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "19 Dec 2026, 04:15 PM IST",
-      "brief": "Oklahoma becomes first state to sue Trump administration over withheld Epstein files. Covered by 6 outlets, including Hindustan Times and India Today.",
+      "brief": "Oklahoma becomes first state to sue Trump administration over withheld Epstein files. World story — read it for the India impact. Covered by 5 outlets, including Hindustan Times and Times of India.",
       "image": "images/oklahoma-becomes-first-state-to-sue-trump-administration-ove.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "israel-india-face-same-challenges-from-cross-border-terroris",
@@ -1997,8 +1879,8 @@
       "image_credit": ""
     },
     {
-      "id": "vande-bharat-passenger-finds-rubber-band-in-meal-irctc-respo",
-      "headline": "Vande Bharat passenger finds rubber band in meal, IRCTC responds after hush-up claim",
+      "id": "jagran",
+      "headline": "ब‍िहार से गुजरात जाना हुआ आसान, मुंगेर होकर मालदा टाउन और भागलपुर के लिए चलेंगी दो जोड़ी अमृत भारत एक्सप्रेस - Jagran",
       "summary": "",
       "date": "2026-12-19",
       "scope": "india",
@@ -2006,27 +1888,42 @@
         "india"
       ],
       "needs_india_angle": false,
-      "india_angle_in_headline": true,
+      "india_angle_in_headline": false,
       "sources": [
         {
-          "outlet": "NDTV",
+          "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://www.ndtv.com/india-news/woman-finds-plastic-rubber-band-in-vande-bharat-meal-irctc-responds-12487006#publisher=newsstand"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUlQdjlhdHhraGFPdVlKTy04MHRZaFZFMXNFZ282VFA5SkdLN2xsYnN5SHFnVDg1VDFHOUhHXzVLMXIxbDFPQlJ1aXVWczVld0Q4UXItbGVMMVdhMWo0OW9TRlZZUUNYRGFsZk11LUxMeC1UNi1NWlEwdE8xaFk3NVhjeWl4bHIxOGRWVWVra1ItUXo1SFlJRXl1d2k0ZU83azJpalRhX3Z0b0tSQzIzMnhnONIBuAFBVV95cUxNekxHLVhPUk5EdTFsZjM0c1BjMm53LXJCTjBrbHhjY3RpUFRjU0N0NHlSV1V2Y0ZuR0RjLUVKcWVwV0FSZUlGTHhQWHppMjJGRmhjT1ktaVhJSXA0MlluTlFlbEM5djVIUnBOdERHbHdON1BXM2plUjR0NDFNZ1R4MTBUQUwzNVJnQVZpcDBvQWFQM0RlRHJVZ2dWTWdjYmJoSnJTM20wYTZBZ0FwTVBfcS1Qd1MwV3lE?oc=5"
         },
         {
-          "outlet": "India Today",
+          "outlet": "Jagran",
           "type": "news",
-          "url": "https://www.indiatoday.in/trending-news/story/vande-bharat-passenger-finds-rubber-band-in-meal-irctc-responds-after-hush-up-claim-3064702-2026-12-19?utm_source=rss"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTVI1a3hYR0dFX2lCc0dwQlBxeWdRbk53Tl9QQUpraVdDZVBMUkZFSmI0b2lJSEZSSEdfYXZGV3VsN1Z4U2JNU0RNTVUtdldCb0hCVW9QcmU5ODZyUnVUYVFwWEtCS05GYWMyb05LbVYyT2tJdWZ3REppcTlscjBJanNia1lpbTFKNHAxbHRVM0F3SFhGemM4b1FTYm1VR25kT3J1aFhuTGhNX0k?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTXVJTU9lN1BBRHFhTVdPemg3dGVpRTFqUGZDbmFncHZ2SUhRc2I5ZUJyV1ZVRUtpaUJnckFWb3hqMXRlXzAtVDdZWjE1dXlLb0xrb29FNVpjci0wbmQ0Nl9Rd3lSR0NTdmV0UTNzS1JTRzVwRjN6RF9VbFpDUzNQZ21jTk9XY1ZSdk5VSkNLYWJPVkRzU29TcFdEOFJwUWllYjdSSlprN2IwTHVLQVY4NWxxWDgxUW9xLVdBVExvQU1MT0ozcGpDblBtTWdUYnBBeGtZ0gHYAUFVX3lxTE4zTUVjYWpsdlYzR3VYTzFENGhOUmFyOTFheG9wbUNvcXVHTE5UenFXT0xTMmIwNGVfRzdpZnYxa3VZRTlpU3Bta2kzRXAwVFVUd2VaT1pZSW5UaksxckJwZzZHWW9Jd3Y0bHRwQlhyQk1pTS1LQ05LS0ljcU9GZVpUUEQxX0duV3NVZmN6cHdVVmVGal9ZalUyX0pIaENORHppaWJJWDk2V3dlT29MZmItR0Z2TjJuTU9heDZZeFlGdTR5ME1tb3NQbjlLRzlwa2txLTlrWXZvMA?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZC1GeHlHdlNNUVI4YjhiY2FiSHRBZTVXWWdIbThkeE4tcmppb3VXWGZvcmplVU1zR1dSS0ZSRnE1N3JBbjNNV3VSXzJjYUJNX1h5RDVZNTJGcDV2TjIzR00tWnlwd0l0dHp3eWo1VUFxbV9RckRjNDNHVHljLUhiREJzdF9WZnA2RF9JUGtRWWVrZzk3VjBUVzFTc0pzN3BtZHc?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQTdNc0ZTU3V3b1JoQnpXb1JFQmI1YWg5ZlNTTWRvdW56SENacVJxdjNQQmdRS1FiRHY3V2ZRRl9VaUdqb2Q2VmVkdnR1VFJSWnJpbjNQSExwYWpoM1hvMDQyZXVXSnZ5ckdIeDR4YjM5d1I0MS1GVHp3aFhVR1NNekZRX3ExMWNPRzZRRnVNX3N0VVFOMUg2US1RUktVSVRmcUNmWC1peWV4RHFoVF9NalQ0dw?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "19 Dec 2026, 04:12 PM IST",
-      "brief": "Vande Bharat passenger finds rubber band in meal, IRCTC responds after hush-up claim. Covered by NDTV and India Today.",
-      "image_credit": "India Today",
-      "image": "images/vande-bharat-passenger-finds-rubber-band-in-meal-irctc-respo.jpg",
-      "image_kind": "photo"
+      "brief": "ब‍िहार से गुजरात जाना हुआ आसान, मुंगेर होकर मालदा टाउन और भागलपुर के लिए चलेंगी दो जोड़ी अमृत भारत एक्सप्रेस। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और Jagran शामिल हैं।",
+      "image": "images/jagran.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "un-security-council-agrees-to-a-senior-un-official-as-careta",
@@ -2098,8 +1995,46 @@
       "image_credit": ""
     },
     {
-      "id": "delhi-court-grants-four-day-interim-bail-to-umar-khalid-to-b",
-      "headline": "Delhi court grants four-day interim bail to Umar Khalid to be with his ailing mother ahead of heart surgery - ANI News",
+      "id": "china-cancels-premiere-early-screenings-of-dune-part-three-o",
+      "headline": "China Cancels Premiere, Early Screenings of 'Dune: Part Three' Over Reported Dalai Lama Link - U.S. News & World Report",
+      "summary": "",
+      "date": "2026-12-19",
+      "scope": "world",
+      "topics": [
+        "world",
+        "science"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "U.S. News & World Report",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQakpnd09VZWhEZEs2Z3F4S1ZXX3Q5NnA3MGVrX3BpRUpYYWlmbUJKQ1k3NDl5Rm1DYWo1eWtOZHhKNDgxMGQ2S1RhNmY5aGs3Ty00TVBkekphcHBZMjRLODdPSENReWNpbWFqT1d3QU9jVkZfQlVWWkNWeHZadGs5RDBtaDIzTTAxenRjX0dtSWJ5SUtwQUIxZXdMc2JadUU0RzlkOU1aZzIyVHN6Skt1U2w5d1diYUh1aXhvYm9jTDEwWjFWT25NYS1uU0NXUXEtZko4eWxtUmhJdw?oc=5"
+        },
+        {
+          "outlet": "The Guardian",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM3RyTmI4ZWlIZ18zY2NqNWlSdUo0ZVdqMjdOQzBKQy1fRlRJZnE3WWNUMUhici1zUWtRWnJtbHU4NnM2Wl9CUmk5MU9tQmNaWWUyVkpvZGtCOTlrMGFwajREUkJkcENTZWcxclhEWlZJV1phTDZxQ0E4RkR5ZlJXc29hOEhWb0hMa2ZsWWQ3emZHTUNSdUNRWVljNlA2d1d1ZC1WWGx1YmQ1TDI4SkxOQW5iaXp6VXlyVjJKQk5tYlVTcEZ0U2toZ2R3cXhDVEk?oc=5"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/china-cancels-premiere-early-screenings-of-dune-part-three-over-reported-dalai-lama-link-101797675440555.html"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "19 Dec 2026, 03:54 PM IST",
+      "brief": "China Cancels Premiere, Early Screenings of 'Dune: Part Three' Over Reported Dalai Lama Link - U.S. News & World Report. World story — read it for the India impact. Covered by 3 outlets, including U.S. News & World Report and The Guardian.",
+      "image": "images/china-cancels-premiere-early-screenings-of-dune-part-three-o.jpg",
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
+    },
+    {
+      "id": "umar-khalid-gets-4-day-interim-bail-to-attend-to-mother-ahea",
+      "headline": "Umar Khalid gets 4-day interim bail to attend to mother ahead of heart procedure - India Today",
       "summary": "",
       "date": "2026-12-19",
       "scope": "india",
@@ -2110,19 +2045,14 @@
       "india_angle_in_headline": true,
       "sources": [
         {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY0Q1N1lGRTJxbk8wRzcxMnZxT010RnlfWV9LV1lkTWR0STF0VVBsZWJOWlVvLWlGMEJnNGNHOWRCdmhxeGV0eks5OVNyUjZieFY1bzZicHNCNmxCWUpGdDBMck1BTi1Na2I3Si0zZ1RuN2p2alJ4Skc3em9JMGdUd2xTQVEyOU9BTXdJYkMzSE4yUTRzYVlRSm5HM1BqN2ZsQ2pkbllQNW5IYWJjSWxfb3hvdU1SdkpjVWRvOWNhY0JVN3PSAcMBQVVfeXFMT2NENTdZRkUycW5PMEc3MTJ2cU9NdEZ5X1lfS1dZZE1kdEkxdFVQbGViTlpVby1pRjBCZzRjRzlkQnZocXhldHpLOTlTclI2YnhWNW82YnBzQjZsQllKRnQwTHJNQU4tTWtiN0otM2dUbjdqdmpSeEpHN3pvSTBnVHdsU0FRMjlPQU13SWJDM0hOMlE0c2FZUUpuRzNQajdmbENqZG5ZUDVuSGFiY0lsX294b3VNUnZKY1VkbzljYWNCVTdz?oc=5"
-        },
-        {
           "outlet": "The Siasat Daily",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQampnclFfSHY4aTZkNzJ4MGxxc1pkRDcyUkllQVdUX2Ewc3hPVXZ4Z3ptM3RhalJVYmstaTI1ck9sTGVkdGxzeVJCdmRKR0hPWnRPNXVBRjVldVA1d0kteU1GemdaM0QyMVdOZFVNWDJCZlhxU2F6MTRmMk15anNPNWpEQl9wUVQ3dlYzb3dxaHg5WkR5bzY2STFn0gGfAUFVX3lxTE5famQ5OFVjVkpjTFM4N1Z4djNheXJjNkFsTmVXbzBzNXZGUWdtOUdVd2JIQXc2U0F1TXZQNEF2QUgyVm9ZaXZLY0FXT1ROSkIyZXJTcUpIZ3E3VVRyMFFfc0Zkano4VHhWdWlITV9YY0Q3VkU5N2RVbXp0VndkTWI0V0JpLXZrN2N6clNrWGM0OG5lMmNvRjd6dnl4Rk9lWQ?oc=5"
         },
         {
-          "outlet": "ANI News",
+          "outlet": "India Today",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSnpzN3ZucW5BNDNtRFlxdFo4NWt0SUp2bUNLbTVOVHZROWRXUFJZUDJrS25oRzBta2c1ZWphQVY1Q1k5QTd5SDlzRVlaM1lIY2dXSk44V0UyaE9sZW5jZURkLVhaWGZYX21OUDBXU1hBVTBjWnNwN2JEWTAtOXlDc21vNGNkUHlVcE9MUjNXUEhaSk1wXzRHcmNwT3ZZOTltWkk0SU1UUUdqUDlTNVZqVmx1VU1YRzFiTkpIYnl4elV2NmkxbExUYmRUT3RxUUMyVFVKaEQtSmxEaHI3V2dSeUtlQWp6aGIxS3NmWmtCZFprWXRNTld6YnN6X3FidEx5Q0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY0Q1N1lGRTJxbk8wRzcxMnZxT010RnlfWV9LV1lkTWR0STF0VVBsZWJOWlVvLWlGMEJnNGNHOWRCdmhxeGV0eks5OVNyUjZieFY1bzZicHNCNmxCWUpGdDBMck1BTi1Na2I3Si0zZ1RuN2p2alJ4Skc3em9JMGdUd2xTQVEyOU9BTXdJYkMzSE4yUTRzYVlRSm5HM1BqN2ZsQ2pkbllQNW5IYWJjSWxfb3hvdU1SdkpjVWRvOWNhY0JVN3PSAcMBQVVfeXFMT2NENTdZRkUycW5PMEc3MTJ2cU9NdEZ5X1lfS1dZZE1kdEkxdFVQbGViTlpVby1pRjBCZzRjRzlkQnZocXhldHpLOTlTclI2YnhWNW82YnBzQjZsQllKRnQwTHJNQU4tTWtiN0otM2dUbjdqdmpSeEpHN3pvSTBnVHdsU0FRMjlPQU13SWJDM0hOMlE0c2FZUUpuRzNQajdmbENqZG5ZUDVuSGFiY0lsX294b3VNUnZKY1VkbzljYWNCVTdz?oc=5"
         },
         {
           "outlet": "The Hindu",
@@ -2133,11 +2063,6 @@
           "outlet": "NDTV",
           "type": "news",
           "url": "https://www.ndtv.com/india-news/umar-khalid-gets-4-day-interim-bail-to-meet-ailing-mother-12486954#publisher=newsstand"
-        },
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://www.indiatoday.in/india/story/umar-khalid-interim-bail-mother-heart-procedure-delhi-court-ptag-3064788-2026-12-19?utm_source=rss"
         },
         {
           "outlet": "Hindustan Times",
@@ -2155,13 +2080,13 @@
           "url": "https://timesofindia.indiatimes.com/india/2020-delhi-riots-court-grants-4-days-interim-bail-to-umar-khalid-to-attend-to-ailing-mother/articleshow/136873214.cms"
         }
       ],
-      "source_count": 7,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "19 Dec 2026, 03:48 PM IST",
-      "brief": "Delhi court grants four-day interim bail to Umar Khalid to be with his ailing mother ahead of heart surgery. Covered by 7 outlets, including India Today and The Siasat Daily.",
+      "brief": "Umar Khalid gets 4-day interim bail to attend to mother ahead of heart procedure. Covered by 6 outlets, including The Siasat Daily and India Today.",
       "image_credit": "The Hindu",
-      "image": "images/delhi-court-grants-four-day-interim-bail-to-umar-khalid-to-b.jpg",
+      "image": "images/umar-khalid-gets-4-day-interim-bail-to-attend-to-mother-ahea.jpg",
       "image_kind": "photo"
     },
     {
@@ -2298,18 +2223,13 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/india-news/massive-disenfranchisement-rahul-gandhi-kharge-write-to-pm-modi-seek-sir-debate-in-winter-session-101797662871315.html"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/kharge-rahul-write-to-pm-modi-seek-debate-on-tribal-rights-sir-in-parliament-winter-session/articleshow/136870724.cms"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "19 Dec 2026, 03:46 PM IST",
-      "brief": "'Massive disenfranchisement': Rahul Gandhi, Kharge write to PM Modi, seek SIR debate in winter session. Covered by 3 outlets, including The Hindu and Hindustan Times.",
+      "brief": "'Massive disenfranchisement': Rahul Gandhi, Kharge write to PM Modi, seek SIR debate in winter session. Covered by The Hindu and Hindustan Times.",
       "image": "images/massive-disenfranchisement-rahul-gandhi-kharge-write-to-pm-m.jpg",
       "image_kind": "photo",
       "image_credit": "The Hindu"
@@ -2392,36 +2312,35 @@
       "image_credit": "The Hindu"
     },
     {
-      "id": "world-squash-team-championships-2026-india-men-bag-historic-",
-      "headline": "World Squash Team Championships 2026: India men bag historic bronze medal - Olympics",
+      "id": "bbc",
+      "headline": "कैसे बनेगा भारत का नया चुनावी नक़्शा, क्या रुक सकती है 'जेरिमेंडरिंग'? - BBC",
       "summary": "",
       "date": "2026-12-19",
       "scope": "india",
       "topics": [
-        "india",
-        "sport"
+        "india"
       ],
       "needs_india_angle": false,
-      "india_angle_in_headline": true,
+      "india_angle_in_headline": false,
       "sources": [
         {
-          "outlet": "Olympics",
+          "outlet": "BBC",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZXpLV3hEcUM5dkkyOU9hSV9MUW1YTTg5dGgwVHJjUUVMcnl5THFLa0NqTFYtNTNhblpsNXRmYWZINFhEVDdwNjJ4TzhfZ2lZdVVWcm5HSi15YURSY3VMRUI3OC1Zb1VkMDZpdGkxdkNDRWExZHdlaU1XR2tXaUpHdVdLTXVLMXUyMzI0OXFRSzNIZmtfcWtSMjAwd1g3UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xRW16MHNESGdKQ1J1bTlsSEpNd2ZqcnEtNzVWWUlDYmhza1c2X3JKa2x4emtEOU1mTWN1RWpvaG5DVjd4dkd1emZ0TFNGaldadzlSWDFkZ25BSEtO0gFiQVVfeXFMTUZqWWlHY2s1bDk1bFhmZ1Z5Rnh4ckJBajhuakZqdzJNbWR2RlUtZVMxb1B2Nm9PbDVZcXVpUXVqREh0Q0tPRmx5Sk8tSGtVUV9Ma3VpU1pmRVhMWkFXS00xLVE?oc=5"
         },
         {
-          "outlet": "Awaz The Voice",
+          "outlet": "orfonline.org",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0w3Q2VvbkpkcDh3NTZjUGhXMk51WS1uQms4TWNnb3VGQkxSWFVkbmIxcXlOTHhXTGd0ZHAtRDA3S2l6ODRwaWQ2TlBlZTh0Ty1obHhOOEJTaTVqSllnT0lsc1kzRWVIamFuT1l2dmRhWTVzWUdoeEc3WTNGYlJROEpWUHlsSjNGcVVYT0UxOTMwbERZdFpiLVBPdW9jODMyRzJsdjZ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHQxMGNteTEtbHk1d2drNGJzX3pVM0I4LXhhSkhSVWdQbF8yQWZ2Sk5NOTJiM1ptUnBrYWVaLWVoeFBJNjN5MzJrRGNUZWplWDJ5MWp3aTdPSGhpWGJsVTJORi1Wc0FJRWxrQjJLdTNGWEtaeDZTT3FYMlpQalRURS0yU2d4VVZ5clVyYk91VzdCdEQ5WGJ3ZDNxUjdlY1l5b241RDNrQkFHUVE?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 03:32 PM IST",
-      "brief": "World Squash Team Championships 2026: India men bag historic bronze medal. Covered by Olympics and Awaz The Voice.",
-      "image": "images/world-squash-team-championships-2026-india-men-bag-historic-.jpg",
-      "image_kind": "placeholder"
+      "published_at_ist": "19 Dec 2026, 03:24 PM IST",
+      "brief": "कैसे बनेगा भारत का नया चुनावी नक़्शा, क्या रुक सकती है 'जेरिमेंडरिंग'? इसे BBC और orfonline.org ने रिपोर्ट किया है।",
+      "image": "images/bbc.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "strongest-el-ni-o-in-76-years-could-cost-india-1-2-lakh-cror",
@@ -2457,38 +2376,6 @@
       "image_credit": ""
     },
     {
-      "id": "i-m-a-proud-punjabi-and-indian-guru-randhawa-breaks-silence-",
-      "headline": "'I'm a proud Punjabi and Indian': Guru Randhawa breaks silence after firing outside ancestral home",
-      "summary": "",
-      "date": "2026-12-19",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://www.indiatoday.in/entertainment/music/story/singer-guru-randhawa-says-firing-outside-his-village-home-cannot-shake-his-love-for-punjab-and-india-3064771-2026-12-19?utm_source=rss"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/im-a-proud-punjabi-and-indian-guru-randhawa-breaks-silence-after-firing-outside-ancestral-home/articleshow/136873276.cms"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 03:12 PM IST",
-      "brief": "'I'm a proud Punjabi and Indian': Guru Randhawa breaks silence after firing outside ancestral home. Covered by India Today and Times of India.",
-      "image_credit": "India Today",
-      "image": "images/i-m-a-proud-punjabi-and-indian-guru-randhawa-breaks-silence-.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "news-on-air",
       "headline": "भारत तथा श्रीलंका के बीच तीन मैचों की एकदिवसीय शृंखला का निर्णायक मैच आज अहमदाबाद में - News On AIR",
       "summary": "",
@@ -2500,6 +2387,11 @@
       "needs_india_angle": false,
       "india_angle_in_headline": false,
       "sources": [
+        {
+          "outlet": "BBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZaWpUQjFQOFA4Q0l2WGt6eVV6bTZOSDluRjBEbDhjblhFZUhTNGM2dVlldzVFT2RYdzhDa0VLS0VpakZQS1ctTjkyLUVyRUdZS3RPakw1aw?oc=5"
+        },
         {
           "outlet": "DD News",
           "type": "news",
@@ -2516,45 +2408,14 @@
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN2tlTXRUbHF1clpvb1A3aE9IRmVIRjUyMGxqaC1HLXdoaG1MWi1GTWlocHpzNVVaRThjRm9hbDA2alV1b21sWlRKZUNtRW5JclFjd0ExU2podzVGNkpGci1ib2l1SEZ3S2VRZHpaOXdUR3VabU9qdUlnT3NFQ0tVaFdOYUpaSldaN3UzaV9VT3ExR0JDMTgydEhYdnJRRFl2NjdOTkxTVXhETDBySE9pNUJWR2YyQ3lzTzlfM2c4dWw3dkJlRklnUNIBzgFBVV95cUxNVGtXbU9xZ2tMbDdrQVZpOWsxZFk4ZHdGVkZieGJHd2hzMG1vZzFDTWJtN2FaYTZTN0E0OWktVlEtQmJiUVpKQUp3V3FBcXFFa2tDdWZQd1BqS1hmZ2RnQ2x2bjJBVTJDNExjUG1NcTNsbzJvSDVxa2lGZkRyRV9jWDNRX3hFUEVHLWllc1RLZE1FVV9pRDFiN20zeTZERm5pbXRBZEJHdkRBaXhwVU5KNkdKMHJDUWJaZEZEMTVlNlFWZXdnbGJ3ZkdveFhyZw?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "19 Dec 2026, 03:06 PM IST",
-      "brief": "भारत तथा श्रीलंका के बीच तीन मैचों की एकदिवसीय शृंखला का निर्णायक मैच आज अहमदाबाद में। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें DD News और News On AIR शामिल हैं।",
+      "brief": "भारत तथा श्रीलंका के बीच तीन मैचों की एकदिवसीय शृंखला का निर्णायक मैच आज अहमदाबाद में। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें BBC और DD News शामिल हैं।",
       "image": "images/news-on-air.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "lost-your-nta-scorecard-check-new-rules-fees-and-how-to-get-",
-      "headline": "Lost Your NTA Scorecard? Check New Rules, Fees And How To Get A Duplicate",
-      "summary": "",
-      "date": "2026-12-19",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/education/nta-changes-duplicate-scorecard-rules-discontinues-physical-copies-check-new-rules-how-to-get-12486571#publisher=newsstand"
-        },
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://www.indiatoday.in/education-today/news/story/nta-duplicate-scorecard-2026-digital-email-no-physical-copies-3064772-2026-12-19?utm_source=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 02:49 PM IST",
-      "brief": "Lost Your NTA Scorecard? Check New Rules, Fees And How To Get A Duplicate. Covered by NDTV and India Today.",
-      "image": "images/lost-your-nta-scorecard-check-new-rules-fees-and-how-to-get-.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "a-pregnant-wife-s-wait-a-mother-s-relief-families-on-edge-am",
@@ -2744,11 +2605,6 @@
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUEVTLUo5VlYwUHQ5NFctWGRadVV2anBpTmxiU3VlMmN0NG5JdExaNVhxdGowVk92a2R5d1h5NTdzRWR6aEsyWGtCQXc3RTBXdWsxOWdFcTlVT29DQURiaTlSdUljRmFiWm05REF2bmxzNnZDQURXLTNKdWtSSVhybFBoQlB4ZHVESk5CaEJubXZpS0tZSFRBU1VqNFnSAaIBQVVfeXFMTlgxSC15Nmhwc0JWN2dkLVhvTjk5OWpfUnFMYi1GOWlaWmF1T3FwejZnZlZveExuM3h6aHM5N082bUVfVTBiMXB1QUM0S2dTdHJyYVdNSWpTdEU2cEJVclZncUFHMmU0TllPa2NlWFFYRjFHOFJYOTYxT21WRXo3VW9maTB3WlRfYUxnbUZPNDkyM3BwekhnWjlLdnNRX3ZQc1JR?oc=5"
         },
         {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-hospitalisation-in-pune-fever-weakness/article71834285.ece"
-        },
-        {
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/india-news/rohit-pawar-hospitalised-in-pune-with-fever-after-tractor-rally-overnight-protest-in-nagpur-101797658651471.html"
@@ -2759,55 +2615,46 @@
           "url": "https://timesofindia.indiatimes.com/india/ncpsps-rohit-pawar-hospitalised-after-farmers-rally-overnight-vidhan-bhavan-protest-in-nagpur/articleshow/136871398.cms"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "19 Dec 2026, 02:19 PM IST",
-      "brief": "NCP(SP)'s Rohit Pawar hospitalised after farmers' rally, overnight Vidhan Bhavan protest in Nagpur. Covered by 4 outlets, including The Siasat Daily and The Hindu.",
+      "brief": "NCP(SP)'s Rohit Pawar hospitalised after farmers' rally, overnight Vidhan Bhavan protest in Nagpur. Covered by 3 outlets, including The Siasat Daily and Hindustan Times.",
       "image": "images/ncp-sp-s-rohit-pawar-hospitalised-after-farmers-rally-overni.jpg",
       "image_kind": "photo",
       "image_credit": "The Hindu"
     },
     {
-      "id": "jagran",
-      "headline": "ब‍िहार से गुजरात जाना हुआ आसान, मुंगेर होकर मालदा टाउन और भागलपुर के लिए चलेंगी दो जोड़ी अमृत भारत एक्सप्रेस - Jagran",
+      "id": "maharashtra-maintains-lead-in-8th-khelo-india-youth-games-20",
+      "headline": "Maharashtra maintains lead in 8th Khelo India Youth Games 2026 medal tally - News On AIR",
       "summary": "",
       "date": "2026-12-19",
       "scope": "india",
       "topics": [
-        "india"
+        "india",
+        "sport"
       ],
       "needs_india_angle": false,
-      "india_angle_in_headline": false,
+      "india_angle_in_headline": true,
       "sources": [
         {
-          "outlet": "Prabhat Khabar",
+          "outlet": "Olympics",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUlQdjlhdHhraGFPdVlKTy04MHRZaFZFMXNFZ282VFA5SkdLN2xsYnN5SHFnVDg1VDFHOUhHXzVLMXIxbDFPQlJ1aXVWczVld0Q4UXItbGVMMVdhMWo0OW9TRlZZUUNYRGFsZk11LUxMeC1UNi1NWlEwdE8xaFk3NVhjeWl4bHIxOGRWVWVra1ItUXo1SFlJRXl1d2k0ZU83azJpalRhX3Z0b0tSQzIzMnhnONIBuAFBVV95cUxNekxHLVhPUk5EdTFsZjM0c1BjMm53LXJCTjBrbHhjY3RpUFRjU0N0NHlSV1V2Y0ZuR0RjLUVKcWVwV0FSZUlGTHhQWHppMjJGRmhjT1ktaVhJSXA0MlluTlFlbEM5djVIUnBOdERHbHdON1BXM2plUjR0NDFNZ1R4MTBUQUwzNVJnQVZpcDBvQWFQM0RlRHJVZ2dWTWdjYmJoSnJTM20wYTZBZ0FwTVBfcS1Qd1MwV3lE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmFNOWZyQ0tpT3czUXR2T0tiQjlHVnJjZVQwd0pjNGRlcjFBcGFFS3RMdUxMZ1k0YTFDTG9MZ1huS0o1aVkydDJxSnhYT0JYWXpZamdPZnJlNVd1VWhQMVFTUV9GT2xScGpKOUFkSmdvLTcybHY1eEFnMV9aUTFIZGNzOERjamU1QURqaXhFVWV4UQ?oc=5"
         },
         {
-          "outlet": "Jagran",
+          "outlet": "News On AIR",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTVI1a3hYR0dFX2lCc0dwQlBxeWdRbk53Tl9QQUpraVdDZVBMUkZFSmI0b2lJSEZSSEdfYXZGV3VsN1Z4U2JNU0RNTVUtdldCb0hCVW9QcmU5ODZyUnVUYVFwWEtCS05GYWMyb05LbVYyT2tJdWZ3REppcTlscjBJanNia1lpbTFKNHAxbHRVM0F3SFhGemM4b1FTYm1VR25kT3J1aFhuTGhNX0k?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTXVJTU9lN1BBRHFhTVdPemg3dGVpRTFqUGZDbmFncHZ2SUhRc2I5ZUJyV1ZVRUtpaUJnckFWb3hqMXRlXzAtVDdZWjE1dXlLb0xrb29FNVpjci0wbmQ0Nl9Rd3lSR0NTdmV0UTNzS1JTRzVwRjN6RF9VbFpDUzNQZ21jTk9XY1ZSdk5VSkNLYWJPVkRzU29TcFdEOFJwUWllYjdSSlprN2IwTHVLQVY4NWxxWDgxUW9xLVdBVExvQU1MT0ozcGpDblBtTWdUYnBBeGtZ0gHYAUFVX3lxTE4zTUVjYWpsdlYzR3VYTzFENGhOUmFyOTFheG9wbUNvcXVHTE5UenFXT0xTMmIwNGVfRzdpZnYxa3VZRTlpU3Bta2kzRXAwVFVUd2VaT1pZSW5UaksxckJwZzZHWW9Jd3Y0bHRwQlhyQk1pTS1LQ05LS0ljcU9GZVpUUEQxX0duV3NVZmN6cHdVVmVGal9ZalUyX0pIaENORHppaWJJWDk2V3dlT29MZmItR0Z2TjJuTU9heDZZeFlGdTR5ME1tb3NQbjlLRzlwa2txLTlrWXZvMA?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQTdNc0ZTU3V3b1JoQnpXb1JFQmI1YWg5ZlNTTWRvdW56SENacVJxdjNQQmdRS1FiRHY3V2ZRRl9VaUdqb2Q2VmVkdnR1VFJSWnJpbjNQSExwYWpoM1hvMDQyZXVXSnZ5ckdIeDR4YjM5d1I0MS1GVHp3aFhVR1NNekZRX3ExMWNPRzZRRnVNX3N0VVFOMUg2US1RUktVSVRmcUNmWC1peWV4RHFoVF9NalQ0dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbWk5aGlUdkw0LTF1Z0FqRlBRNU05R3l1aURHdTFkSlZWazVaZl9MLXFic09Lc2lYYnFIZkJsbGRpdEI3UnNGRDVMdWhRYWJiOTIyOEY5VDhMZTlqMUpzWWhyd3Y1NDk4Sl9GQVRRang0dlF1UlJUcERhRXdUYWtaZUZQbzJST1NHWnczV1BoOHdTWF9mOTVfNzlXaUdqSVNBUFE?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "19 Dec 2026, 02:06 PM IST",
-      "brief": "ब‍िहार से गुजरात जाना हुआ आसान, मुंगेर होकर मालदा टाउन और भागलपुर के लिए चलेंगी दो जोड़ी अमृत भारत एक्सप्रेस। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और Jagran शामिल हैं।",
-      "image": "images/jagran.jpg",
-      "image_kind": "photo",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 02:16 PM IST",
+      "brief": "Maharashtra maintains lead in 8th Khelo India Youth Games 2026 medal tally. Covered by Olympics and News On AIR.",
+      "image": "images/maharashtra-maintains-lead-in-8th-khelo-india-youth-games-20.jpg",
+      "image_kind": "placeholder",
       "image_credit": ""
     },
     {
@@ -2975,14 +2822,14 @@
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVHFrSWJoR2Z0dElRRVhWT3R5N1VyeFJhNklzbmhYMG52eG5xWHdnaUJVcDlFekxSWGxyZHFjMWotOU1Oc19JbFBVZWprWlktaElzMnoxOW5QZUs2NHRtYzQwU21ZdUtrZUlBS19ONUpkTV9NNkZvaWx6UUwtUmJlSnJ5QUxwejBsa2cxUFF3VjI3dkg2QURqMVhMWkJ4VEZJWDVCZUR2R2EyZkNsWGNYZ1dscHZNTGRtMUhhZEJPakJqQUNTTHVoa0hLMS1ZQW1NMzh1cWI5WWR0NWlZQnlSNdIB5gFBVV95cUxPRHVjMmJ1ZEFEUnBxWWRUOFBWb2FucHpPU2pENHlvbTVCSUFVZzdwb2RKN3MzR002anhZTUx1QzRUS1lrWnZJVXQydUFnUDJyNjJSSl94b1VxR3gxYUxmb3pXUHhmcDhIV2N2dzhaT1lEVE1sLW9CSmtzdV9BUVJBMEMtZmFHN21GRGJudkhvaEpwbFNmOFNhRmduVU1iQXFGR0pjUU52WWh2NUNvTFJuX1JWaFpzMDFoQzMtRUh4UU43ODhWUWdfdU03cm4xRW9nSER6X3RFbktVRFY0RzlwZ0FzUlVKZw?oc=5"
         },
         {
-          "outlet": "The Economic Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOenU3Ynd1TUFENzJQTE5lb0hLREJhdEVsOXV0Z3lBcUc1MEF3RnFnejlaaGR2eDlpNlQ2SnNfNHMxVDctQzhCZkxvX3h5aGFmSjROVFpUbVRKc1pxamE1ME5hemNUdVBPaVNXazVKOVZiTDRlM1lvejV2N3RtZGgyZ2hwUTZxeF9oMm1jTUM2ZVVWYnB6YmVUTi1nYVZzV1N4elZ4UDdEX19ZRUQ0RUplcThVQXhoYWd4SFZTejBBUHhaT1JiTzdmY0ZhX2lPSjc5WDRGNmtBdXJUeU9BbkhOekpEWjdIZ9IB6wFBVV95cUxQbUtTRXhUdHZVM1doaWV0RmR0Unk5MG9XNzdoQ0ZHNk5JQjFJc0hFcHNmMHJyUUZvZk1xT3FkR3dQWkRKaWdycGlPUnppa0ZYcnJ3S0c5ckFHd2Rza3B2MTUyY0d2azkxR25jb2lpY0ZoX2JoYnozcW9zM3dUTXB0cmJxVXlFdTNyUldsZmkwd1hhV0JZQXlqYjZtRmhGSEF2S2VIQ1h1dlBpX2tFdzQtVF9XeW45ODZOOGN3WnNHbDd0bGhBRGJESEZzckw5ZlNFZm1yWi1xbUxUQkszU0wybzJvM0hBYUhTeWdR?oc=5"
-        },
-        {
           "outlet": "Eastern Mirror",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTUdQMlMxNi1IUy11Z2xMdndaVjhTLXlvdXNsdGxCcENMUXRzMXJOekRPNDMzZlFRdC1HemgyN2k1OFFxc2JQdFNicmpGVi1EVFJ4LVRqVkNrTG1NNzlpc0JONDJDb1V1eUNDaG9JS0lPSmNQN2RHR2swd3kxLUwzaHBVVU50c3ZhYzdFUGVmdTdMOXYzWUZZdm9GSkNBMHVDOXJHLS0zMDREekdBMXVYM2Z6VjNMdw?oc=5"
+        },
+        {
+          "outlet": "The Economic Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOenU3Ynd1TUFENzJQTE5lb0hLREJhdEVsOXV0Z3lBcUc1MEF3RnFnejlaaGR2eDlpNlQ2SnNfNHMxVDctQzhCZkxvX3h5aGFmSjROVFpUbVRKc1pxamE1ME5hemNUdVBPaVNXazVKOVZiTDRlM1lvejV2N3RtZGgyZ2hwUTZxeF9oMm1jTUM2ZVVWYnB6YmVUTi1nYVZzV1N4elZ4UDdEX19ZRUQ0RUplcThVQXhoYWd4SFZTejBBUHhaT1JiTzdmY0ZhX2lPSjc5WDRGNmtBdXJUeU9BbkhOekpEWjdIZ9IB6wFBVV95cUxQbUtTRXhUdHZVM1doaWV0RmR0Unk5MG9XNzdoQ0ZHNk5JQjFJc0hFcHNmMHJyUUZvZk1xT3FkR3dQWkRKaWdycGlPUnppa0ZYcnJ3S0c5ckFHd2Rza3B2MTUyY0d2azkxR25jb2lpY0ZoX2JoYnozcW9zM3dUTXB0cmJxVXlFdTNyUldsZmkwd1hhV0JZQXlqYjZtRmhGSEF2S2VIQ1h1dlBpX2tFdzQtVF9XeW45ODZOOGN3WnNHbDd0bGhBRGJESEZzckw5ZlNFZm1yWi1xbUxUQkszU0wybzJvM0hBYUhTeWdR?oc=5"
         },
         {
           "outlet": "NDTV Profit",
@@ -3103,44 +2950,6 @@
       "image_credit": ""
     },
     {
-      "id": "rare-markhor-rescued-near-loc-in-baramulla-set-to-be-release",
-      "headline": "Rare Markhor rescued near LoC in Baramulla, set to be released into Dachigam Sanctuary - Kashmir Independent Media Service",
-      "summary": "",
-      "date": "2026-12-19",
-      "scope": "india",
-      "topics": [
-        "india",
-        "defence"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "Kashmir Independent Media Service",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVjE5cTVUZVA3UGRESTJvVGtfbVEtaGMxbG1Fa0VuUEhvM051VktHUmw5ZE9GOXFZVVZBLVRzSlRQWnllYlBEUHVESmQ2Q0l5Ung1QllabFl0SFVsNURWUU90YUYzbVlybWRqbXZzQ2NBTXRSX3EwT1JsZElnWFA4Mnd6T3FndnZtajZuVjNxSWF5czFTZ0VXM05fQkY0NHljQTFha082OUJGNWRnVE5R?oc=5"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/rare-markhor-goat-rescued-near-loc-in-j-k-s-baramulla-to-be-released-in-dachigam-wildlife-sanctuary-101797613650656.html"
-        },
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://www.indiatoday.in/newsmo/short-videos/injured-markhor-rescued-near-loc-in-uri-3064739-2026-12-19?utm_source=rss"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "19 Dec 2026, 01:54 PM IST",
-      "brief": "Rare Markhor rescued near LoC in Baramulla, set to be released into Dachigam Sanctuary. Covered by 3 outlets, including Kashmir Independent Media Service and Hindustan Times.",
-      "image": "images/rare-markhor-rescued-near-loc-in-baramulla-set-to-be-release.jpg",
-      "image_kind": "photo",
-      "image_credit": "Hindustan Times"
-    },
-    {
       "id": "36-hour-india-mauritius-joint-operation-on-the-indian-ocean-",
       "headline": "36-hour India-Mauritius joint operation on the Indian Ocean ends with  ₹1,050 crore drug bust",
       "summary": "",
@@ -3252,71 +3061,6 @@
       "image_credit": ""
     },
     {
-      "id": "rbi-likely-to-hold-rates-steady-until-union-budget-shift-sta",
-      "headline": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research - The Economic Times",
-      "summary": "",
-      "date": "2026-12-19",
-      "scope": "india",
-      "topics": [
-        "india",
-        "economy"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "BusinessLine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUEVmdjFZbml4MnN6QWlkUXpIRHJZOXVfRFpMaXZtY3pIRkpjcy1OQjJSQ2gyVWM1TjBZWUhKc3dvYzVLekhuM3BSTHp3RmxKZnhSMnBEcHVhb2p0SG1nTExUODZxbHp0QjduR016dGIzUGtzc0Izc2pzemQ3b2gyVWlRV0hjM1JINUV1ZmFEZHEtdjA3MUlJNlA1UkxOa2RsazlYM3FnMXRCSWdlZGlJbEJDUW5OVDh0THdFekhWOFVsenh1ejlvZENobVRab1JkZ0RSaDE5TUkwNWVpRlRyUDE4dXdQN1VFUFlINlF5bHozNE5I0gH7AUFVX3lxTE40UXFoeUpHSVZ4c05JQkc5TDdWdXFHNEpxQS11YkZOQ3lwR0p0ejhaUUVGMDhKc1FsYW5IOUdRZ3NJWWlTSDdpajQ5SFNqOUxxZWlsMG5OdHlHTVZZUzFQSmR2T2FYZE5CNHNLaU1sYTFiUC1lX243NDBIV3doYXcxNlZucVZNVnlpZ0Jpa0o3cW00QjZkejVRYUJ3OGZsTm0yaWpsWTgyMkd4T1FMTHFaSFJtVFJPUFZvT2lwclI5VVNiMjhLd2tSTUk4WTFKV0lOcjBpV0lzWDF5NGtGVkhiSG8xc2IyRXFSa0RuSXNXbEkybVExdEdVX3c0?oc=5"
-        },
-        {
-          "outlet": "The Economic Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNM2IzT2NEWnVyeDFHWUJRNnhHUEFSaV95M3haT2VzMkdobTBuc2JZV2NxeGRwMUVNZ2Ewamc3NEt4aG9OQ0RvOUprcmR6UFJYNGZDam1qNWRCVWh4b2hyOEt1T2JNZkRsWHBPbVU4bTBmN1dFZ3dJNnF5UmstNmZEYndqeGlvT3YyZ1BUZlBfXzJycnJYemhVQ1dLdFRKNjBjT2I0cE9iOXprSzJvb1RrSXZiTTRUWm5ZeDhjWlUwbnEyczZ5RE1oYUxjUUp0bk5Sbm5iTVI1M1lwRVdiZUplVEZPQk1xYThPTF9WODJ5c2psWm45WjhkM0QwWDVoUDJqZzhscEJrQTM2Ykdub2FaZThPeUNIVkxHNmhaRG1SSHVZb3dhMzhUU1RQSFNWVWxHZlJneWNQbnNJeDJKMlNLd3MxLXdhMHVhSWVSU1kwRWRHdTFuTVhsdDNfX0xUUdIB-gFBVV95cUxQWnMwQ1UwcEwtaUNTOHkxMkEyR0RvbzVSQWVFUk4zTm1MVEU0a1ZMNkdhbFZrT1dUNk9hLW45b3N3d2pmWjdfajRHTTZXOXBrZU9hWWp4ZkVFMmZvN054ZVNSazdEWTlUTHFLcEViNzJLRldkcTJqOFdrQTI1OTQ0NjdKRmZMejczZXZIUlhMSklCakpsTWNQSnZEOTFHaGd2M0xvM3FoMEZWWlR2RGFHQ0tjYmR5UENYWEpIaUFCcmx1NTFHdEJxWG1GWEVZQU12dUxnQ0Ixam9HNjctM3FoNFNjR0wwOUJHN3o5TjdHbkZmekZwamF1b1Z3?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 01:41 PM IST",
-      "brief": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research. Covered by BusinessLine and The Economic Times.",
-      "image": "images/rbi-likely-to-hold-rates-steady-until-union-budget-shift-sta.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "fashion-week-in-goa-kanhaiya-kumar-s-jibe-at-smriti-irani-sp",
-      "headline": "‘Fashion week in Goa?’ Kanhaiya Kumar’s jibe at Smriti Irani sparks row, BJP hits back at Congress",
-      "summary": "",
-      "date": "2026-12-19",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/india-news/petty-political-attacks-bjp-shreds-kanhaiya-kumars-fashion-week-jibe-at-smriti-irani-12486476#publisher=newsstand"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/fashion-week-in-goa-kanhaiya-kumars-jibe-at-smriti-irani-sparks-row-bjp-hits-back-at-congress/articleshow/136871160.cms"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 01:24 PM IST",
-      "brief": "‘Fashion week in Goa?’ Kanhaiya Kumar’s jibe at Smriti Irani sparks row, BJP hits back at Congress. Covered by NDTV and Times of India.",
-      "image": "images/fashion-week-in-goa-kanhaiya-kumar-s-jibe-at-smriti-irani-sp.jpg",
-      "image_kind": "photo",
-      "image_credit": "Times of India"
-    },
-    {
       "id": "diljit-dosanjh-s-kolkata-concert-gets-bomb-threats-security-",
       "headline": "Diljit Dosanjh's Kolkata concert gets bomb threats, security tightened - India Today",
       "summary": "",
@@ -3416,6 +3160,39 @@
       "image": "images/maratha-quota-activist-jarange-patil-resumes-hunger-strike-s.jpg",
       "image_kind": "photo",
       "image_credit": "The Hindu"
+    },
+    {
+      "id": "rbi-likely-to-hold-rates-steady-until-union-budget-shift-sta",
+      "headline": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research - The Economic Times",
+      "summary": "",
+      "date": "2026-12-19",
+      "scope": "india",
+      "topics": [
+        "india",
+        "economy"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "ANI News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWHlqQ3dFYUhoUkNQa0cxaTBLbUpNWXVEV2pwZVFWZ2hMNUZkLVpRVFA1VGlUMHdDWlQ0QVR2UlZrcHVwOEk2UWFieWM2dm41MTl4UkRYbWdQMFlXQ1VyXzRUUkhfeEU4c1RKNzA4ZjctUU5QQjd5Z29UUi03VjI1dmZYUjdKNG1udm5wT1REcHNqekppNU9XQnFFQnp2UHBId09KMFdURVV4dGFKSTdPYmlydkpvQTJpaUpYMFQtWjROWHg3elNPQkJRTkpPTWdyMC02enpn?oc=5"
+        },
+        {
+          "outlet": "The Economic Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNM2IzT2NEWnVyeDFHWUJRNnhHUEFSaV95M3haT2VzMkdobTBuc2JZV2NxeGRwMUVNZ2Ewamc3NEt4aG9OQ0RvOUprcmR6UFJYNGZDam1qNWRCVWh4b2hyOEt1T2JNZkRsWHBPbVU4bTBmN1dFZ3dJNnF5UmstNmZEYndqeGlvT3YyZ1BUZlBfXzJycnJYemhVQ1dLdFRKNjBjT2I0cE9iOXprSzJvb1RrSXZiTTRUWm5ZeDhjWlUwbnEyczZ5RE1oYUxjUUp0bk5Sbm5iTVI1M1lwRVdiZUplVEZPQk1xYThPTF9WODJ5c2psWm45WjhkM0QwWDVoUDJqZzhscEJrQTM2Ykdub2FaZThPeUNIVkxHNmhaRG1SSHVZb3dhMzhUU1RQSFNWVWxHZlJneWNQbnNJeDJKMlNLd3MxLXdhMHVhSWVSU1kwRWRHdTFuTVhsdDNfX0xUUdIB-gFBVV95cUxQWnMwQ1UwcEwtaUNTOHkxMkEyR0RvbzVSQWVFUk4zTm1MVEU0a1ZMNkdhbFZrT1dUNk9hLW45b3N3d2pmWjdfajRHTTZXOXBrZU9hWWp4ZkVFMmZvN054ZVNSazdEWTlUTHFLcEViNzJLRldkcTJqOFdrQTI1OTQ0NjdKRmZMejczZXZIUlhMSklCakpsTWNQSnZEOTFHaGd2M0xvM3FoMEZWWlR2RGFHQ0tjYmR5UENYWEpIaUFCcmx1NTFHdEJxWG1GWEVZQU12dUxnQ0Ixam9HNjctM3FoNFNjR0wwOUJHN3o5TjdHbkZmekZwamF1b1Z3?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 12:56 PM IST",
+      "brief": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research. Covered by ANI News and The Economic Times.",
+      "image": "images/rbi-likely-to-hold-rates-steady-until-union-budget-shift-sta.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "going-too-fast-google-engineer-resigns-publicly-amid-ai-conc",
@@ -3620,9 +3397,9 @@
       "india_angle_in_headline": false,
       "sources": [
         {
-          "outlet": "NDTV",
+          "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSjlhb1R2X1VrZFFLUi1KU1JlVTRWMWRjcmdKOG9yQm1zc2VFREw0aDZoakRrbnBLbjZpWHF6R2tzSFdzNmlUWWtkSXVNeTFFa0dzNGwwQU1RQ1IyUDlIR0pwa1lta2d6YWlMVFJEWWNoYWg4aTQ4M0JjZlNiYVM3R0FUeU1idTNWZW10NEc4MzcxYm9VMVlEYzMyYmItNUFCNjNpejJ30gGuAUFVX3lxTE9EaGlVdHBPUEFnb3JWdHJobXlPd1VSUUV3LW9nZ1IySUprRnRJQjVqVDFQUzlZdDFmVE5mSGs4TVhDaFZlNEp2cXNoRFhaZUx3SC1MMDRxaF9SdXlTUllOeE5EODh6QVk2RzJUZUtDal9DaHNzdGhEZjJHSjNKOFFmZjVMMWVvNF9FMllZN3lHSTE1eEJ2RE5Ic0VTYUlVMXFhMWFOaVJOOV9oRDhYZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaG8ycEhMX05XeEhLbFNlVU1NVTdrR0VhQm9oci1pd3g4R0xqLWV0OERkemFFN3BjbEstSnZMa0RhWGtXdjE4YUlieEhJNjY2OF9NdGltZ0lsaEQxUkxsUTRraWc2X0pvVE5IWmtUSS1oX2Vvb1JQOEhoOHlTd2hwRXBSWkV0SlAyemgyMHpSNjFtUTRTSFBUeTdibVVkbHc5UDJtbjdkM0hEc2haV0lMWFZhdjdIaEpFWjg2NkhaN0lDZUxOc3A5dzQwMXFKYVRWejA1LVJod012UlhNNXJaOGZBbDRzcnVSY1HSAe8BQVVfeXFMTkdmdVNuY2s4VUZueFdwZ0paV0pjVHBheFBRTzZyckJLSWw2UE5NY25XNW9IRHpBN0hrV09CZ2hwOFZVTGJoNVk0OUFCeGRCLWpXWTJ0ZktxNlVqcTB0WVV2NjNtamxyb2NFN3RSRG44RDVfaTZnZkFmdTBCZEVaOEprNnZISy1YZzR4dkc0QUhKUC1BSXdhbldIbkV4RnhONjdIbG91N1BxNGgyaU1NNmRVcXlUNUY0UFNXUGdTdVRqcV9HXzdaN0Q4X0xDZC1iUWlNdTAxM2xPYlFPa3RfTWFhQkpGSWtnR1JJVlNhcVE?oc=5"
         },
         {
           "outlet": "The Hindu",
@@ -3638,32 +3415,27 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/world-news/us-news/trump-predicts-very-dramatic-events-in-cuba-amid-reports-of-a-possible-us-operation-101797644478826.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaG8ycEhMX05XeEhLbFNlVU1NVTdrR0VhQm9oci1pd3g4R0xqLWV0OERkemFFN3BjbEstSnZMa0RhWGtXdjE4YUlieEhJNjY2OF9NdGltZ0lsaEQxUkxsUTRraWc2X0pvVE5IWmtUSS1oX2Vvb1JQOEhoOHlTd2hwRXBSWkV0SlAyemgyMHpSNjFtUTRTSFBUeTdibVVkbHc5UDJtbjdkM0hEc2haV0lMWFZhdjdIaEpFWjg2NkhaN0lDZUxOc3A5dzQwMXFKYVRWejA1LVJod012UlhNNXJaOGZBbDRzcnVSY1HSAe8BQVVfeXFMTkdmdVNuY2s4VUZueFdwZ0paV0pjVHBheFBRTzZyckJLSWw2UE5NY25XNW9IRHpBN0hrV09CZ2hwOFZVTGJoNVk0OUFCeGRCLWpXWTJ0ZktxNlVqcTB0WVV2NjNtamxyb2NFN3RSRG44RDVfaTZnZkFmdTBCZEVaOEprNnZISy1YZzR4dkc0QUhKUC1BSXdhbldIbkV4RnhONjdIbG91N1BxNGgyaU1NNmRVcXlUNUY0UFNXUGdTdVRqcV9HXzdaN0Q4X0xDZC1iUWlNdTAxM2xPYlFPa3RfTWFhQkpGSWtnR1JJVlNhcVE?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "19 Dec 2026, 10:40 AM IST",
-      "brief": "Trump predicts ‘very dramatic’ events in Cuba as US sends Marines to Guantanamo Bay. World story — read it for the India impact. Covered by 3 outlets, including NDTV and The Hindu.",
+      "brief": "Trump predicts ‘very dramatic’ events in Cuba as US sends Marines to Guantanamo Bay. World story — read it for the India impact. Covered by 3 outlets, including Hindustan Times and The Hindu.",
       "image": "images/trump-predicts-very-dramatic-events-in-cuba-as-us-sends-mari.jpg",
       "image_kind": "photo",
       "image_credit": "Hindustan Times"
     },
     {
       "id": "yemen-s-houthis-say-they-targeted-energy-facilities-across-s",
-      "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
+      "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
       "summary": "",
       "date": "2026-12-19",
-      "scope": "india",
+      "scope": "world",
       "topics": [
-        "india"
+        "world"
       ],
-      "needs_india_angle": false,
+      "needs_india_angle": true,
       "india_angle_in_headline": false,
       "sources": [
         {
@@ -3675,18 +3447,13 @@
           "outlet": "NDTV",
           "type": "news",
           "url": "https://www.ndtv.com/world-news/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-12485119#publisher=newsstand"
-        },
-        {
-          "outlet": "Reuters",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "19 Dec 2026, 10:39 AM IST",
-      "brief": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia. Covered by 3 outlets, including The Hindu and NDTV.",
+      "brief": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia. World story — read it for the India impact. Covered by The Hindu and NDTV.",
       "image": "images/yemen-s-houthis-say-they-targeted-energy-facilities-across-s.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -3742,37 +3509,6 @@
       "image": "images/us-sanctions-firms-in-india-china-uae-and-pakistan-over-iran.jpg",
       "image_kind": "photo",
       "image_credit": "The Hindu"
-    },
-    {
-      "id": "nvidia-consulted-us-security-officials-before-clearing-jense",
-      "headline": "Nvidia consulted US security officials before clearing Jensen Huang's return",
-      "summary": "",
-      "date": "2026-12-19",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/world-news/nvidia-board-consulted-us-security-officials-before-jensen-huangs-return-12485439#publisher=newsstand"
-        },
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://www.indiatoday.in/world/story/nvidia-consulted-us-security-officials-before-clearing-jensen-huang-return-company-letter-reveals-3064612-2026-12-19?utm_source=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 09:05 AM IST",
-      "brief": "Nvidia consulted US security officials before clearing Jensen Huang's return. Covered by NDTV and India Today.",
-      "image": "images/nvidia-consulted-us-security-officials-before-clearing-jense.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "ground-stop-at-los-angeles-airport-declared-by-faa-over-rada",
@@ -4047,8 +3783,8 @@
       "image_credit": "Hindustan Times"
     },
     {
-      "id": "deliberations-resume-friday-at-trial-of-us-soldier-who-won-4",
-      "headline": "Deliberations resume Friday at trial of US soldier who won $400K betting on Maduro's ouster - AP News",
+      "id": "us-soldier-convicted-of-wire-fraud-in-case-involving-polymar",
+      "headline": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela - AP News",
       "summary": "",
       "date": "2026-12-19",
       "scope": "world",
@@ -4058,6 +3794,16 @@
       "needs_india_angle": true,
       "india_angle_in_headline": false,
       "sources": [
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/us-soldier-gannon-ken-van-dyke-convicted-of-polymarket-bets-on-maduros-capture-12485447#publisher=newsstand"
+        },
+        {
+          "outlet": "AP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEh6N2FFY0V4UFl6QloyVEFEZGRreWgxYzRwaWxKd3JqS1VlS1dZV2dvV29uSEkycjZZYWkxWlNhTWE2ZnNBbVJJRm1Eb1Y5aDZ5dHdOc0d4ZkVWYmttcDNPMnF3bDNsbHY0emEzR1huSlQ5WUtBZDV0a1dGay1jRk51dmJWcGJQX0otZUFLRlRtTGlaaVV1U3E4TzZOTWs?oc=5"
+        },
         {
           "outlet": "Hindustan Times",
           "type": "news",
@@ -4074,14 +3820,13 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaUpxSFkwOHFaTGU2NWUzQm45MlJSa1FHOW5ncFJqSVpsVVFjMDRQZ01DTUh2UEItRFNWMHlmMEttbGVteUtCN3hubGdwd2ZOVVdlSVpBUnZUeXBVQXM1dWROdTFHRy1aYkZZYUM4aUtoYnB5Nlk5VWFROVp3ZnVGQkUwVjcxTDQzTXgwYlM0d3hfVWFiczBhdG1QbnNWZ3c?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "19 Dec 2026, 07:03 AM IST",
-      "brief": "Deliberations resume Friday at trial of US soldier who won $400K betting on Maduro's ouster. World story — read it for the India impact. Covered by 3 outlets, including Hindustan Times and BBC World.",
-      "image": "images/deliberations-resume-friday-at-trial-of-us-soldier-who-won-4.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela. World story — read it for the India impact. Covered by 4 outlets, including NDTV and AP News.",
+      "image": "images/us-soldier-convicted-of-wire-fraud-in-case-involving-polymar.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "ind-vs-sl-live-streaming-jansatta",
@@ -4200,8 +3945,8 @@
       "image_credit": ""
     },
     {
-      "id": "andy-burnham-says-uk-will-abolish-parliament-s-unelected-hou",
-      "headline": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030 - AP News",
+      "id": "senate-passes-5-year-farm-bill-to-shore-up-food-and-agricult",
+      "headline": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it - AP News",
       "summary": "",
       "date": "2026-12-18",
       "scope": "india",
@@ -4209,6 +3954,37 @@
         "india"
       ],
       "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEpxejRqaC1lRVRHOXNCd1ZRdGNjMmxKTDRyYi1fSHRPQzZrSHBuSnRCUlFDV2hrWjNzaERWMWR4V2swNnJZLWR3VjRIN0ZWT0NlRzR4NS1rYVJ4ODR4eG5aOU5HeUxrbU11bWdyUHBDNkowVmhfMFBDZWhyWXBjN0ozSzNxdGxNQld1VDBBYWdXWjFweHBrNmdfTGVuYkRjMk80ZVczbVFZTnVpdjJOSW1XTFVWbGZxaF9LYUUtYw?oc=5"
+        },
+        {
+          "outlet": "AP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbEZhaHVuc1RLcE90NHlmWXF5TE01cTFJYmtoM1RjRVRiNlRBanVTUFBaSVRka2NIWlFoUmJ0RDhmbDl3UDlsM0tJSkV2dG9XOGswRU1uamd5bVd1SHMxZl9uclFhbmNiS0NzSzZEclZCS29kX0NWSDdzeHk1cGhwRmxrVGtrdmM2LW9qN0hkSDBzUW5NRzJLVld0SEU?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 05:21 AM IST",
+      "brief": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it. Covered by Reuters and AP News.",
+      "image": "images/senate-passes-5-year-farm-bill-to-shore-up-food-and-agricult.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "andy-burnham-says-uk-will-abolish-parliament-s-unelected-hou",
+      "headline": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030 - AP News",
+      "summary": "",
+      "date": "2026-12-18",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
       "india_angle_in_headline": true,
       "sources": [
         {
@@ -4220,11 +3996,6 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/world-news/uk-pm-andy-burnham-outlines-plan-to-reduce-house-of-lords-by-at-least-half-101797586719418.html"
-        },
-        {
-          "outlet": "Reuters",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5"
         },
         {
           "outlet": "AP News",
@@ -4252,14 +4023,46 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdzBDQ1pLZTZLSHJhZTdTME95TUhSSDljRG9lLVpubVdlUUI4SDhfMmxERGZvbTktcDYzYWN1NWN2UmxNMmNEeklvdFdON20zMlZPdk1sV2Fwem1oUDJrTkZHNDJzNXZxQUJXZkJWcVNJR0lDaUhRdGJPano0c2RFVUNkX3BubldTOEVya3lwV0ZXRWVGS3J3Vzh6R2pXdw?oc=5"
         }
       ],
-      "source_count": 6,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "19 Dec 2026, 02:20 AM IST",
-      "brief": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030. Covered by 6 outlets, including The Hindu and Hindustan Times.",
+      "brief": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030. World story — read it for the India impact. Covered by 5 outlets, including The Hindu and Hindustan Times.",
       "image": "images/andy-burnham-says-uk-will-abolish-parliament-s-unelected-hou.jpg",
       "image_kind": "photo",
       "image_credit": "The Hindu"
+    },
+    {
+      "id": "three-black-sea-ships-struck-by-drones-romania-says-reuters",
+      "headline": "Three Black Sea ships struck by drones, Romania says - Reuters",
+      "summary": "",
+      "date": "2026-12-18",
+      "scope": "india",
+      "topics": [
+        "india",
+        "defence"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/skipper-missing-after-drones-hit-merchant-ships-in-black-sea-101797624828756.html"
+        },
+        {
+          "outlet": "Reuters",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 01:58 AM IST",
+      "brief": "Three Black Sea ships struck by drones, Romania says. Covered by Hindustan Times and Reuters.",
+      "image": "images/three-black-sea-ships-struck-by-drones-romania-says-reuters.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "address-widening-gulf-between-new-delhi-people-of-jk-farooq-",
@@ -4294,104 +4097,69 @@
       "image_credit": "The Indian Express"
     },
     {
-      "id": "arkansas-supreme-court-suspends-chief-justice-amid-fallout-f",
-      "headline": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal - AP News",
+      "id": "rate-cut-off-the-table-for-now-but-no-preset-path-on-monetar",
+      "headline": "Rate cut off the table for now but no ‘preset path’ on monetary policy amid uncertainty: RBI Guv - thekashmirimages.com",
       "summary": "",
-      "date": "2026-12-19",
-      "scope": "world",
+      "date": "2026-12-18",
+      "scope": "india",
       "topics": [
-        "world"
+        "india",
+        "economy"
       ],
-      "needs_india_angle": true,
+      "needs_india_angle": false,
       "india_angle_in_headline": false,
       "sources": [
         {
-          "outlet": "Hindustan Times",
+          "outlet": "thekashmirimages.com",
           "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/arkansas-supreme-court-chief-justice-challenges-suspension-amid-bar-exam-scandal-101797621318051.html"
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2tHV0t2RmVTTWo1NkRENm1UU2N4b2Eya3MzblkwVFR6S043NW5McHVDblg1ejN1WlpfTEZqb1dRaFJUZExRVDJxOUFFZzhvNC1abWZFeThVTEpiS1Z2T2FwWHhtUlhUdWUzNWIyQUk3VE45TEw4SFNkUDN6Yl9idkR6VDU1UEw1Q0x3WGtNY2R6U3QxdzhFRm9WYUJfOVozdUhNTGlCNUxfSVR4cUhKdDRfbE9iZy1FLUZFWHoxZGd3andYRlNMSWFYSDhld2c?oc=5"
         },
         {
-          "outlet": "AP News",
+          "outlet": "Business Standard",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcmM0cDAxNTM5aEZ4Sl9lN2gyVi1aRnFWV0ZJSWlqcUM4eFp1OXlzYnRiUjJsVUd3NWR0RzlBVDVGLU9CWUhvbGUtdExhZE1LSi1xSVhETEVwbjJ4TTBQVVdodFV2ZTZyelZsTm1pLXRhZEVyZVpGcnJmVDhtdEZlbHhzOTN5SFoybkl0NFhoVVM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMzhqdW5PZktheWpLWW9yZWJwLWhLU21ETllsVEI5ZEZMLWEtN3ZmMFllRTU4NzdBaEdmZWd4SUFEZ0taTFZhaFpPb2VmQVZtM0ZMMmx1c3FhMU12T2FMUUZ0NGlBQUV2OEI2VGJQYlplcmRjbDdnMW9BRnY2Sl91RGIzREpIVGphcElBalF2blhEWGF6R2kwRXd2Tk54ekktRVlWT043MXlkanlXYThsdFVBbEtldHdXM1JmOG5aSWRBT0YzX2g5dHNqSnVmUEw0aVHSAdcBQVVfeXFMTnhzT0xpTDU3b2xnOHJIRWV0UWZBTnpjdEgtaGN2SEVzdHVLWWQydFFfaFZKUG9uWEZ0Y2p2NkwtZ3Ayai1reVJJQnV5YW1iUXUyT05fOHFZekxzYXZYeThnRHI2N19wVi1sajZtNUJrOU9RV2dIVXdTQVlOSmFBY2xlcHZiN0kxZ1VVRHU2Y1hOUVc1aFVGV056REhNR2ZkUnlyMjFjVm16VGJXbGw5bklEZF95Qk9fSFVkYUhRNWM0YmZTRGVDSlcxVXZXZE9PRHdBSXRBb0U?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 12:45 AM IST",
-      "brief": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal. World story — read it for the India impact. Covered by Hindustan Times and AP News.",
-      "image": "images/arkansas-supreme-court-suspends-chief-justice-amid-fallout-f.jpg",
-      "image_kind": "photo",
-      "image_credit": "Hindustan Times"
+      "published_at_ist": "19 Dec 2026, 12:36 AM IST",
+      "brief": "Rate cut off the table for now but no ‘preset path’ on monetary policy amid uncertainty: RBI Guv - thekashmirimages.com. Covered by thekashmirimages.com and Business Standard.",
+      "image": "images/rate-cut-off-the-table-for-now-but-no-preset-path-on-monetar.jpg",
+      "image_kind": "photo"
     },
     {
-      "id": "us-adds-47-entities-including-megaspeed-indonesia-to-trade-b",
-      "headline": "US adds 47 entities, including Megaspeed Indonesia, to trade blacklist amid Nvidia chip scandal",
+      "id": "rare-markhor-rescued-near-loc-in-baramulla-set-to-be-release",
+      "headline": "Rare Markhor rescued near LoC in Baramulla, set to be released into Dachigam Sanctuary - Kashmir Independent Media Service",
       "summary": "",
       "date": "2026-12-18",
-      "scope": "world",
+      "scope": "india",
       "topics": [
-        "world",
+        "india",
         "defence"
       ],
-      "needs_india_angle": true,
+      "needs_india_angle": false,
       "india_angle_in_headline": false,
       "sources": [
         {
-          "outlet": "The Indian Express",
+          "outlet": "Kashmir Independent Media Service",
           "type": "news",
-          "url": "https://indianexpress.com/article/world/nvidia-scandal-alice-huang-megaspeed-shanghai-longteng-jensen-huang-affair-11004102/"
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVjE5cTVUZVA3UGRESTJvVGtfbVEtaGMxbG1Fa0VuUEhvM051VktHUmw5ZE9GOXFZVVZBLVRzSlRQWnllYlBEUHVESmQ2Q0l5Ung1QllabFl0SFVsNURWUU90YUYzbVlybWRqbXZzQ2NBTXRSX3EwT1JsZElnWFA4Mnd6T3FndnZtajZuVjNxSWF5czFTZ0VXM05fQkY0NHljQTFha082OUJGNWRnVE5R?oc=5"
         },
         {
           "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist-101797617042416.html"
+          "url": "https://www.hindustantimes.com/india-news/rare-markhor-goat-rescued-near-loc-in-j-k-s-baramulla-to-be-released-in-dachigam-wildlife-sanctuary-101797613650656.html"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "18 Dec 2026, 11:38 PM IST",
-      "brief": "US adds 47 entities, including Megaspeed Indonesia, to trade blacklist amid Nvidia chip scandal. World story — read it for the India impact. Covered by The Indian Express and Hindustan Times.",
-      "image": "images/us-adds-47-entities-including-megaspeed-indonesia-to-trade-b.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "shipwreck-off-italian-island-of-lampedusa-kills-at-least-15-",
-      "headline": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children - AP News",
-      "summary": "",
-      "date": "2026-12-18",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "BBC",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yeklSaXQweTA5djk0NnQtbnV4bW9NOERKOEZMcHZkaF9Pa0c0ZjlveGJ4SGZtczZQWDV0WGxJcUJ6V3Y1U0p1d0tQbGxWeHpFOU95SFByUkhCLTg?oc=5"
-        },
-        {
-          "outlet": "AP News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDRCNFR5eHloSC1haTJXMjlKUk44M1lLenpialBsb0ZsYzdGWHVjT2VCRnJlVVNVdVdGT2JzUElXalMzbklmbUs2YUZrVTl0R3VscTJhMzFfSmR2QzVfSjgybVFWSzA1RzE1d01ncXJPZjdSRXBuZjRhaHZVXzJwZ2JYazJoN0ZhSHNXUGlkNTc5R1lzVzlnMm9GTjBvT0pZTFloa1hfNFUzWGRMeGc?oc=5"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/14-migrants-drown-in-shipwreck-off-italys-lampedusa-32-rescued/article71830578.ece"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "18 Dec 2026, 11:07 PM IST",
-      "brief": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children. World story — read it for the India impact. Covered by 3 outlets, including BBC and AP News.",
-      "image": "images/shipwreck-off-italian-island-of-lampedusa-kills-at-least-15-.jpg",
-      "image_kind": "photo"
+      "published_at_ist": "18 Dec 2026, 10:55 PM IST",
+      "brief": "Rare Markhor rescued near LoC in Baramulla, set to be released into Dachigam Sanctuary. Covered by Kashmir Independent Media Service and Hindustan Times.",
+      "image": "images/rare-markhor-rescued-near-loc-in-baramulla-set-to-be-release.jpg",
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
     },
     {
       "id": "ajit-pawar-death-case-will-again-request-centre-to-hand-over",
@@ -4458,42 +4226,6 @@
       "image_credit": ""
     },
     {
-      "id": "mohan-bhagwat-calls-for-unapologetic-hindu-identity-at-world",
-      "headline": "Mohan Bhagwat calls for unapologetic Hindu identity at World Hindu Congress, says 'Sanatana Dharma hi Hindu Rashtra hai' - ANI News",
-      "summary": "",
-      "date": "2026-12-18",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "ANI News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPY1k2Qll4QXB5Y3JSd1dGcVRzVk5zUDBXVVRoZGZIdnFWR3BtNWxfYWNXUUNQSFM1b1d3ZzUtbjdITHRCejFTRU5lM19uam4wcXREelAxM3lwLVJiUG1NYThGcEVlX1BabXdfVnJJSm5HdWNYcll4RXFwTmNxYTRpdU42TXhOdGdKS1dKNzk5cHYwTzY3SnBrbXhHQmtoUlZxOERhYW9DdnlKUFpNNy1FSHpWaXlpV2pxUF9GdmtCZ3RPMTUxZzk5TlZWTmdoc0lzZ0M4WkxzbXRKdFA4VHkwbHZqNHJIQmxBLWtuLVRJMlAtelh3RzBLZDdsd3Z0dVpMRVc1dkozNzNjUTA5SVJV?oc=5"
-        },
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://www.indiatoday.in/programme/india-first/video/demographic-shift-sparks-row-unapologetic-hindu-call-dawood-security-exposed-frvd-3064476-2026-12-18?utm_source=rss"
-        },
-        {
-          "outlet": "ANI News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeUp6RzdtNzVHa3NmSWhkMkkwc2dXVmpBNjdReW5ZaEtYMmhSZEx2QWJCR1FPWWpHamliU182VHZnSDFnRDBwSFdyRlZOV2FROG9Peml4WXE0cW5EWVJJck9abVlGdnhDTlZPWllFS1N5YXJvbVhPdGppeTRzWDZRakxkbkNjOUs4OVcwcWROOWlnQ1RyMnM4WW5acHI0UENPcDVSOHBxWko4MDJIV0NveHBseml0ZmpRLTJqdzVsQTJmblE3RFhsamhVSHhFQmZ2VlpDR0YwdlVTNWJXSVl6LUYyZ09obE5hdWo4bkw0eVNlV2VBSkRLOXNnZXFBQQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "18 Dec 2026, 09:27 PM IST",
-      "brief": "Mohan Bhagwat calls for unapologetic Hindu identity at World Hindu Congress, says 'Sanatana Dharma hi Hindu Rashtra hai'. Covered by ANI News and India Today.",
-      "image": "images/mohan-bhagwat-calls-for-unapologetic-hindu-identity-at-world.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "congress-to-raise-chhattisgarh-tribal-unrest-electoral-proce",
       "headline": "Congress to raise Chhattisgarh tribal unrest, electoral process and inflation in Winter Session",
       "summary": "",
@@ -4558,37 +4290,6 @@
       "image": "images/rbi-to-conduct-1-lakh-crore-28-day-vrr-auction-on-dec-21-ami.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "100-nvidia-chips-stolen-from-taiwan-s-foxconn-smuggled-to-ch",
-      "headline": "100 Nvidia chips stolen from Taiwan’s Foxconn, smuggled to China, Hong Kong",
-      "summary": "",
-      "date": "2026-12-18",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/world/foxconn-fires-staff-100-nvidia-chips-stolen-taiwan-smuggle-china-hong-kong-jensen-huang-11011752/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/foxconn-sacks-staff-linked-to-alleged-theft-sale-of-nvidia-chips-to-china-101797595417275.html"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "18 Dec 2026, 09:01 PM IST",
-      "brief": "100 Nvidia chips stolen from Taiwan’s Foxconn, smuggled to China, Hong Kong. World story — read it for the India impact. Covered by The Indian Express and Hindustan Times.",
-      "image": "images/100-nvidia-chips-stolen-from-taiwan-s-foxconn-smuggled-to-ch.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "two-detained-over-video-calling-kullu-s-jiya-village-mini-pa",
@@ -4721,6 +4422,37 @@
       "image_credit": ""
     },
     {
+      "id": "govt-schools-need-care-attention-results-will-follow-telanga",
+      "headline": "Govt schools need care, attention; results will follow: Telangana CM Reddy - Press Trust of India",
+      "summary": "",
+      "date": "2026-12-18",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "Press Trust of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd1FVNDc5MTExZG9EcThXQlpDQW9NcWZINXV2djVOMlE2cGczeXBsV1Btd0tJMVZYZVZIdDBFVkdPXzVwRF9sVDF5aWdMSGVMaktuUl84V2hiZC1OSXZxdU1IMXQxRlVRa3dWTmwxMXpsLTZBWkRKTktFYWIzbnFDcmw2M1lSNVhPTnh2c2JlTExtczJISXlETExWY1RmcF9FUzViYVhpdDJLVy1DeEdVVVpCR2trTHA0ejdHdw?oc=5"
+        },
+        {
+          "outlet": "The Siasat Daily",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUmhXLTlXUGJiRjNZVmo4SkFKRGVpVWJXSDg2WkJEaS1kdTkzQUxTNG8tYUxJLW5fSGZYZllMQldvR01WUkdGZXJIa3pWUFlNTFR1bmR4WGd5MzhUc1hielVBV2JTcmRXUk40TDR1YmpTZzhqcm1yTFdISFpTSVhjZzFXSmx3SkVkcXZ2TXRMVHNHV19BS2xrbtIBngFBVV95cUxOdk91aWh6TXZYekVLMmFLNGlzYjhZVUhFdm5BVjBaRElIWEppREpmelpuMXF6ZkIwTWpsZUJhbFpTNHJWV2NWaWNsQTlDZTRkNml0dUdHVnFaOVRQeWVueGJ4c184dlpmWkVRY2Q1V3hfZTRWY09TN0o2WVRKZGF0VjZ1UHFyU0lNWUIxN09CNnVkUkNwS054cnRtVjYtdw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "18 Dec 2026, 08:28 PM IST",
+      "brief": "Govt schools need care, attention; results will follow: Telangana CM Reddy. Covered by Press Trust of India and The Siasat Daily.",
+      "image": "images/govt-schools-need-care-attention-results-will-follow-telanga.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "chhattisgarh-police-produce-21-accused-in-assembly-vandalism",
       "headline": "Chhattisgarh police produce 21 accused in Assembly vandalism case before court - ANI News",
       "summary": "",
@@ -4750,39 +4482,6 @@
       "brief": "Chhattisgarh police produce 21 accused in Assembly vandalism case before court. Covered by ANI News and The Indian Express.",
       "image": "images/chhattisgarh-police-produce-21-accused-in-assembly-vandalism.jpg",
       "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "rate-cut-off-the-table-for-now-but-no-preset-path-rbi-govern",
-      "headline": "Rate cut off the table for now but no 'preset path': RBI Governor Malhotra - Business Standard",
-      "summary": "",
-      "date": "2026-12-18",
-      "scope": "india",
-      "topics": [
-        "india",
-        "economy"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "Business Standard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMzhqdW5PZktheWpLWW9yZWJwLWhLU21ETllsVEI5ZEZMLWEtN3ZmMFllRTU4NzdBaEdmZWd4SUFEZ0taTFZhaFpPb2VmQVZtM0ZMMmx1c3FhMU12T2FMUUZ0NGlBQUV2OEI2VGJQYlplcmRjbDdnMW9BRnY2Sl91RGIzREpIVGphcElBalF2blhEWGF6R2kwRXd2Tk54ekktRVlWT043MXlkanlXYThsdFVBbEtldHdXM1JmOG5aSWRBT0YzX2g5dHNqSnVmUEw0aVHSAdcBQVVfeXFMTnhzT0xpTDU3b2xnOHJIRWV0UWZBTnpjdEgtaGN2SEVzdHVLWWQydFFfaFZKUG9uWEZ0Y2p2NkwtZ3Ayai1reVJJQnV5YW1iUXUyT05fOHFZekxzYXZYeThnRHI2N19wVi1sajZtNUJrOU9RV2dIVXdTQVlOSmFBY2xlcHZiN0kxZ1VVRHU2Y1hOUVc1aFVGV056REhNR2ZkUnlyMjFjVm16VGJXbGw5bklEZF95Qk9fSFVkYUhRNWM0YmZTRGVDSlcxVXZXZE9PRHdBSXRBb0U?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZElBLTBCWVI2eklHWGhHNktpNHB6SlZBdnZ2RlV6MVlBUjhpU2hTRHVDX3dTdzJLazN0VkMtRUhBb29TSXhRQ3M0aXZzcGFxUFdOR2JSSzBfRWo1d201WkxyOFJhcExyV0Joc0l5UW1tcXloNzhkM2FBdGJuMVdad0pJNUhfaXJGbmNzUE9lNllSOHdiUTA2b3RrcWlxRmRJTXQwTzlHRlNyeTFjM1hEZGRzWHRPV29zZnpZa3dCdUJnbTVlR2ZFaWhNdF9KNk9GaDVlWW8wZjNwZDYydTBCbjc4VHbSAeoBQVVfeXFMT1dxcU1MQlBkQzBmbDFYYUcwamhuUEFMODdkd0RfbVhvYnNWUHRVN1ZacjRzdENNVHJxbG1zV1pVUWVMdHdzUHYxSTAtS0RWQTFkeEJlMkxSbXBEa0VVbnZ4VTBBdldwbkZ2V3hsVTRrUjY2UTZZSXhDR2RmT0IwUWxOZVVMdzF1MDFTOGppeHNYdG9oY0FhNmI5UU1wb2pPTDRieW5wN211UGgwdVEtTXVWSmtqbm1nY0k2Qmw0YldseXF2cjVQdlhLc2lTOUN2MkwweGxiUS1acmdBY3ExM0Z5X3ktRUZhbmpB?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "18 Dec 2026, 07:20 PM IST",
-      "brief": "Rate cut off the table for now but no 'preset path': RBI Governor Malhotra. Covered by Business Standard and The Times of India.",
-      "image": "images/rate-cut-off-the-table-for-now-but-no-preset-path-rbi-govern.jpg",
-      "image_kind": "placeholder",
       "image_credit": ""
     },
     {
@@ -4882,6 +4581,208 @@
       "image": "images/supreme-court-asks-bengal-govt-to-revisit-orders-denying-wel.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "russia-and-ukraine-exchange-500-prisoners-of-war-each-in-fir",
+      "headline": "Russia and Ukraine exchange 500 prisoners of war each in first phase of major swap - News On AIR",
+      "summary": "",
+      "date": "2026-12-18",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/world/russia-ukraine-war-prisoner-exchange-1000-pow-uk-intelligence-hybrid-attacks-11007590/"
+        },
+        {
+          "outlet": "News On AIR",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTTZPMkdxWVFwem1QcFZSVm1uYnZMdW84VXM3RmlEQjFFOEhzTkpXY2xuRWhtME9aWnJza3c3UGJ0dlhMWXlhRUpOOTFxbGpiZEhnYllIbENISXA1NDBxbVUzV2pGZzhJSTZMaFY4WTd0QTBuOGU4YjktZnBvZmI1Z0pQVmp5ZVpqemNpUWNySHNuZHIwWUhpMnUxVDRBaEZvdUpwODlNRGtJOFpt?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "18 Dec 2026, 05:28 PM IST",
+      "brief": "Russia and Ukraine exchange 500 prisoners of war each in first phase of major swap. Covered by The Indian Express and News On AIR.",
+      "image": "images/russia-and-ukraine-exchange-500-prisoners-of-war-each-in-fir.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "firing-outside-balaji-telefilms-office-accused-who-did-recce",
+      "headline": "Firing outside Balaji Telefilms office: Accused who did recce remanded in police custody till Dec 21",
+      "summary": "",
+      "date": "2026-12-18",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/balaji-telefilms-firing-ekta-kapoor-ritik-boxer-11010518/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/firing-outside-ekta-kapoors-balaji-telefilms-office-accused-who-did-recce-remanded-in-police-custody-till-dec-21-101797590392314.html"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/balaji-telefilms-ekta-kapoor-shooting-mumbai-police-one-arrest-jaipur-11009613/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "18 Dec 2026, 04:13 PM IST",
+      "brief": "Firing outside Balaji Telefilms office: Accused who did recce remanded in police custody till Dec 21. Covered by The Indian Express and Hindustan Times.",
+      "image": "images/firing-outside-balaji-telefilms-office-accused-who-did-recce.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "jharkhand-minister-deepak-birua-who-was-airlifted-from-ranch",
+      "headline": "Jharkhand Minister Deepak Birua, who was airlifted from Ranchi to Mumbai for treatment, dies at 58",
+      "summary": "",
+      "date": "2026-12-18",
+      "scope": "india",
+      "topics": [
+        "india",
+        "science"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/jharkhand-minister-and-four-time-chaibasa-mla-deepak-birua-dies-at-58-in-mumbais-kokilaben-hospital-after-his-health-deteriorated-11011456/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/jharkhand-minister-deepak-birua-dies-while-undergoing-treatment-at-mumbai-hospital-says-cm-soren-101797584556236.html"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "18 Dec 2026, 03:49 PM IST",
+      "brief": "Jharkhand Minister Deepak Birua, who was airlifted from Ranchi to Mumbai for treatment, dies at 58. Covered by The Indian Express and Hindustan Times.",
+      "image": "images/jharkhand-minister-deepak-birua-who-was-airlifted-from-ranch.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "no-relief-for-bilkis-bano-case-convict-as-sc-rejects-plea-ov",
+      "headline": "No relief for Bilkis Bano case convict as SC rejects plea over 1,431-day filing delay - India Today",
+      "summary": "",
+      "date": "2026-12-18",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "The Siasat Daily",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV1h1RHVNRVljV29FekQ0NzBiREZER0J1N1U4WWxhWWx5NWxPcVVVc0FQSmd0aW8zUlIyZUkyNlB2a21jSVpmU1dDZHdSYjJvTE5PYjFTMjYyRVduYS0wOFBCVHZWZGEwVHVCbGRjd3hBbjIySVZvcm5lMjF1bDNkYVRBV0R0dFpfY0VsOTY4SWRSR2I4SVHSAZsBQVVfeXFMT1dFUS1yLUJkc1JIdkFIOU9ZN2VDd1p6eC1Zckg1UWViR1JwRV9wQnJjRDZjdmFnT3pSYm1LZkJwSFJGdXREd1Fvb3ptaXZYcFdLRS1lNEhsUk92ZWJpSHNzeGYtU1l0M3JBQ2xnbnFtWlplRDZlLWNsUXdJM1Flei1Yem5LOEh6YW5URDk3OVNPTDI0X1ZnVGk4eTQ?oc=5"
+        },
+        {
+          "outlet": "India Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOamR0Q1F1Ty1HaDhpd2JkVHFOQzZkSzJTWG8wbkhBSnExNkZqU21SZW5veVVwcHgxSmhRTmwxa2ZYSHNSMkxndHFVRzFtQWlMY2RES0NjaDBfd2xTTUtIYmFUUHlUaERaXzl4cGducGRuQTQxNWdkem1qREQ3eXllc1lmRlZQLTE3elhjTFQ3LW5qT0xYcXV0c1VWZmU4bUw1bUZsd1pHY0pGWmhsRG9hSzd5dU1iREliQzFuUlpjNmYtYjQwVS1rR2Rwc2x4RENCUU9kUWxERGIzSUNlLW55atIB4AFBVV95cUxOamR0Q1F1Ty1HaDhpd2JkVHFOQzZkSzJTWG8wbkhBSnExNkZqU21SZW5veVVwcHgxSmhRTmwxa2ZYSHNSMkxndHFVRzFtQWlMY2RES0NjaDBfd2xTTUtIYmFUUHlUaERaXzl4cGducGRuQTQxNWdkem1qREQ3eXllc1lmRlZQLTE3elhjTFQ3LW5qT0xYcXV0c1VWZmU4bUw1bUZsd1pHY0pGWmhsRG9hSzd5dU1iREliQzFuUlpjNmYtYjQwVS1rR2Rwc2x4RENCUU9kUWxERGIzSUNlLW55ag?oc=5"
+        },
+        {
+          "outlet": "ANI News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS29uSldBRmNOUTBTMzBPVDRZWndhaHgydFVZaWF3Mm5BMzl0R1BDVHRhNTF1MEpzUnRJN21odVV2NVYyb1lyMXd6T0V1bGxDWllvWlo3ZWtuYXVhbDkwdkRSUi0yZ19BVEdrdlV2ZEpSQzVzcFVYUnNiMW1oWFM4UWRXMElrMjlkWDgxOF9XREF3eWxBX3lQdllRbUxHeUVnN19xNTFnc0ZjX3JqRjVZQTNqbHVqMmhiMGNRb2tvMXZRcjJUQUdJQUd3?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "18 Dec 2026, 03:00 PM IST",
+      "brief": "No relief for Bilkis Bano case convict as SC rejects plea over 1,431-day filing delay. Covered by 3 outlets, including The Siasat Daily and India Today.",
+      "image": "images/no-relief-for-bilkis-bano-case-convict-as-sc-rejects-plea-ov.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "mk-stalin-urges-tamil-nadu-cm-to-convene-special-assembly-se",
+      "headline": "MK Stalin urges Tamil Nadu CM to convene special Assembly session over drought, crop damage and drinking water shortage - ANI News",
+      "summary": "",
+      "date": "2026-12-18",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "India Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWnl3ZFBpSGV0UXhZR0lPNG5ob2pDUnJoODhoUXJtM19xbDEyTGNaeENXZU1naVdyb0dzS3RCa0kzd2dvZE43RjdNM0NpeUQyNHpmalQtT2p5Y25FMVZ4QmQzVlU2d1BwV0JLU2owS2RITERhdnJJRW5CcFlYS2oxazJLX1NwUDNTVG1YSENJRi1fRHlQUzFiUWIwQkkwQ2dsWXN1QnlLQjVrSVNrTmVueU80U3EtT3hFUlc0MW5Ob3JBNzcxOEZSeXZrbXgyQ3ZON2gwYkN3T1NnQdIB2gFBVV95cUxPWnl3ZFBpSGV0UXhZR0lPNG5ob2pDUnJoODhoUXJtM19xbDEyTGNaeENXZU1naVdyb0dzS3RCa0kzd2dvZE43RjdNM0NpeUQyNHpmalQtT2p5Y25FMVZ4QmQzVlU2d1BwV0JLU2owS2RITERhdnJJRW5CcFlYS2oxazJLX1NwUDNTVG1YSENJRi1fRHlQUzFiUWIwQkkwQ2dsWXN1QnlLQjVrSVNrTmVueU80U3EtT3hFUlc0MW5Ob3JBNzcxOEZSeXZrbXgyQ3ZON2gwYkN3T1NnQQ?oc=5"
+        },
+        {
+          "outlet": "ANI News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNRnl5SVZGaldYNHpzYmsxWG43M2hyREk1bzdoQnlBTTBTeGg5a1pmM3hGbERFOXNhQ0hYU01pd2QyVkRVbno3RDZEUml2akp4VHJZVnM0dTFaRDlNQU1fX2J4bFY5V2dRUHNlc25kMHhWVkRkSWk2SGNEY20xMjcxd29mY3lacTZwRnZQUFJ5YXpRclItUENiaWVhSXh0R0tnUFBTaUFodVI3Q2ZWLVZHSGJKbzNQSWJ3QkZIWkxsYVh1WHF3ZkRkZERQdFl0cm1aNW93eC1reGVXeHZKSXktdnFPVW9ORzByb2k3WXVPTlJNN0oydnFYNXdic0hEWE5SeHhEVUFpWUFEOGtnYzBSdg?oc=5"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/convene-assembly-address-drought-crop-loss-in-cauvery-delta-stalin-tells-tn-cm-101797583875645.html"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "18 Dec 2026, 02:49 PM IST",
+      "brief": "MK Stalin urges Tamil Nadu CM to convene special Assembly session over drought, crop damage and drinking water shortage. Covered by 3 outlets, including India Today and ANI News.",
+      "image": "images/mk-stalin-urges-tamil-nadu-cm-to-convene-special-assembly-se.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "tiktok-fined-record-2-billion-by-eu-over-harmful-addictive-d",
+      "headline": "TikTok fined record $2 billion by EU over harmful addictive designs - Reuters",
+      "summary": "",
+      "date": "2026-12-18",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/sci-tech/technology/eus-record-fine-on-tik-tok-over-its-addictive-design-explained/article71830380.ece"
+        },
+        {
+          "outlet": "Reuters",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "18 Dec 2026, 01:55 PM IST",
+      "brief": "TikTok fined record $2 billion by EU over harmful addictive designs. Covered by The Hindu and Reuters.",
+      "image": "images/tiktok-fined-record-2-billion-by-eu-over-harmful-addictive-d.jpg",
+      "image_kind": "photo"
     }
   ]
 }
