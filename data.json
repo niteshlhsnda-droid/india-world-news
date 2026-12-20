@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 06:54 UTC",
+  "generated_at": "2026-12-20 07:24 UTC",
   "feeds_ok": 13,
   "feeds_failed": [
     "Google News — India",
@@ -72,7 +72,7 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 12:18 PM IST",
+      "newest_ist": "20 Dec 2026, 12:32 PM IST",
       "error": null
     },
     {
@@ -88,7 +88,7 @@
       "ok": true,
       "items": 200,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 09:16 AM IST",
+      "newest_ist": "20 Dec 2026, 12:14 PM IST",
       "error": null
     },
     {
@@ -128,7 +128,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 12:02 PM IST",
+      "newest_ist": "20 Dec 2026, 12:30 PM IST",
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 12:00 PM IST",
+      "newest_ist": "20 Dec 2026, 12:16 PM IST",
       "error": null
     },
     {
@@ -144,7 +144,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 12:06 PM IST",
+      "newest_ist": "20 Dec 2026, 12:33 PM IST",
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 12:01 PM IST",
+      "newest_ist": "20 Dec 2026, 12:06 PM IST",
       "error": null
     },
     {
@@ -206,7 +206,7 @@
     {
       "feed": "BBC World",
       "ok": true,
-      "items": 23,
+      "items": 22,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 11:18 AM IST",
       "error": null
@@ -224,7 +224,7 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 11:56 AM IST",
+      "newest_ist": "20 Dec 2026, 12:29 PM IST",
       "error": null
     },
     {
@@ -244,74 +244,43 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 12:24 PM IST",
-  "story_count": 30,
-  "india_count": 23,
-  "world_count": 7,
+  "generated_at_ist": "20 Dec 2026, 12:54 PM IST",
+  "story_count": 33,
+  "india_count": 25,
+  "world_count": 8,
   "method": "RSS (Google News + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; world stories flagged needs_india_angle",
   "stories": [
     {
-      "id": "all-party-meeting-congress-seeks-special-discussion-on-triba",
-      "headline": "All-party meeting: Congress seeks special discussion on tribal rights, Chhattisgarh situation",
+      "id": "egypt-s-defence-minister-to-visit-india-on-dec-21-22-hold-ta",
+      "headline": "Egypt’s defence minister to visit India on Dec 21-22, hold talks with Rajnath Singh",
       "summary": "",
       "date": "2026-12-20",
       "scope": "india",
       "topics": [
-        "india"
+        "india",
+        "defence"
       ],
       "needs_india_angle": false,
-      "india_angle_in_headline": false,
+      "india_angle_in_headline": true,
       "sources": [
         {
           "outlet": "The Hindu",
           "type": "news",
-          "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/all-party-meet-congress-seeks-special-debate-on-tribal-unrest-sir-in-parliament/articleshow/136890932.cms"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 12:02 PM IST",
-      "brief": "All-party meeting: Congress seeks special discussion on tribal rights, Chhattisgarh situation. Covered by The Hindu and Times of India.",
-      "image_credit": "The Hindu",
-      "image": "images/all-party-meeting-congress-seeks-special-discussion-on-triba.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "driver-killed-five-injured-as-car-plunges-into-400m-deep-gor",
-      "headline": "Driver killed, five injured as car plunges into 400m-deep gorge in Uttarakhand’s Pithoragarh",
-      "summary": "",
-      "date": "2026-12-20",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/national/uttarakhand/driver-killed-five-injured-as-car-plunges-into-400m-deep-gorge-in-uttarakhands-pithoragarh/article71837551.ece"
+          "url": "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece"
         },
         {
           "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/driver-killed-5-injured-as-car-falls-into-gorge-in-uttarakhands-pithoragarh-101797747660826.html"
+          "url": "https://www.hindustantimes.com/india-news/egypts-defence-minister-to-visit-india-on-dec-21-22-hold-talks-with-rajnath-singh-101797747665711.html"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 12:02 PM IST",
-      "brief": "Driver killed, five injured as car plunges into 400m-deep gorge in Uttarakhand’s Pithoragarh. Covered by The Hindu and Hindustan Times.",
+      "published_at_ist": "20 Dec 2026, 12:30 PM IST",
+      "brief": "Egypt’s defence minister to visit India on Dec 21-22, hold talks with Rajnath Singh. Covered by The Hindu and Hindustan Times.",
       "image_credit": "The Hindu",
-      "image": "images/driver-killed-five-injured-as-car-plunges-into-400m-deep-gor.jpg",
+      "image": "images/egypt-s-defence-minister-to-visit-india-on-dec-21-22-hold-ta.jpg",
       "image_kind": "photo"
     },
     {
@@ -327,6 +296,11 @@
       "needs_india_angle": false,
       "india_angle_in_headline": true,
       "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-death-updates-december-18/article71834279.ece"
+        },
         {
           "outlet": "The Hindu",
           "type": "news",
@@ -356,6 +330,11 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/india-news/bengal-coal-mine-blast-rescue-asansol-live-updates-death-toll-rescue-ops-chinakuri-cm-suvendu-adhikari-101797734103641.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/bengal-mine-blast-rescue-teams-inches-closer-to-pockets-where-remaining-miners-could-be-trapped-101797656315334.html"
         },
         {
           "outlet": "Times of India",
@@ -396,11 +375,234 @@
       "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "20 Dec 2026, 11:58 AM IST",
+      "published_at_ist": "20 Dec 2026, 12:27 PM IST",
       "brief": "India News Updates, 16 December 2026. Covered by 5 outlets, including The Hindu and The Indian Express.",
       "image": "images/india-news-updates-16-december-2026-chinakuri-coal-mine-blas.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "zapatistas-join-mexico-s-searching-mothers-in-historic-march",
+      "headline": "Zapatistas join Mexico’s searching mothers in historic march for the disappeared",
+      "summary": "",
+      "date": "2026-12-20",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-news/zapatistas-join-mexico-s-searching-mothers-in-historic-march-for-the-disappeared-101797733667589.html"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "20 Dec 2026, 12:27 PM IST",
+      "brief": "Zapatistas join Mexico’s searching mothers in historic march for the disappeared. World story — read it for the India impact. Covered by Hindustan Times and Al Jazeera.",
+      "image_credit": "Hindustan Times",
+      "image": "images/zapatistas-join-mexico-s-searching-mothers-in-historic-march.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "minister-s-son-in-law-ashtankar-hatwar-arrested-in-nagpur-ca",
+      "headline": "Minister’s son-in-law Ashtankar, Hatwar arrested in Nagpur case over ₹25 lakh transaction",
+      "summary": "",
+      "date": "2026-12-20",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/odisha/ministers-son-in-law-ashtankar-hatwar-arrested-in-nagpur-case-over-25-lakh-transaction/article71837550.ece"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/india-news/maharashtra-minister-bjp-chandrashekhar-bawankule-son-in-law-lokesh-ashtankar-arrested-extortion-12488241#publisher=newsstand"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "20 Dec 2026, 12:24 PM IST",
+      "brief": "Minister’s son-in-law Ashtankar, Hatwar arrested in Nagpur case over ₹25 lakh transaction. Covered by The Hindu and NDTV.",
+      "image_credit": "The Hindu",
+      "image": "images/minister-s-son-in-law-ashtankar-hatwar-arrested-in-nagpur-ca.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "all-party-meeting-congress-seeks-special-discussion-on-triba",
+      "headline": "All-party meeting: Congress seeks special discussion on tribal rights, Chhattisgarh situation",
+      "summary": "",
+      "date": "2026-12-20",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/all-party-meet-congress-seeks-special-debate-on-tribal-unrest-sir-in-parliament/articleshow/136890932.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "20 Dec 2026, 12:18 PM IST",
+      "brief": "All-party meeting: Congress seeks special discussion on tribal rights, Chhattisgarh situation. Covered by The Hindu and Times of India.",
+      "image": "images/all-party-meeting-congress-seeks-special-discussion-on-triba.jpg",
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
+    },
+    {
+      "id": "four-killed-in-us-military-strike-on-alleged-drug-boat-in-ca",
+      "headline": "Four killed in US military strike on alleged drug boat in Caribbean; cloud of smoke covers vessel after hit",
+      "summary": "",
+      "date": "2026-12-20",
+      "scope": "world",
+      "topics": [
+        "world",
+        "defence"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/four-killed-in-us-military-strike-on-alleged-drug-boat-in-caribbean-video-shows-cloud-of-smoke-after-vessel-hit-101797742725267.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/world/us/4-killed-in-us-strike-on-drug-boat-in-caribbean-257-dead-in-campaign-so-far-video/articleshow/136890686.cms"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "20 Dec 2026, 12:06 PM IST",
+      "brief": "Four killed in US military strike on alleged drug boat in Caribbean; cloud of smoke covers vessel after hit. World story — read it for the India impact. Covered by 3 outlets, including Hindustan Times and Times of India.",
+      "image": "images/four-killed-in-us-military-strike-on-alleged-drug-boat-in-ca.jpg",
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
+    },
+    {
+      "id": "delhi-court-likely-to-pass-order-on-plea-seeking-criminal-ac",
+      "headline": "Delhi court likely to pass order on plea seeking criminal action against Sonia Gandhi over alleged electoral roll fraud",
+      "summary": "",
+      "date": "2026-12-20",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/delhi-police-registers-fir-against-sonia-gandhi-after-court-order-over-illegal-voter-list-enrolment-11012989/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/sonia-gandhi-fir-congress-political-vendetta-11012952/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/blatant-attempt-to-manufacture-criminal-case-congress-slams-modi-govt-after-fir-order-against-sonia-gandhi-101797672572589.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/delhi-court-orders-fir-against-sonia-gandhi-over-alleged-inclusion-in-voter-list-3-years-before-citizenship-101797669354948.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/delhi-court-likely-to-pass-order-on-plea-seeking-criminal-action-against-sonia-gandhi-over-alleged-electoral-roll-fraud-101797649000505.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/not-a-single-forged-document-congress-on-fir-against-sonia-gandhi-in-electoral-rolls-case/articleshow/136890459.cms"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/delhi-police-files-fir-against-sonia-gandhi-hours-after-court-order-over-alleged-voter-list-inclusion-before-citizenship-101797685423956.html"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "20 Dec 2026, 12:06 PM IST",
+      "brief": "Delhi court likely to pass order on plea seeking criminal action against Sonia Gandhi over alleged electoral roll fraud. Covered by 3 outlets, including The Indian Express and Hindustan Times.",
+      "image": "images/delhi-court-likely-to-pass-order-on-plea-seeking-criminal-ac.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "driver-killed-five-injured-as-car-plunges-into-400m-deep-gor",
+      "headline": "Driver killed, five injured as car plunges into 400m-deep gorge in Uttarakhand’s Pithoragarh",
+      "summary": "",
+      "date": "2026-12-20",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/uttarakhand/driver-killed-five-injured-as-car-plunges-into-400m-deep-gorge-in-uttarakhands-pithoragarh/article71837551.ece"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/driver-killed-5-injured-as-car-falls-into-gorge-in-uttarakhands-pithoragarh-101797747660826.html"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "20 Dec 2026, 12:02 PM IST",
+      "brief": "Driver killed, five injured as car plunges into 400m-deep gorge in Uttarakhand’s Pithoragarh. Covered by The Hindu and Hindustan Times.",
+      "image": "images/driver-killed-five-injured-as-car-plunges-into-400m-deep-gor.jpg",
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
     },
     {
       "id": "trump-advances-7-billion-israel-arms-sale-ahead-of-meeting-w",
@@ -440,9 +642,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "20 Dec 2026, 11:44 AM IST",
       "brief": "Trump advances $7 billion Israel arms sale ahead of meeting with new PM Gadi Eisenkot despite Democrat objections. World story — read it for the India impact. Covered by 3 outlets, including The Hindu and NDTV.",
-      "image_credit": "The Hindu",
       "image": "images/trump-advances-7-billion-israel-arms-sale-ahead-of-meeting-w.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
     },
     {
       "id": "iran-bans-gta-vi-over-violence-nudity-gaming-regulator",
@@ -472,9 +674,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "20 Dec 2026, 11:43 AM IST",
       "brief": "Iran bans GTA VI over violence, nudity: gaming regulator. World story — read it for the India impact. Covered by NDTV and Hindustan Times.",
-      "image_credit": "Hindustan Times",
       "image": "images/iran-bans-gta-vi-over-violence-nudity-gaming-regulator.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
     },
     {
       "id": "9-killed-after-fire-breaks-out-at-furniture-warehouse-in-guj",
@@ -584,39 +786,6 @@
       "image": "images/netanyahu-steps-up-protests-against-eisenkot-s-new-israel-go.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "four-killed-in-us-military-strike-on-alleged-drug-boat-in-ca",
-      "headline": "Four killed in US military strike on alleged drug boat in Caribbean; cloud of smoke covers vessel after hit",
-      "summary": "",
-      "date": "2026-12-20",
-      "scope": "world",
-      "topics": [
-        "world",
-        "defence"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/four-killed-in-us-military-strike-on-alleged-drug-boat-in-caribbean-video-shows-cloud-of-smoke-after-vessel-hit-101797742725267.html"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 11:08 AM IST",
-      "brief": "Four killed in US military strike on alleged drug boat in Caribbean; cloud of smoke covers vessel after hit. World story — read it for the India impact. Covered by Hindustan Times and Al Jazeera.",
-      "image": "images/four-killed-in-us-military-strike-on-alleged-drug-boat-in-ca.jpg",
-      "image_kind": "photo",
-      "image_credit": "The Hindu"
     },
     {
       "id": "after-lok-sabha-elections-year-congress-income-down-by-40-ex",
@@ -1253,58 +1422,6 @@
       "image": "images/wife-plots-murder-of-husband-along-with-lover-after-ten-days.jpg",
       "image_kind": "photo",
       "image_credit": "The Hindu"
-    },
-    {
-      "id": "delhi-court-likely-to-pass-order-on-plea-seeking-criminal-ac",
-      "headline": "Delhi court likely to pass order on plea seeking criminal action against Sonia Gandhi over alleged electoral roll fraud",
-      "summary": "",
-      "date": "2026-12-19",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/delhi-police-registers-fir-against-sonia-gandhi-after-court-order-over-illegal-voter-list-enrolment-11012989/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/sonia-gandhi-fir-congress-political-vendetta-11012952/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/blatant-attempt-to-manufacture-criminal-case-congress-slams-modi-govt-after-fir-order-against-sonia-gandhi-101797672572589.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/delhi-court-orders-fir-against-sonia-gandhi-over-alleged-inclusion-in-voter-list-3-years-before-citizenship-101797669354948.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/delhi-court-likely-to-pass-order-on-plea-seeking-criminal-action-against-sonia-gandhi-over-alleged-electoral-roll-fraud-101797649000505.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/delhi-police-files-fir-against-sonia-gandhi-hours-after-court-order-over-alleged-voter-list-inclusion-before-citizenship-101797685423956.html"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 07:26 PM IST",
-      "brief": "Delhi court likely to pass order on plea seeking criminal action against Sonia Gandhi over alleged electoral roll fraud. Covered by The Indian Express and Hindustan Times.",
-      "image": "images/delhi-court-likely-to-pass-order-on-plea-seeking-criminal-ac.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "balaji-telefilms-firing-case-mumbai-police-arrests-one-from-",
