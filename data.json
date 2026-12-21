@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 19:57 UTC",
+  "generated_at": "2026-12-21 20:27 UTC",
   "feeds_ok": 13,
   "feeds_failed": [
     "Google News — India",
@@ -136,7 +136,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 01:00 AM IST",
+      "newest_ist": "22 Dec 2026, 01:23 AM IST",
       "error": null
     },
     {
@@ -144,7 +144,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 12:37 AM IST",
+      "newest_ist": "22 Dec 2026, 01:36 AM IST",
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 01:04 AM IST",
+      "newest_ist": "22 Dec 2026, 01:52 AM IST",
       "error": null
     },
     {
@@ -206,7 +206,7 @@
     {
       "feed": "BBC World",
       "ok": true,
-      "items": 33,
+      "items": 35,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 12:42 AM IST",
       "error": null
@@ -224,7 +224,7 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 01:05 AM IST",
+      "newest_ist": "22 Dec 2026, 01:30 AM IST",
       "error": null
     },
     {
@@ -241,15 +241,47 @@
       "items": 0,
       "undated_dropped": 0,
       "newest_ist": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   ],
-  "generated_at_ist": "22 Dec 2026, 01:27 AM IST",
-  "story_count": 32,
-  "india_count": 24,
-  "world_count": 8,
+  "generated_at_ist": "22 Dec 2026, 01:57 AM IST",
+  "story_count": 30,
+  "india_count": 23,
+  "world_count": 7,
   "method": "RSS (Google News + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; world stories flagged needs_india_angle",
   "stories": [
+    {
+      "id": "us-issues-travel-restrictions-on-four-members-of-uk-based-pa",
+      "headline": "US issues travel restrictions on four members of UK-based Palestine Action",
+      "summary": "",
+      "date": "2026-12-21",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-news/us-imposes-visa-restrictions-on-four-uk-based-palestine-action-members-101797875372948.html"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "22 Dec 2026, 01:30 AM IST",
+      "brief": "US issues travel restrictions on four members of UK-based Palestine Action. World story — read it for the India impact. Covered by Hindustan Times and Al Jazeera.",
+      "image_credit": "Hindustan Times",
+      "image": "images/us-issues-travel-restrictions-on-four-members-of-uk-based-pa.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "anthropic-tightens-ai-oversight-rules-for-claude-a-day-after",
       "headline": "Anthropic tightens AI oversight rules for Claude a day after OpenAI shuts down experimental AI model",
@@ -284,9 +316,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "22 Dec 2026, 12:59 AM IST",
       "brief": "Anthropic tightens AI oversight rules for Claude a day after OpenAI shuts down experimental AI model. World story — read it for the India impact. Covered by Hindustan Times and BBC World.",
-      "image_credit": "Hindustan Times",
       "image": "images/anthropic-tightens-ai-oversight-rules-for-claude-a-day-after.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
     },
     {
       "id": "karnataka-gives-statutory-recognition-to-official-state-flag",
@@ -356,6 +388,43 @@
       "image": "images/thousands-without-power-in-northwest-us-as-winter-storm-thre.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "why-did-iceland-police-shoot-dead-polar-bear-and-her-cub-aft",
+      "headline": "Why did Iceland police shoot dead polar bear and her cub after rare sighting",
+      "summary": "",
+      "date": "2026-12-21",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/two-polar-bears-shot-in-iceland-after-major-operation-media-12494322#publisher=newsstand"
+        },
+        {
+          "outlet": "BBC World",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/world/europe/why-did-iceland-police-shoot-dead-polar-bear-and-her-cub-after-rare-sighting/articleshow/136929795.cms"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "22 Dec 2026, 12:28 AM IST",
+      "brief": "Why did Iceland police shoot dead polar bear and her cub after rare sighting. World story — read it for the India impact. Covered by 3 outlets, including NDTV and BBC World.",
+      "image_credit": "BBC World",
+      "image": "images/why-did-iceland-police-shoot-dead-polar-bear-and-her-cub-aft.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "parliament-winter-session-government-mulls-all-party-meeting",
@@ -475,7 +544,8 @@
       "published_at_ist": "22 Dec 2026, 12:05 AM IST",
       "brief": "Chinakuri mine blast: Operator director Naveen Tulsian arrested in Gujarat, brought to Kolkata. Covered by NDTV and Times of India.",
       "image": "images/chinakuri-mine-blast-operator-director-naveen-tulsian-arrest.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "iran-losing-badly-trump-claims-tehran-desperate-for-deal-acc",
@@ -586,43 +656,6 @@
       "published_at_ist": "21 Dec 2026, 11:45 PM IST",
       "brief": "Looksmaxxing streamer Clavicular pleads not guilty to rape of 17-year-old girl. Covered by NDTV and Hindustan Times.",
       "image": "images/looksmaxxing-streamer-clavicular-pleads-not-guilty-to-rape-o.jpg",
-      "image_kind": "photo",
-      "image_credit": "Hindustan Times"
-    },
-    {
-      "id": "british-man-gets-life-sentence-for-raping-unconscious-wife-i",
-      "headline": "British man gets life sentence for raping unconscious wife, inviting strangers to sexually abuse her",
-      "summary": "",
-      "date": "2026-12-21",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/world-news/uk-man-who-drugged-and-raped-wife-and-invited-other-men-to-abuse-her-given-life-sentence-12495914#publisher=newsstand"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/world/uk/uk-man-gets-life-sentence-for-drugging-wife-and-inviting-other-men-to-rape-her/articleshow/136927145.cms"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/british-man-gets-life-sentence-for-raping-unconscious-wife-inviting-strangers-to-sexually-abuse-her-101797869142947.html"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 11:35 PM IST",
-      "brief": "British man gets life sentence for raping unconscious wife, inviting strangers to sexually abuse her. World story — read it for the India impact. Covered by 3 outlets, including NDTV and Times of India.",
-      "image": "images/british-man-gets-life-sentence-for-raping-unconscious-wife-i.jpg",
       "image_kind": "photo",
       "image_credit": "Hindustan Times"
     },
@@ -1197,109 +1230,6 @@
       "image": "images/bjp-appoints-ajaybhai-brahmbhatt-as-gujarat-state-unit-chief.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "several-indian-workers-killed-in-truck-bus-collision-in-shar",
-      "headline": "Several Indian workers killed in truck-bus collision in Sharjah, Indian consulate expresses grief",
-      "summary": "",
-      "date": "2026-12-21",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/world/sharjah-truck-bus-collision-indian-workers-killed-dubai-consulate-assistance-11015502/"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/world-news/several-indians-among-12-killed-after-truck-collides-with-bus-in-uae-12495521#publisher=newsstand"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/several-indians-killed-in-bus-truck-accident-in-uaes-sharjah-101797865812524.html"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 09:34 PM IST",
-      "brief": "Several Indian workers killed in truck-bus collision in Sharjah, Indian consulate expresses grief. World story — read it for the India impact. Covered by 3 outlets, including The Indian Express and NDTV.",
-      "image": "images/several-indian-workers-killed-in-truck-bus-collision-in-shar.jpg",
-      "image_kind": "photo",
-      "image_credit": "The Indian Express"
-    },
-    {
-      "id": "how-china-could-retaliate-against-us-over-incoming-ai-chip-r",
-      "headline": "How China could retaliate against US over incoming AI chip restrictions",
-      "summary": "",
-      "date": "2026-12-21",
-      "scope": "world",
-      "topics": [
-        "world",
-        "science"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/how-china-could-retaliate-against-us-over-incoming-ai-chip-restrictions-101797848670202.html"
-        },
-        {
-          "outlet": "BBC World",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 09:24 PM IST",
-      "brief": "How China could retaliate against US over incoming AI chip restrictions. World story — read it for the India impact. Covered by Hindustan Times and BBC World.",
-      "image": "images/how-china-could-retaliate-against-us-over-incoming-ai-chip-r.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "rahul-gandhi-accuses-pm-of-being-compromised-before-us-reite",
-      "headline": "Rahul Gandhi accuses PM of being ‘compromised’ before US, reiterates 5 questions on trade deal",
-      "summary": "",
-      "date": "2026-12-21",
-      "scope": "india",
-      "topics": [
-        "india",
-        "economy"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/rahul-gandhi-accuses-pm-of-being-compromised-before-us-reiterates-5-questions-on-trade-deal-101797863826423.html"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/who-chose-boeing-rahul-gandhi-fires-5-questions-at-centre-over-india-us-trade-deal/articleshow/136923679.cms"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 08:36 PM IST",
-      "brief": "Rahul Gandhi accuses PM of being ‘compromised’ before US, reiterates 5 questions on trade deal. Covered by Hindustan Times and Times of India.",
-      "image": "images/rahul-gandhi-accuses-pm-of-being-compromised-before-us-reite.jpg",
-      "image_kind": "photo",
-      "image_credit": "Hindustan Times"
     },
     {
       "id": "2-skeletons-believed-to-be-3-000-years-old-unearthed-in-tami",
