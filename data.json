@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 02:24 UTC",
+  "generated_at": "2026-12-21 02:54 UTC",
   "feeds_ok": 13,
   "feeds_failed": [
     "Google News — India",
@@ -72,7 +72,7 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 07:32 AM IST",
+      "newest_ist": "21 Dec 2026, 08:19 AM IST",
       "error": null
     },
     {
@@ -104,7 +104,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 11:49 PM IST",
+      "newest_ist": "21 Dec 2026, 07:34 AM IST",
       "error": null
     },
     {
@@ -112,7 +112,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:29 AM IST",
+      "newest_ist": "21 Dec 2026, 07:30 AM IST",
       "error": null
     },
     {
@@ -128,7 +128,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 07:15 AM IST",
+      "newest_ist": "21 Dec 2026, 08:02 AM IST",
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:14 AM IST",
+      "newest_ist": "21 Dec 2026, 07:52 AM IST",
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 07:44 AM IST",
+      "newest_ist": "21 Dec 2026, 08:01 AM IST",
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 07:16 AM IST",
+      "newest_ist": "21 Dec 2026, 07:55 AM IST",
       "error": null
     },
     {
@@ -244,12 +244,50 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 07:54 AM IST",
-  "story_count": 21,
-  "india_count": 16,
+  "generated_at_ist": "21 Dec 2026, 08:24 AM IST",
+  "story_count": 20,
+  "india_count": 15,
   "world_count": 5,
   "method": "RSS (Google News + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; world stories flagged needs_india_angle",
   "stories": [
+    {
+      "id": "saudi-led-coalition-releases-video-of-houthi-missile-interce",
+      "headline": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "summary": "",
+      "date": "2026-12-21",
+      "scope": "world",
+      "topics": [
+        "world",
+        "defence"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/saudi-coalition-reports-houthi-attack-on-jeddah-lpg-firm/article71838216.ece"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/houthis-strike-jeddahs-khazeen-gas-company-saudi-arabia-vows-firm-response-12490005#publisher=newsstand"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 07:55 AM IST",
+      "brief": "Saudi-led coalition releases video of Houthi missile interceptions. World story — read it for the India impact. Covered by 3 outlets, including The Hindu and NDTV.",
+      "image_credit": "The Hindu",
+      "image": "images/saudi-led-coalition-releases-video-of-houthi-missile-interce.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "issue-yet-to-be-discussed-with-us-south-korea-on-trump-s-tro",
       "headline": "'Issue yet to be discussed with US': South Korea on Trump's troop withdrawal threat",
@@ -278,9 +316,57 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "21 Dec 2026, 07:44 AM IST",
       "brief": "'Issue yet to be discussed with US': South Korea on Trump's troop withdrawal threat. World story — read it for the India impact. Covered by The Hindu and Times of India.",
-      "image_credit": "The Hindu",
       "image": "images/issue-yet-to-be-discussed-with-us-south-korea-on-trump-s-tro.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
+    },
+    {
+      "id": "chhattisgarh-protests-sir-inflation-among-issues-opposition-",
+      "headline": "Chhattisgarh protests, SIR, inflation among issues Opposition wants raised in winter session: Key takeaways from all-party meet",
+      "summary": "",
+      "date": "2026-12-21",
+      "scope": "india",
+      "topics": [
+        "india",
+        "economy"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/india-news/parliaments-winter-session-a-test-for-opposition-unity-12490983#publisher=newsstand"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/frosty-winter-session-of-parliament-to-begin-today-key-bills-flashpoints/articleshow/136907886.cms"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/bjp-nitin-nabin-narendra-modi-amit-shah-congress-opposition-parliament-winter-session-stage-all-party-meet-today-sir-11013178/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/takeaways-from-all-party-meeting-ahead-of-parliament-winter-session-chhattisgarh-protests-sir-debate-inflation-bjp-opposition-congress-101797750652720.html"
+        }
+      ],
+      "source_count": 5,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 07:34 AM IST",
+      "brief": "Chhattisgarh protests, SIR, inflation among issues Opposition wants raised in winter session: Key takeaways from all-party meet. Covered by 5 outlets, including The Hindu and NDTV.",
+      "image": "images/chhattisgarh-protests-sir-inflation-among-issues-opposition-.jpg",
+      "image_kind": "photo",
+      "image_credit": "The Indian Express"
     },
     {
       "id": "fir-against-sonia-gandhi-in-voter-roll-case-desperate-attemp",
@@ -333,6 +419,115 @@
       "image": "images/fir-against-sonia-gandhi-in-voter-roll-case-desperate-attemp.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "fuel-leak-forces-elon-musk-s-spacex-to-delay-launch-of-super",
+      "headline": "Fuel Leak Forces Elon Musk's SpaceX To Delay Launch Of Super-Sized Starship",
+      "summary": "",
+      "date": "2026-12-21",
+      "scope": "world",
+      "topics": [
+        "world",
+        "science"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/fuel-leak-forces-elon-musks-spacex-to-delay-launch-of-super-sized-starship-12492078#publisher=newsstand"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 07:30 AM IST",
+      "brief": "Fuel Leak Forces Elon Musk's SpaceX To Delay Launch Of Super-Sized Starship. World story — read it for the India impact. Covered by The Hindu and NDTV.",
+      "image_credit": "The Hindu",
+      "image": "images/fuel-leak-forces-elon-musk-s-spacex-to-delay-launch-of-super.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "reminiscent-of-jallianwala-bagh-massacre-sheikh-hasina-targe",
+      "headline": "'Reminiscent of Jallianwala Bagh massacre': Sheikh Hasina targets Bangladesh PM Tarique Rahman as 8 killed in clashes",
+      "summary": "",
+      "date": "2026-12-21",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/world/bangladesh-clashes-awami-league-lockdown-clashes-many-killed-injured-11013427/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-trump-netanyahu-threatens-tehran-blockade-hormuz-shipping-indian-oil-prices-today-11012117/"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/hasina-accuses-bangladesh-regime-of-massacre-calls-for-international-probe-12491103#publisher=newsstand"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/hasina-accuses-bangladesh-government-of-massacre-after-clashes-leave-8-dead-12490639#publisher=newsstand"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/bangladesh-arrests-4-for-spying-1-linked-to-sheikh-hasinas-awami-league-party-12489419#publisher=newsstand"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-news/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation-101797763461764.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/bangladesh-deploys-thousands-of-security-personnel-after-8-killed-in-clashes-ahead-of-sheikh-hasina-return-101797752304541.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/7-killed-over-80-injured-as-violence-escalates-in-bangladesh-over-sheikh-hasina-s-planned-return-101797736644206.html"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 07:17 AM IST",
+      "brief": "'Reminiscent of Jallianwala Bagh massacre': Sheikh Hasina targets Bangladesh PM Tarique Rahman as 8 killed in clashes. World story — read it for the India impact. Covered by 4 outlets, including The Hindu and The Indian Express.",
+      "image": "images/reminiscent-of-jallianwala-bagh-massacre-sheikh-hasina-targe.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "us-senate-passes-3-bills-to-tighten-ai-chip-exports-to-china",
@@ -434,44 +629,8 @@
       "published_at_ist": "21 Dec 2026, 07:07 AM IST",
       "brief": "'Returned home after unlocking markets worth  ₹1,500 lakh crore': PM Modi on three trade agreements. Covered by 5 outlets, including The Hindu and NDTV.",
       "image": "images/returned-home-after-unlocking-markets-worth-1-500-lakh-crore.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "us-senate-approves-103-trump-nominees-in-last-minute-push-be",
-      "headline": "US Senate approves 103 Trump nominees in last-minute push before Democrats take control",
-      "summary": "",
-      "date": "2026-12-21",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-approves-103-trump-nominees-in-last-minute-push-before-democrats-take-control-101797791033968.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-approves-more-than-103-trump-nominees-ahead-of-democrats-taking-majority-101797747902544.html"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 06:49 AM IST",
-      "brief": "US Senate approves 103 Trump nominees in last-minute push before Democrats take control. World story — read it for the India impact. Covered by Hindustan Times and Al Jazeera.",
-      "image_credit": "Hindustan Times",
-      "image": "images/us-senate-approves-103-trump-nominees-in-last-minute-push-be.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "cash-aid-for-women-to-free-power-mallikarjun-kharge-lists-co",
@@ -516,101 +675,6 @@
       "image_credit": "Hindustan Times"
     },
     {
-      "id": "hezbollah-holds-biggest-anti-government-rally-in-weeks-as-le",
-      "headline": "Hezbollah holds biggest anti-government rally in weeks as Lebanon tensions escalate",
-      "summary": "",
-      "date": "2026-12-21",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks-101797792335364.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally-101797729541851.html"
-        },
-        {
-          "outlet": "BBC World",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC World",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/world-news/2-lakh-hezbollah-supporters-rally-in-beirut-as-lebanon-wants-to-disarm-group-12490920#publisher=newsstand"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/hezbollah-holds-biggest-anti-government-rally-in-weeks-as-lebanon-tensions-escalate-101797812376854.html"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 06:01 AM IST",
-      "brief": "Hezbollah holds biggest anti-government rally in weeks as Lebanon tensions escalate. World story — read it for the India impact. Covered by 5 outlets, including The Hindu and Hindustan Times.",
-      "image_credit": "The Hindu",
-      "image": "images/hezbollah-holds-biggest-anti-government-rally-in-weeks-as-le.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "us-senate-blocks-1-trillion-defense-bill-despite-a-6-decade-",
-      "headline": "US Senate blocks $1 trillion defense bill despite a 6-decade streak of passage in Congress",
-      "summary": "",
-      "date": "2026-12-21",
-      "scope": "world",
-      "topics": [
-        "world",
-        "defence"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/defence-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/article71838950.ece"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-blocks-1-trillion-defense-bill-despite-a-6-decade-streak-of-passage-in-congress-101797806659674.html"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 04:21 AM IST",
-      "brief": "US Senate blocks $1 trillion defense bill despite a 6-decade streak of passage in Congress. World story — read it for the India impact. Covered by The Hindu and Hindustan Times.",
-      "image_credit": "The Hindu",
-      "image": "images/us-senate-blocks-1-trillion-defense-bill-despite-a-6-decade-.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "as-water-hampers-rescue-efforts-at-chinakuri-coal-mine-death",
       "headline": "As water hampers rescue efforts at Chinakuri coal mine, death toll remains at 42",
       "summary": "",
@@ -638,9 +702,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "21 Dec 2026, 03:58 AM IST",
       "brief": "As water hampers rescue efforts at Chinakuri coal mine, death toll remains at 42. Covered by The Hindu and Al Jazeera.",
-      "image_credit": "The Hindu",
       "image": "images/as-water-hampers-rescue-efforts-at-chinakuri-coal-mine-death.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
     },
     {
       "id": "tourist-bus-skids-off-road-in-jammu-and-kashmir-s-sonamarg-i",
@@ -675,9 +739,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "21 Dec 2026, 12:28 AM IST",
       "brief": "Tourist bus skids off road in Jammu and Kashmir's Sonamarg, injuring 21. Covered by 3 outlets, including NDTV and Hindustan Times.",
-      "image_credit": "Hindustan Times",
       "image": "images/tourist-bus-skids-off-road-in-jammu-and-kashmir-s-sonamarg-i.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
     },
     {
       "id": "west-bengal-mine-explosion-updates-compensation-to-be-disbur",
@@ -783,7 +847,8 @@
       "published_at_ist": "20 Dec 2026, 11:19 PM IST",
       "brief": "‘Shallow understanding of woman’s dignity’: TVK’s Keerthana slams AIADMK minister over remarks on attire. Covered by NDTV and Hindustan Times.",
       "image": "images/shallow-understanding-of-woman-s-dignity-tvk-s-keerthana-sla.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "parliament-s-shortest-winter-session-in-2-decades-begins-tod",
@@ -846,38 +911,8 @@
       "published_at_ist": "20 Dec 2026, 09:29 PM IST",
       "brief": "Miscreants set Gujarat AAP MLA Gopal Italia's office ablaze, steal two computers. Covered by NDTV and Hindustan Times.",
       "image": "images/miscreants-set-gujarat-aap-mla-gopal-italia-s-office-ablaze-.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "india-concludes-2026-brics-chairship-formally-hands-gavel-to",
-      "headline": "India Concludes 2026 BRICS Chairship, Formally Hands Gavel To China",
-      "summary": "",
-      "date": "2026-12-20",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/india-news/india-hands-over-brics-chairship-to-china-12490583#publisher=newsstand"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 08:03 PM IST",
-      "brief": "India Concludes 2026 BRICS Chairship, Formally Hands Gavel To China. Covered by The Hindu and NDTV.",
-      "image": "images/india-concludes-2026-brics-chairship-formally-hands-gavel-to.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "factually-incorrect-devoid-of-truth-bsf-rejects-pakistan-s-c",
@@ -913,7 +948,8 @@
       "published_at_ist": "20 Dec 2026, 03:41 PM IST",
       "brief": "‘Factually incorrect, devoid of truth’: BSF rejects Pakistan’s ‘civilian’ claim over intruder killed in Punjab. Covered by The Hindu and Hindustan Times.",
       "image": "images/factually-incorrect-devoid-of-truth-bsf-rejects-pakistan-s-c.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "if-tejashwi-needs-youth-congress-launches-rs-101-money-order",
@@ -948,39 +984,6 @@
       "image_credit": "The Indian Express"
     },
     {
-      "id": "chhattisgarh-protests-sir-inflation-among-issues-opposition-",
-      "headline": "Chhattisgarh protests, SIR, inflation among issues Opposition wants raised in winter session: Key takeaways from all-party meet",
-      "summary": "",
-      "date": "2026-12-20",
-      "scope": "india",
-      "topics": [
-        "india",
-        "economy"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/bjp-nitin-nabin-narendra-modi-amit-shah-congress-opposition-parliament-winter-session-stage-all-party-meet-today-sir-11013178/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/takeaways-from-all-party-meeting-ahead-of-parliament-winter-session-chhattisgarh-protests-sir-debate-inflation-bjp-opposition-congress-101797750652720.html"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 01:32 PM IST",
-      "brief": "Chhattisgarh protests, SIR, inflation among issues Opposition wants raised in winter session: Key takeaways from all-party meet. Covered by The Indian Express and Hindustan Times.",
-      "image": "images/chhattisgarh-protests-sir-inflation-among-issues-opposition-.jpg",
-      "image_kind": "photo",
-      "image_credit": "The Indian Express"
-    },
-    {
       "id": "at-least-8-rounds-fired-at-fashion-designer-s-residence-in-d",
       "headline": "At least 8 rounds fired at fashion designer's residence in Delhi; US-based gangster claims responsibility",
       "summary": "",
@@ -1010,7 +1013,8 @@
       "published_at_ist": "20 Dec 2026, 10:32 AM IST",
       "brief": "At least 8 rounds fired at fashion designer's residence in Delhi; US-based gangster claims responsibility. Covered by NDTV and Hindustan Times.",
       "image": "images/at-least-8-rounds-fired-at-fashion-designer-s-residence-in-d.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "christmas-shoppers-ambushed-in-manipur-s-kangpokpi-one-dead-",
@@ -1041,7 +1045,8 @@
       "published_at_ist": "20 Dec 2026, 08:38 AM IST",
       "brief": "Christmas shoppers ambushed in Manipur’s Kangpokpi; one dead, 2 injured. Covered by The Indian Express and Hindustan Times.",
       "image": "images/christmas-shoppers-ambushed-in-manipur-s-kangpokpi-one-dead-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     }
   ]
 }
