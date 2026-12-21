@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 17:57 UTC",
+  "generated_at": "2026-12-21 18:27 UTC",
   "feeds_ok": 13,
   "feeds_failed": [
     "Google News — India",
@@ -72,7 +72,7 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 11:16 PM IST",
+      "newest_ist": "21 Dec 2026, 11:48 PM IST",
       "error": null
     },
     {
@@ -128,7 +128,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 11:01 PM IST",
+      "newest_ist": "21 Dec 2026, 11:05 PM IST",
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 10:52 PM IST",
+      "newest_ist": "21 Dec 2026, 11:28 PM IST",
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 11:05 PM IST",
+      "newest_ist": "21 Dec 2026, 11:29 PM IST",
       "error": null
     },
     {
@@ -244,10 +244,10 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 11:27 PM IST",
-  "story_count": 30,
-  "india_count": 23,
-  "world_count": 7,
+  "generated_at_ist": "21 Dec 2026, 11:57 PM IST",
+  "story_count": 32,
+  "india_count": 24,
+  "world_count": 8,
   "method": "RSS (Google News + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; world stories flagged needs_india_angle",
   "stories": [
     {
@@ -288,6 +288,40 @@
       "image_credit": ""
     },
     {
+      "id": "bsf-shares-evidence-countering-pakistan-s-claims-over-punjab",
+      "headline": "BSF shares evidence countering Pakistan’s claims over Punjab border incident, hands over intruder’s body to Pak Rangers",
+      "summary": "",
+      "date": "2026-12-21",
+      "scope": "india",
+      "topics": [
+        "india",
+        "economy",
+        "defence"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/bsf-shares-evidence-countering-pakistan-s-claims-over-punjab-border-incident-hands-over-intruder-s-body-to-pak-rangers-101797872192042.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/bsf-hands-over-pakistani-intruders-body-shares-photo-proof-of-weapons-id-to-factcheck-islamabads-claims/articleshow/136926611.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 11:05 PM IST",
+      "brief": "BSF shares evidence countering Pakistan’s claims over Punjab border incident, hands over intruder’s body to Pak Rangers. Covered by Hindustan Times and Times of India.",
+      "image_credit": "Hindustan Times",
+      "image": "images/bsf-shares-evidence-countering-pakistan-s-claims-over-punjab.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "over-30-killed-in-gold-mine-collapse-in-eastern-sudan",
       "headline": "Over 30 killed in gold mine collapse in eastern Sudan",
       "summary": "",
@@ -325,8 +359,8 @@
       "image_credit": "Hindustan Times"
     },
     {
-      "id": "foreigners-oci-cardholders-barred-from-participating-in-prot",
-      "headline": "Foreigners, OCI cardholders barred from participating in protests as Centre tweaks immigration rules",
+      "id": "foreigners-barred-from-participating-in-protests-against-gov",
+      "headline": "Foreigners barred from participating in protests against government as Centre tweaks immigration rules",
       "summary": "",
       "date": "2026-12-21",
       "scope": "india",
@@ -337,6 +371,11 @@
       "india_angle_in_headline": false,
       "sources": [
         {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/centres-protest-curbs-foreigners-barred-from-protests-strikes-and-marches-against-government-11015521/"
+        },
+        {
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/india-news/foreigners-oci-cardholders-barred-from-participating-in-protests-as-centre-tweaks-immigration-rules-101797873706306.html"
@@ -345,15 +384,20 @@
           "outlet": "Times of India",
           "type": "news",
           "url": "https://timesofindia.indiatimes.com/india/centre-bars-foreigners-oci-cardholders-from-protests-under-sweeping-new-immigration-rules/articleshow/136928137.cms"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/india-news/immigration-rules-amended-foreigners-banned-from-protesting-against-government-its-projects-12495968#publisher=newsstand"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "21 Dec 2026, 11:01 PM IST",
-      "brief": "Foreigners, OCI cardholders barred from participating in protests as Centre tweaks immigration rules. Covered by Hindustan Times and Times of India.",
-      "image_credit": "Hindustan Times",
-      "image": "images/foreigners-oci-cardholders-barred-from-participating-in-prot.jpg",
+      "brief": "Foreigners barred from participating in protests against government as Centre tweaks immigration rules. Covered by 4 outlets, including The Indian Express and Hindustan Times.",
+      "image_credit": "The Indian Express",
+      "image": "images/foreigners-barred-from-participating-in-protests-against-gov.jpg",
       "image_kind": "photo"
     },
     {
@@ -1228,6 +1272,37 @@
       "image": "images/india-news-updates-21-december-2026-ncw-forms-panel-to-probe.jpg",
       "image_kind": "photo",
       "image_credit": "The Hindu"
+    },
+    {
+      "id": "macron-lands-in-lebanon-to-celebrate-christmas-with-french-p",
+      "headline": "Macron lands in Lebanon to celebrate Christmas with French peacekeepers: presidency",
+      "summary": "",
+      "date": "2026-12-21",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers-presidency-101797864093991.html"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 08:22 PM IST",
+      "brief": "Macron lands in Lebanon to celebrate Christmas with French peacekeepers: presidency. World story — read it for the India impact. Covered by Hindustan Times and Al Jazeera.",
+      "image": "images/macron-lands-in-lebanon-to-celebrate-christmas-with-french-p.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "2-skeletons-believed-to-be-3-000-years-old-unearthed-in-tami",
