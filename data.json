@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 18:27 UTC",
+  "generated_at": "2026-12-21 18:57 UTC",
   "feeds_ok": 13,
   "feeds_failed": [
     "Google News — India",
@@ -72,7 +72,7 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 11:48 PM IST",
+      "newest_ist": "22 Dec 2026, 12:15 AM IST",
       "error": null
     },
     {
@@ -104,7 +104,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 10:09 PM IST",
+      "newest_ist": "21 Dec 2026, 11:52 PM IST",
       "error": null
     },
     {
@@ -112,7 +112,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:54 PM IST",
+      "newest_ist": "21 Dec 2026, 11:35 PM IST",
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 11:28 PM IST",
+      "newest_ist": "22 Dec 2026, 12:02 AM IST",
       "error": null
     },
     {
@@ -144,7 +144,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 11:03 PM IST",
+      "newest_ist": "22 Dec 2026, 12:02 AM IST",
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 11:29 PM IST",
+      "newest_ist": "22 Dec 2026, 12:07 AM IST",
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 11:02 PM IST",
+      "newest_ist": "21 Dec 2026, 11:56 PM IST",
       "error": null
     },
     {
@@ -241,15 +241,164 @@
       "items": 0,
       "undated_dropped": 0,
       "newest_ist": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 11:57 PM IST",
-  "story_count": 32,
-  "india_count": 24,
+  "generated_at_ist": "22 Dec 2026, 12:27 AM IST",
+  "story_count": 33,
+  "india_count": 25,
   "world_count": 8,
   "method": "RSS (Google News + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; world stories flagged needs_india_angle",
   "stories": [
+    {
+      "id": "iran-losing-badly-trump-claims-tehran-desperate-for-deal-acc",
+      "headline": "‘Iran losing badly’: Trump claims Tehran ‘desperate for deal’, accuses Democrats of obstructing defence bill",
+      "summary": "",
+      "date": "2026-12-21",
+      "scope": "world",
+      "topics": [
+        "world",
+        "defence"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/iran-losing-badly-trump-claims-tehran-desperate-for-deal-accuses-democrats-of-obstructing-defence-bill-101797869653398.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-accuses-democrats-of-giving-iran-hope-certificate-after-senate-blocks-1-15-trillion-defence-bill-101797871105770.html"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 11:56 PM IST",
+      "brief": "‘Iran losing badly’: Trump claims Tehran ‘desperate for deal’, accuses Democrats of obstructing defence bill. World story — read it for the India impact. Covered by Hindustan Times and Al Jazeera.",
+      "image_credit": "Hindustan Times",
+      "image": "images/iran-losing-badly-trump-claims-tehran-desperate-for-deal-acc.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "india-news-updates-21-december-2026-ncw-forms-panel-to-probe",
+      "headline": "India news Updates, 21 December 2026: NCW forms panel to probe alleged illegal fertility racket in Telangana",
+      "summary": "",
+      "date": "2026-12-21",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-cancels-registration-of-six-oasis-art-centres-linked-in-oocyte-racket-case/article71842767.ece"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/telangana-cancels-registrations-of-6-fertility-centres-over-illegal-oocyte-collection-racket-101797865220388.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/4member-ncw-panel-formed-to-probe-illegal-oocyte-racket-in-telangana-101797862579917.html"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/today-india-breaking-news-updates-21-december-2026-punjab-cop-double-murder-pm-modi-bank-of-maharashtra-cyberattack-jaipur-hotel-death-tamil-nadu-telangana-11014468/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 11:52 PM IST",
+      "brief": "India news Updates, 21 December 2026: NCW forms panel to probe alleged illegal fertility racket in Telangana. Covered by 3 outlets, including The Hindu and Hindustan Times.",
+      "image": "images/india-news-updates-21-december-2026-ncw-forms-panel-to-probe.jpg",
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
+    },
+    {
+      "id": "looksmaxxing-streamer-clavicular-pleads-not-guilty-to-rape-o",
+      "headline": "Looksmaxxing streamer Clavicular pleads not guilty to rape of 17-year-old girl",
+      "summary": "",
+      "date": "2026-12-21",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/india-news/looksmaxxing-streamer-known-as-clavicular-pleads-not-guilty-to-rape-of-17-year-old-12496151#publisher=newsstand"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-news/looksmaxxing-streamer-clavicular-pleads-not-guilty-to-rape-of-17-year-old-girl-101797871111503.html"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 11:45 PM IST",
+      "brief": "Looksmaxxing streamer Clavicular pleads not guilty to rape of 17-year-old girl. Covered by NDTV and Hindustan Times.",
+      "image_credit": "Hindustan Times",
+      "image": "images/looksmaxxing-streamer-clavicular-pleads-not-guilty-to-rape-o.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "british-man-gets-life-sentence-for-raping-unconscious-wife-i",
+      "headline": "British man gets life sentence for raping unconscious wife, inviting strangers to sexually abuse her",
+      "summary": "",
+      "date": "2026-12-21",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/uk-man-who-drugged-and-raped-wife-and-invited-other-men-to-abuse-her-given-life-sentence-12495914#publisher=newsstand"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/world/uk/uk-man-gets-life-sentence-for-drugging-wife-and-inviting-other-men-to-rape-her/articleshow/136927145.cms"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/british-man-gets-life-sentence-for-raping-unconscious-wife-inviting-strangers-to-sexually-abuse-her-101797869142947.html"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 11:35 PM IST",
+      "brief": "British man gets life sentence for raping unconscious wife, inviting strangers to sexually abuse her. World story — read it for the India impact. Covered by 3 outlets, including NDTV and Times of India.",
+      "image": "images/british-man-gets-life-sentence-for-raping-unconscious-wife-i.jpg",
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
+    },
     {
       "id": "thousands-without-power-in-northwest-us-as-winter-storm-thre",
       "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -317,9 +466,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "21 Dec 2026, 11:05 PM IST",
       "brief": "BSF shares evidence countering Pakistan’s claims over Punjab border incident, hands over intruder’s body to Pak Rangers. Covered by Hindustan Times and Times of India.",
-      "image_credit": "Hindustan Times",
       "image": "images/bsf-shares-evidence-countering-pakistan-s-claims-over-punjab.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
     },
     {
       "id": "over-30-killed-in-gold-mine-collapse-in-eastern-sudan",
@@ -396,9 +545,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "21 Dec 2026, 11:01 PM IST",
       "brief": "Foreigners barred from participating in protests against government as Centre tweaks immigration rules. Covered by 4 outlets, including The Indian Express and Hindustan Times.",
-      "image_credit": "The Indian Express",
       "image": "images/foreigners-barred-from-participating-in-protests-against-gov.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "The Indian Express"
     },
     {
       "id": "six-year-old-girl-among-4-killed-in-tipper-auto-collision-in",
@@ -594,29 +743,14 @@
       "india_angle_in_headline": true,
       "sources": [
         {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/national/new-parliament-building-cost-overshoots-original-estimate-by-304-crore-informs-govt/article71841742.ece"
-        },
-        {
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/india/new-parliament-building-cost-1275-crore-govt-rajya-sabha-mp-housing-plan-11015529/"
         },
         {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/india-news/air-india-crash-report-to-be-made-public-centre-tells-parliament-12495189#publisher=newsstand"
-        },
-        {
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/india-news/new-parliament-building-cost-1-275-crore-against-original-estimate-of-971-crore-centre-tells-rajya-sabha-101797856303164.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/air-india-crash-report-will-be-made-public-once-probe-is-complete-government-says-101797852506721.html"
         },
         {
           "outlet": "Hindustan Times",
@@ -629,11 +763,11 @@
           "url": "https://timesofindia.indiatimes.com/india/new-parliament-building-cost-rs-1275-crore-against-rs-971-crore-estimate-govt-tells-rajya-sabha/articleshow/136923433.cms"
         }
       ],
-      "source_count": 5,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "21 Dec 2026, 10:23 PM IST",
-      "brief": "New Parliament building cost  ₹1,275 crore against original estimate of  ₹971 crore: Centre tells Rajya Sabha. Covered by 5 outlets, including The Hindu and The Indian Express.",
+      "brief": "New Parliament building cost  ₹1,275 crore against original estimate of  ₹971 crore: Centre tells Rajya Sabha. Covered by 3 outlets, including The Indian Express and Hindustan Times.",
       "image": "images/new-parliament-building-cost-1-275-crore-against-original-es.jpg",
       "image_kind": "photo",
       "image_credit": "Hindustan Times"
@@ -656,11 +790,6 @@
           "url": "https://www.thehindu.com/news/national/president-appoints-j-mishra-nataraj-as-supreme-court-judges/article71841296.ece"
         },
         {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/india-news/2-new-judges-appointed-supreme-court-to-reach-full-strength-of-38-12495157#publisher=newsstand"
-        },
-        {
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/india-news/centre-clears-appointment-of-justice-ashwani-mishra-asg-km-nataraj-as-supreme-court-judges-101797856850144.html"
@@ -671,11 +800,11 @@
           "url": "https://www.hindustantimes.com/india-news/justice-ashwani-kumar-mishra-asg-k-m-nataraj-to-take-oath-as-sc-judges-on-tuesday-101797845693361.html"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "21 Dec 2026, 10:22 PM IST",
-      "brief": "Centre clears appointment of Justice Ashwani Mishra, ASG KM Nataraj as Supreme Court judges. Covered by 3 outlets, including The Hindu and NDTV.",
+      "brief": "Centre clears appointment of Justice Ashwani Mishra, ASG KM Nataraj as Supreme Court judges. Covered by The Hindu and Hindustan Times.",
       "image": "images/centre-clears-appointment-of-justice-ashwani-mishra-asg-km-n.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -981,38 +1110,6 @@
       "image_credit": ""
     },
     {
-      "id": "british-man-gets-life-sentence-for-raping-unconscious-wife-i",
-      "headline": "British man gets life sentence for raping unconscious wife, inviting strangers to sexually abuse her",
-      "summary": "",
-      "date": "2026-12-21",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/british-man-gets-life-sentence-for-raping-unconscious-wife-inviting-strangers-to-sexually-abuse-her-101797869142947.html"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/world/uk/uk-man-gets-life-sentence-for-drugging-wife-and-inviting-other-men-to-rape-her/articleshow/136927145.cms"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 09:52 PM IST",
-      "brief": "British man gets life sentence for raping unconscious wife, inviting strangers to sexually abuse her. World story — read it for the India impact. Covered by Hindustan Times and Times of India.",
-      "image": "images/british-man-gets-life-sentence-for-raping-unconscious-wife-i.jpg",
-      "image_kind": "photo",
-      "image_credit": "Hindustan Times"
-    },
-    {
       "id": "several-indian-workers-killed-in-truck-bus-collision-in-shar",
       "headline": "Several Indian workers killed in truck-bus collision in Sharjah, Indian consulate expresses grief",
       "summary": "",
@@ -1182,18 +1279,13 @@
           "outlet": "Times of India",
           "type": "news",
           "url": "https://timesofindia.indiatimes.com/india/parliament-winter-session-government-mulls-all-party-meeting-to-break-deadlock-as-opposition-seeks-discussions-on-multiple-issues/articleshow/136924720.cms"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/india-news/his-nature-to-taunt-mallikarjun-kharge-on-pm-modis-naraz-fufa-remark-12495188#publisher=newsstand"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "21 Dec 2026, 08:51 PM IST",
-      "brief": "Parliament Winter session: Government mulls all-party meeting to break deadlock as opposition seeks discussions on multiple issues. Covered by 4 outlets, including The Indian Express and Hindustan Times.",
+      "brief": "Parliament Winter session: Government mulls all-party meeting to break deadlock as opposition seeks discussions on multiple issues. Covered by 3 outlets, including The Indian Express and Hindustan Times.",
       "image": "images/parliament-winter-session-government-mulls-all-party-meeting.jpg",
       "image_kind": "photo",
       "image_credit": "The Indian Express"
@@ -1230,79 +1322,6 @@
       "image": "images/rahul-gandhi-accuses-pm-of-being-compromised-before-us-reite.jpg",
       "image_kind": "photo",
       "image_credit": "Hindustan Times"
-    },
-    {
-      "id": "india-news-updates-21-december-2026-ncw-forms-panel-to-probe",
-      "headline": "India news Updates, 21 December 2026: NCW forms panel to probe alleged illegal fertility racket in Telangana",
-      "summary": "",
-      "date": "2026-12-21",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/today-india-breaking-news-updates-21-december-2026-punjab-cop-double-murder-pm-modi-bank-of-maharashtra-cyberattack-jaipur-hotel-death-tamil-nadu-telangana-11014468/"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/india-news/womens-commission-forms-panel-to-probe-telangana-human-egg-trafficking-racket-12494636#publisher=newsstand"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/telangana-cancels-registrations-of-6-fertility-centres-over-illegal-oocyte-collection-racket-101797865220388.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/4member-ncw-panel-formed-to-probe-illegal-oocyte-racket-in-telangana-101797862579917.html"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 08:30 PM IST",
-      "brief": "India news Updates, 21 December 2026: NCW forms panel to probe alleged illegal fertility racket in Telangana. Covered by 3 outlets, including The Indian Express and NDTV.",
-      "image": "images/india-news-updates-21-december-2026-ncw-forms-panel-to-probe.jpg",
-      "image_kind": "photo",
-      "image_credit": "The Hindu"
-    },
-    {
-      "id": "macron-lands-in-lebanon-to-celebrate-christmas-with-french-p",
-      "headline": "Macron lands in Lebanon to celebrate Christmas with French peacekeepers: presidency",
-      "summary": "",
-      "date": "2026-12-21",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers-presidency-101797864093991.html"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 08:22 PM IST",
-      "brief": "Macron lands in Lebanon to celebrate Christmas with French peacekeepers: presidency. World story — read it for the India impact. Covered by Hindustan Times and Al Jazeera.",
-      "image": "images/macron-lands-in-lebanon-to-celebrate-christmas-with-french-p.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "2-skeletons-believed-to-be-3-000-years-old-unearthed-in-tami",
