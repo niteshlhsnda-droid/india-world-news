@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 18:57 UTC",
+  "generated_at": "2026-12-21 19:27 UTC",
   "feeds_ok": 13,
   "feeds_failed": [
     "Google News — India",
@@ -72,7 +72,7 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 12:15 AM IST",
+      "newest_ist": "22 Dec 2026, 12:35 AM IST",
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 12:02 AM IST",
+      "newest_ist": "22 Dec 2026, 12:48 AM IST",
       "error": null
     },
     {
@@ -144,7 +144,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 12:02 AM IST",
+      "newest_ist": "22 Dec 2026, 12:37 AM IST",
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 12:07 AM IST",
+      "newest_ist": "22 Dec 2026, 12:46 AM IST",
       "error": null
     },
     {
@@ -208,7 +208,7 @@
       "ok": true,
       "items": 33,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 11:17 PM IST",
+      "newest_ist": "22 Dec 2026, 12:42 AM IST",
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 11:56 PM IST",
+      "newest_ist": "22 Dec 2026, 12:11 AM IST",
       "error": null
     },
     {
@@ -241,15 +241,52 @@
       "items": 0,
       "undated_dropped": 0,
       "newest_ist": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "22 Dec 2026, 12:27 AM IST",
-  "story_count": 33,
-  "india_count": 25,
+  "generated_at_ist": "22 Dec 2026, 12:57 AM IST",
+  "story_count": 32,
+  "india_count": 24,
   "world_count": 8,
   "method": "RSS (Google News + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; world stories flagged needs_india_angle",
   "stories": [
+    {
+      "id": "thousands-without-power-in-northwest-us-as-winter-storm-thre",
+      "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "summary": "",
+      "date": "2026-12-21",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-news/us-braces-for-christmas-travel-disruptions-as-storm-brings-snow-and-flooding-101797822481885.html"
+        },
+        {
+          "outlet": "BBC World",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "22 Dec 2026, 12:42 AM IST",
+      "brief": "Thousands without power in northwest US as winter storm threatens Christmas travel. World story — read it for the India impact. Covered by Hindustan Times and BBC World.",
+      "image": "images/thousands-without-power-in-northwest-us-as-winter-storm-thre.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
     {
       "id": "iran-losing-badly-trump-claims-tehran-desperate-for-deal-acc",
       "headline": "‘Iran losing badly’: Trump claims Tehran ‘desperate for deal’, accuses Democrats of obstructing defence bill",
@@ -284,9 +321,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "21 Dec 2026, 11:56 PM IST",
       "brief": "‘Iran losing badly’: Trump claims Tehran ‘desperate for deal’, accuses Democrats of obstructing defence bill. World story — read it for the India impact. Covered by Hindustan Times and Al Jazeera.",
-      "image_credit": "Hindustan Times",
       "image": "images/iran-losing-badly-trump-claims-tehran-desperate-for-deal-acc.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
     },
     {
       "id": "india-news-updates-21-december-2026-ncw-forms-panel-to-probe",
@@ -358,9 +395,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "21 Dec 2026, 11:45 PM IST",
       "brief": "Looksmaxxing streamer Clavicular pleads not guilty to rape of 17-year-old girl. Covered by NDTV and Hindustan Times.",
-      "image_credit": "Hindustan Times",
       "image": "images/looksmaxxing-streamer-clavicular-pleads-not-guilty-to-rape-o.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
     },
     {
       "id": "british-man-gets-life-sentence-for-raping-unconscious-wife-i",
@@ -398,43 +435,6 @@
       "image": "images/british-man-gets-life-sentence-for-raping-unconscious-wife-i.jpg",
       "image_kind": "photo",
       "image_credit": "Hindustan Times"
-    },
-    {
-      "id": "thousands-without-power-in-northwest-us-as-winter-storm-thre",
-      "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "summary": "",
-      "date": "2026-12-21",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-braces-for-christmas-travel-disruptions-as-storm-brings-snow-and-flooding-101797822481885.html"
-        },
-        {
-          "outlet": "BBC World",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC World",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 11:17 PM IST",
-      "brief": "Thousands without power in northwest US as winter storm threatens Christmas travel. World story — read it for the India impact. Covered by Hindustan Times and BBC World.",
-      "image": "images/thousands-without-power-in-northwest-us-as-winter-storm-thre.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "bsf-shares-evidence-countering-pakistan-s-claims-over-punjab",
@@ -872,38 +872,6 @@
       "image": "images/akhilesh-terms-uttar-pradesh-seat-sharing-talks-positive-say.jpg",
       "image_kind": "photo",
       "image_credit": "The Indian Express"
-    },
-    {
-      "id": "parliament-winter-session-day-1-government-touts-hat-trick-o",
-      "headline": "Parliament Winter Session Day 1: Government touts ‘hat-trick’ of FTAs, opposition presses for debate on tribal rights",
-      "summary": "",
-      "date": "2026-12-21",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/national/lok-sabha-adjourned-for-day-amid-opposition-protest-over-tribal-rights-issue/article71840714.ece"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/parliament-winter-session-day-1-government-touts-hat-trick-of-ftas-opposition-presses-for-debate-on-tribal-rights/articleshow/136922175.cms"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 10:20 PM IST",
-      "brief": "Parliament Winter Session Day 1: Government touts ‘hat-trick’ of FTAs, opposition presses for debate on tribal rights. Covered by The Hindu and Times of India.",
-      "image": "images/parliament-winter-session-day-1-government-touts-hat-trick-o.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "parliament-winter-session-highlights-three-trade-deals-to-op",
