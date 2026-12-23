@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 20:57 UTC",
+  "generated_at": "2026-12-23 21:27 UTC",
   "feeds_ok": 13,
   "feeds_failed": [
     "Google News — India",
@@ -80,7 +80,7 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 11:09 PM IST",
+      "newest_ist": "24 Dec 2026, 02:34 AM IST",
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 02:09 AM IST",
+      "newest_ist": "24 Dec 2026, 02:43 AM IST",
       "error": null
     },
     {
@@ -144,7 +144,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 02:21 AM IST",
+      "newest_ist": "24 Dec 2026, 02:39 AM IST",
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 02:15 AM IST",
+      "newest_ist": "24 Dec 2026, 02:50 AM IST",
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 01:31 AM IST",
+      "newest_ist": "24 Dec 2026, 02:15 AM IST",
       "error": null
     },
     {
@@ -244,12 +244,69 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "24 Dec 2026, 02:27 AM IST",
+  "generated_at_ist": "24 Dec 2026, 02:57 AM IST",
   "story_count": 25,
   "india_count": 19,
   "world_count": 6,
   "method": "RSS (Google News + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; world stories flagged needs_india_angle",
   "stories": [
+    {
+      "id": "persistent-series-of-heinous-acts-of-aggression-india-condem",
+      "headline": "'Persistent series of heinous acts of aggression': India condemns Pakistan airstrikes on Afghan territory",
+      "summary": "",
+      "date": "2026-12-24",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/afghanistan-says-it-carried-out-airstrikes-in-northern-pakistan/article71850366.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/pakistan-launches-fresh-strikes-in-afghanistan-claims-19-terrorists-killed-12503827#publisher=newsstand"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/india-condemns-pakistan-airstrikes-on-afghanistan-persistent-series-of-heinous-acts-of-aggression-101798039584365.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/pakistan-air-strikes-kill-12-in-afghanistan-most-victims-women-and-children-says-taliban-101797999755694.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/persistent-series-of-heinous-acts-of-aggression-india-condemns-pakistan-airstrikes-on-afghan-territory/articleshow/136987924.cms"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/india-condemns-pakistan-airstrikes-afghanistan-territory-paktika-mea-11018591/"
+        }
+      ],
+      "source_count": 5,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "24 Dec 2026, 02:34 AM IST",
+      "brief": "'Persistent series of heinous acts of aggression': India condemns Pakistan airstrikes on Afghan territory. Covered by 5 outlets, including The Hindu and NDTV.",
+      "image": "images/persistent-series-of-heinous-acts-of-aggression-india-condem.jpg",
+      "image_kind": "photo",
+      "image_credit": "The Indian Express"
+    },
     {
       "id": "parliament-to-adjourn-early-today-to-let-mps-be-part-of-chri",
       "headline": "Parliament to adjourn early today to let MPs be part of Christmas festivities",
@@ -278,8 +335,64 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "24 Dec 2026, 02:21 AM IST",
       "brief": "Parliament to adjourn early today to let MPs be part of Christmas festivities. Covered by Hindustan Times and Times of India.",
-      "image_credit": "Hindustan Times",
       "image": "images/parliament-to-adjourn-early-today-to-let-mps-be-part-of-chri.jpg",
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
+    },
+    {
+      "id": "19-killed-as-russia-pounds-ukraine-hours-before-christmas-tr",
+      "headline": "19 killed as Russia pounds Ukraine hours before Christmas truce; EU says ‘brutality on full display’",
+      "summary": "",
+      "date": "2026-12-23",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/russia-pounds-ukraine-ahead-of-christmas-truce-killing-19-eu-says-world-will-be-watching-101798045343539.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/russian-attacks-kill-nine-across-ukraine-including-six-in-zaporizhzhia-and-three-in-dnipropetrovsk-101797978225059.html"
+        },
+        {
+          "outlet": "BBC World",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/russia-warns-of-response-on-massive-scale-if-ukraine-breaches-ceasefire-12504781#publisher=newsstand"
+        }
+      ],
+      "source_count": 5,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "24 Dec 2026, 02:15 AM IST",
+      "brief": "19 killed as Russia pounds Ukraine hours before Christmas truce; EU says ‘brutality on full display’. World story — read it for the India impact. Covered by 5 outlets, including The Hindu and Hindustan Times.",
+      "image": "images/19-killed-as-russia-pounds-ukraine-hours-before-christmas-tr.jpg",
       "image_kind": "photo"
     },
     {
@@ -310,9 +423,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "24 Dec 2026, 02:15 AM IST",
       "brief": "Chandigarh election highlights: Highest ever voter turnout of 75% recorded in municipal corporation polls. Covered by The Hindu and Hindustan Times.",
-      "image_credit": "The Hindu",
       "image": "images/chandigarh-election-highlights-highest-ever-voter-turnout-of.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
     },
     {
       "id": "trump-reveals-he-and-eisenkot-have-no-immediate-plan-to-stri",
@@ -410,7 +523,8 @@
       "published_at_ist": "24 Dec 2026, 01:41 AM IST",
       "brief": "11 days after Chinakuri mine blast, West Bengal police arrest all 10 accused. Covered by NDTV and Times of India.",
       "image": "images/11-days-after-chinakuri-mine-blast-west-bengal-police-arrest.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "drone-attacks-target-three-oil-tankers-near-basra-iraq-halts",
@@ -642,38 +756,6 @@
       "image_credit": "India Today"
     },
     {
-      "id": "finland-says-unmanned-object-shot-down-after-crossing-easter",
-      "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "summary": "",
-      "date": "2026-12-24",
-      "scope": "world",
-      "topics": [
-        "world",
-        "defence"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/world-news/finnish-fighter-jet-shoots-down-unmanned-object-after-it-flew-in-from-russia-12506085#publisher=newsstand"
-        },
-        {
-          "outlet": "BBC World",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "24 Dec 2026, 12:18 AM IST",
-      "brief": "Finland says unmanned object shot down after crossing eastern border with Russia. World story — read it for the India impact. Covered by NDTV and BBC World.",
-      "image": "images/finland-says-unmanned-object-shot-down-after-crossing-easter.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "rare-success-for-shashi-tharoor-as-govt-accepts-his-pitch-fo",
       "headline": "‘Rare success’ for Shashi Tharoor as govt accepts his pitch for MPs’ fund use for buses",
       "summary": "",
@@ -701,9 +783,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "23 Dec 2026, 11:55 PM IST",
       "brief": "‘Rare success’ for Shashi Tharoor as govt accepts his pitch for MPs’ fund use for buses. Covered by NDTV and Hindustan Times.",
-      "image_credit": "Hindustan Times",
       "image": "images/rare-success-for-shashi-tharoor-as-govt-accepts-his-pitch-fo.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
     },
     {
       "id": "leopard-enters-factory-in-hosur-walks-into-cage-set-by-fores",
@@ -959,11 +1041,6 @@
           "url": "https://www.hindustantimes.com/world-news/sheikh-hasina-now-eyeing-dec-25-27-return-ex-ministers-book-flights-101797988829112.html"
         },
         {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/she-remains-in-new-delhi-bangladesh-envoy-debunks-reports-of-sheikh-hasinas-kolkata-arrival/articleshow/136987779.cms"
-        },
-        {
           "outlet": "BBC World",
           "type": "news",
           "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
@@ -979,11 +1056,11 @@
           "url": "https://www.hindustantimes.com/world-news/ex-bangladesh-minister-sentenced-to-death-among-140-awami-leaders-who-booked-kolkata-dhaka-flights-amid-hasinas-return-plans-101798019415963.html"
         }
       ],
-      "source_count": 6,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "23 Dec 2026, 10:47 PM IST",
-      "brief": "Sheikh Hasina tried to cross Petrapole border to return to Bangladesh, claims Tarique Rahman's aide. Covered by 6 outlets, including The Hindu and The Indian Express.",
+      "brief": "Sheikh Hasina tried to cross Petrapole border to return to Bangladesh, claims Tarique Rahman's aide. Covered by 5 outlets, including The Hindu and The Indian Express.",
       "image": "images/sheikh-hasina-tried-to-cross-petrapole-border-to-return-to-b.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -1091,45 +1168,8 @@
       "image_credit": "The Hindu"
     },
     {
-      "id": "persistent-series-of-heinous-acts-of-aggression-india-condem",
-      "headline": "'Persistent series of heinous acts of aggression': India condemns Pakistan airstrikes on Afghan territory",
-      "summary": "",
-      "date": "2026-12-23",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/india-condemns-pakistan-airstrikes-afghanistan-territory-paktika-mea-11018591/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/india-condemns-pakistan-airstrikes-on-afghanistan-persistent-series-of-heinous-acts-of-aggression-101798039584365.html"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/persistent-series-of-heinous-acts-of-aggression-india-condemns-pakistan-airstrikes-on-afghan-territory/articleshow/136987924.cms"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 09:33 PM IST",
-      "brief": "'Persistent series of heinous acts of aggression': India condemns Pakistan airstrikes on Afghan territory. Covered by 3 outlets, including The Indian Express and Hindustan Times.",
-      "image": "images/persistent-series-of-heinous-acts-of-aggression-india-condem.jpg",
-      "image_kind": "photo",
-      "image_credit": "The Indian Express"
-    },
-    {
-      "id": "evening-newswrap-pm-modi-meets-cricketer-mohammed-shami-at-h",
-      "headline": "Evening newswrap: PM Modi meets cricketer Mohammed Shami at Hapur rally; AAP announces final list for Punjab polls &amp; more",
+      "id": "cricketer-mohammed-shami-to-share-stage-with-pm-modi-at-utta",
+      "headline": "Cricketer Mohammed Shami to share stage with PM Modi at Uttar Pradesh's Hapur rally today: Report",
       "summary": "",
       "date": "2026-12-23",
       "scope": "india",
@@ -1151,24 +1191,18 @@
           "url": "https://www.hindustantimes.com/india-news/cricketer-mohammed-shami-to-share-stage-with-pm-modi-today-december-23-amid-rld-joining-buzz-report-101797998156051.html"
         },
         {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/evening-newswrap-pm-modi-meets-cricketer-mohammed-shami-at-hapur-rally-aap-announces-final-list-for-punjab-polls-more/articleshow/136985408.cms"
-        },
-        {
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/india-news/mohammed-shami-meets-pm-modi-in-hapur-responds-to-questions-on-joining-politics-101798027259644.html"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 06:54 PM IST",
-      "brief": "Evening newswrap: PM Modi meets cricketer Mohammed Shami at Hapur rally; AAP announces final list for Punjab polls &amp; more. Covered by 3 outlets, including The Indian Express and Hindustan Times.",
-      "image": "images/evening-newswrap-pm-modi-meets-cricketer-mohammed-shami-at-h.jpg",
-      "image_kind": "photo",
-      "image_credit": "The Indian Express"
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "23 Dec 2026, 06:23 PM IST",
+      "brief": "Cricketer Mohammed Shami to share stage with PM Modi at Uttar Pradesh's Hapur rally today: Report. Covered by The Indian Express and Hindustan Times.",
+      "image": "images/cricketer-mohammed-shami-to-share-stage-with-pm-modi-at-utta.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "india-morocco-explore-avenues-to-enhance-military-defence-ti",
