@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 06:57 UTC",
+  "generated_at": "2026-12-23 07:27 UTC",
   "feeds_ok": 13,
   "feeds_failed": [
     "Google News — India",
@@ -72,7 +72,7 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 12:21 PM IST",
+      "newest_ist": "23 Dec 2026, 12:45 PM IST",
       "error": null
     },
     {
@@ -88,7 +88,7 @@
       "ok": true,
       "items": 200,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 12:05 PM IST",
+      "newest_ist": "23 Dec 2026, 12:26 PM IST",
       "error": null
     },
     {
@@ -112,7 +112,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 11:58 AM IST",
+      "newest_ist": "23 Dec 2026, 12:41 PM IST",
       "error": null
     },
     {
@@ -128,7 +128,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 11:45 AM IST",
+      "newest_ist": "23 Dec 2026, 12:20 PM IST",
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 12:14 PM IST",
+      "newest_ist": "23 Dec 2026, 12:26 PM IST",
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 11:15 AM IST",
+      "newest_ist": "23 Dec 2026, 12:50 PM IST",
       "error": null
     },
     {
@@ -161,7 +161,7 @@
       "items": 0,
       "undated_dropped": 0,
       "newest_ist": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "MEA (official)",
@@ -193,7 +193,7 @@
       "items": 0,
       "undated_dropped": 0,
       "newest_ist": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "DD News / AIR (official)",
@@ -201,14 +201,14 @@
       "items": 0,
       "undated_dropped": 0,
       "newest_ist": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "BBC World",
       "ok": true,
       "items": 35,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 11:45 AM IST",
+      "newest_ist": "23 Dec 2026, 12:51 PM IST",
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 11:48 AM IST",
+      "newest_ist": "23 Dec 2026, 12:19 PM IST",
       "error": null
     },
     {
@@ -244,42 +244,43 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "23 Dec 2026, 12:27 PM IST",
-  "story_count": 36,
-  "india_count": 27,
+  "generated_at_ist": "23 Dec 2026, 12:57 PM IST",
+  "story_count": 37,
+  "india_count": 28,
   "world_count": 9,
   "method": "RSS (Google News + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; world stories flagged needs_india_angle",
   "stories": [
     {
-      "id": "serious-adverse-events-linked-to-medical-devices-rose-from-8",
-      "headline": "Serious adverse events linked to medical devices rose from 808 in 2020 to 2,176 in 2025: Govt",
+      "id": "russian-air-strikes-kill-at-least-10-in-ukraine-on-eve-of-ch",
+      "headline": "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
       "summary": "",
       "date": "2026-12-23",
-      "scope": "india",
+      "scope": "world",
       "topics": [
-        "india"
+        "world",
+        "defence"
       ],
-      "needs_india_angle": false,
+      "needs_india_angle": true,
       "india_angle_in_headline": false,
       "sources": [
         {
-          "outlet": "Hindustan Times",
+          "outlet": "BBC World",
           "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/serious-adverse-events-linked-to-medical-devices-rose-from-808-in-2020-to-2-176-in-2025-govt-101797935879850.html"
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "outlet": "Times of India",
+          "outlet": "Al Jazeera",
           "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/serious-adverse-events-linked-to-medical-devices-rise-2-7-times-in-five-years/articleshow/136972631.cms"
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "23 Dec 2026, 12:25 PM IST",
-      "brief": "Serious adverse events linked to medical devices rose from 808 in 2020 to 2,176 in 2025: Govt. Covered by Hindustan Times and Times of India.",
-      "image_credit": "Hindustan Times",
-      "image": "images/serious-adverse-events-linked-to-medical-devices-rose-from-8.jpg",
+      "published_at_ist": "23 Dec 2026, 12:51 PM IST",
+      "brief": "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire. World story — read it for the India impact. Covered by BBC World and Al Jazeera.",
+      "image_credit": "BBC World",
+      "image": "images/russian-air-strikes-kill-at-least-10-in-ukraine-on-eve-of-ch.jpg",
       "image_kind": "photo"
     },
     {
@@ -323,10 +324,111 @@
       "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 12:21 PM IST",
+      "published_at_ist": "23 Dec 2026, 12:45 PM IST",
       "brief": "Parliament Winter Session Day 3 LIVE updates: Lok Sabha witnesses first disruption-free Question Hour of this session. Covered by 4 outlets, including The Hindu and The Indian Express.",
-      "image_credit": "The Hindu",
       "image": "images/parliament-winter-session-day-3-live-updates-lok-sabha-witne.jpg",
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
+    },
+    {
+      "id": "philippines-gets-new-vice-president-as-congress-endorses-vet",
+      "headline": "Philippines gets new vice president as Congress endorses veteran senator vicente Sotto",
+      "summary": "",
+      "date": "2026-12-23",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/philippines-gets-new-vice-president-as-congress-endorses-veteran-senator-vicente-sotto/articleshow/136972613.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "23 Dec 2026, 12:40 PM IST",
+      "brief": "Philippines gets new vice president as Congress endorses veteran senator vicente Sotto. World story — read it for the India impact. Covered by The Hindu and Times of India.",
+      "image_credit": "The Hindu",
+      "image": "images/philippines-gets-new-vice-president-as-congress-endorses-vet.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "serious-adverse-events-linked-to-medical-devices-rose-from-8",
+      "headline": "Serious adverse events linked to medical devices rose from 808 in 2020 to 2,176 in 2025: Govt",
+      "summary": "",
+      "date": "2026-12-23",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/serious-adverse-events-linked-to-medical-devices-rose-from-808-in-2020-to-2-176-in-2025-govt-101797935879850.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/serious-adverse-events-linked-to-medical-devices-rise-2-7-times-in-five-years/articleshow/136972631.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "23 Dec 2026, 12:25 PM IST",
+      "brief": "Serious adverse events linked to medical devices rose from 808 in 2020 to 2,176 in 2025: Govt. Covered by Hindustan Times and Times of India.",
+      "image": "images/serious-adverse-events-linked-to-medical-devices-rose-from-8.jpg",
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
+    },
+    {
+      "id": "mahua-moitra-vs-yusuf-pathan-delhi-hc-refers-dispute-to-medi",
+      "headline": "Mahua Moitra vs Yusuf Pathan: Delhi HC refers dispute to mediation, urges 'complete restraint'",
+      "summary": "",
+      "date": "2026-12-23",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/delhi-high-court-refers-yusuf-pathans-defamation-suit-against-mahua-moitra-to-mediation-101798008127530.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/yusuf-pathan-files-defamation-suit-against-tmc-mp-mahua-moitra-over-traitor-remark-101797991712927.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/mahua-moitra-vs-yusuf-pathan-delhi-hc-refers-dispute-to-mediation-urges-complete-restraint/articleshow/136972268.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "23 Dec 2026, 12:20 PM IST",
+      "brief": "Mahua Moitra vs Yusuf Pathan: Delhi HC refers dispute to mediation, urges 'complete restraint'. Covered by Hindustan Times and Times of India.",
+      "image_credit": "Hindustan Times",
+      "image": "images/mahua-moitra-vs-yusuf-pathan-delhi-hc-refers-dispute-to-medi.jpg",
       "image_kind": "photo"
     },
     {
@@ -504,8 +606,8 @@
       "image_credit": "The Indian Express"
     },
     {
-      "id": "i-am-talking-about-the-car-udhayanidhi-stalin-s-double-meani",
-      "headline": "‘I am talking about the car’: Udhayanidhi Stalin's ‘double-meaning’ jibe at CM Vijay over MLA's SUV triggers backlash",
+      "id": "speech-misinterpreted-udhayanidhi-stalin-apologises-over-dou",
+      "headline": "'Speech misinterpreted': Udhayanidhi Stalin apologises over 'double-meaning' remarks, slams TVK's 'vulgar warriors'",
       "summary": "",
       "date": "2026-12-23",
       "scope": "india",
@@ -530,10 +632,10 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "23 Dec 2026, 11:45 AM IST",
-      "brief": "‘I am talking about the car’: Udhayanidhi Stalin's ‘double-meaning’ jibe at CM Vijay over MLA's SUV triggers backlash. Covered by Hindustan Times and Times of India.",
-      "image": "images/i-am-talking-about-the-car-udhayanidhi-stalin-s-double-meani.jpg",
-      "image_kind": "photo",
-      "image_credit": "Hindustan Times"
+      "brief": "'Speech misinterpreted': Udhayanidhi Stalin apologises over 'double-meaning' remarks, slams TVK's 'vulgar warriors'. Covered by Hindustan Times and Times of India.",
+      "image_credit": "Hindustan Times",
+      "image": "images/speech-misinterpreted-udhayanidhi-stalin-apologises-over-dou.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "punjabi-singer-actor-gippy-grewal-s-home-being-searched-by-p",
@@ -702,8 +804,8 @@
       "image_credit": "The Indian Express"
     },
     {
-      "id": "asansol-coal-mine-blast-live-rahul-gandhi-leaves-for-bengal-",
-      "headline": "Asansol coal mine blast LIVE: Rahul Gandhi leaves for Bengal to meet victims' families; security tightened",
+      "id": "26-miners-injured-in-explosion-at-underground-colliery-in-jh",
+      "headline": "26 miners injured in explosion at underground colliery in Jharkhand’s Dhanbad",
       "summary": "",
       "date": "2026-12-23",
       "scope": "india",
@@ -727,20 +829,14 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/india-news/26-miners-injured-in-explosion-at-underground-colliery-in-jharkhand-s-dhanbad-101797998446679.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/asansol-coal-mine-blast-live-updates-rahul-gandhi-bengal-visit-rescue-op-chinakuri-ecl-death-toll-trapped-workers-latest-101797986819897.html"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "23 Dec 2026, 11:05 AM IST",
-      "brief": "Asansol coal mine blast LIVE: Rahul Gandhi leaves for Bengal to meet victims' families; security tightened. Covered by 3 outlets, including The Hindu and NDTV.",
-      "image_credit": "The Hindu",
-      "image": "images/asansol-coal-mine-blast-live-rahul-gandhi-leaves-for-bengal-.jpg",
+      "brief": "26 miners injured in explosion at underground colliery in Jharkhand’s Dhanbad. Covered by 3 outlets, including The Hindu and NDTV.",
+      "image": "images/26-miners-injured-in-explosion-at-underground-colliery-in-jh.jpg",
       "image_kind": "photo"
     },
     {
@@ -985,7 +1081,8 @@
       "published_at_ist": "23 Dec 2026, 09:55 AM IST",
       "brief": "India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out. Covered by The Hindu and The Indian Express.",
       "image": "images/india-news-live-updates-19-december-2026-bengal-mine-blast-t.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "bid-to-defame-demolished-congress-shares-1982-the-hindu-news",
@@ -1128,9 +1225,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "23 Dec 2026, 09:29 AM IST",
       "brief": "India News Live Updates, 23 December 2026: PM Modi in Hapur today, Mohammed Shami likely to join rally amid RLD buzz. Covered by The Indian Express and Hindustan Times.",
-      "image_credit": "The Indian Express",
       "image": "images/india-news-live-updates-23-december-2026-pm-modi-in-hapur-to.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "The Indian Express"
     },
     {
       "id": "goons-won-again-kunal-kamra-cancels-mumbai-shows-after-shiv-",
@@ -1186,11 +1283,6 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/world-news/us-news/trump-signs-25-million-deal-to-buy-red-cross-headquarters-for-white-house-expansion-project-101797960706816.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold-101797918463601.html"
         }
       ],
       "source_count": 2,
@@ -1322,38 +1414,6 @@
       "image_credit": "The Hindu"
     },
     {
-      "id": "un-says-exceptional-el-nino-will-peak-in-january-then-remain",
-      "headline": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-      "summary": "",
-      "date": "2026-12-23",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/el-nino-to-peak-in-january-then-stay-strong-un/article71846380.ece"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "23 Dec 2026, 08:25 AM IST",
-      "brief": "UN says ‘exceptional’ El Nino will peak in January, then remain strong. World story — read it for the India impact. Covered by The Hindu and Al Jazeera.",
-      "image": "images/un-says-exceptional-el-nino-will-peak-in-january-then-remain.jpg",
-      "image_kind": "photo",
-      "image_credit": "The Hindu"
-    },
-    {
       "id": "madras-hc-strikes-down-job-quotas-for-several-christian-comm",
       "headline": "Madras HC strikes down job quotas for several Christian communities in Tamil Nadu",
       "summary": "",
@@ -1384,58 +1444,6 @@
       "image": "images/madras-hc-strikes-down-job-quotas-for-several-christian-comm.jpg",
       "image_kind": "photo",
       "image_credit": "The Hindu"
-    },
-    {
-      "id": "spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-",
-      "headline": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
-      "summary": "",
-      "date": "2026-12-23",
-      "scope": "world",
-      "topics": [
-        "world",
-        "science"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece"
-        },
-        {
-          "outlet": "BBC World",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC World",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/world-news/spacex-successfully-catches-booster-after-starship-flight-16-launch-12501391#publisher=newsstand"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/watch-spacex-catches-starship-rockets-booster-and-spacecraft-in-historic-first-ever-feat-101797970175218.html"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 07:49 AM IST",
-      "brief": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad. World story — read it for the India impact. Covered by 5 outlets, including The Hindu and BBC World.",
-      "image": "images/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "25-arrested-for-protest-against-eisenkot-s-government-in-isr",
@@ -1586,8 +1594,8 @@
       "image_credit": ""
     },
     {
-      "id": "karnataka-legislature-passes-resolution-rejecting-delimitati",
-      "headline": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests",
+      "id": "karnataka-assembly-rejects-delimitation-linked-constitution-",
+      "headline": "Karnataka assembly rejects delimitation-linked Constitution Amendment Bill",
       "summary": "",
       "date": "2026-12-23",
       "scope": "india",
@@ -1606,21 +1614,16 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/india-news/karnataka-assembly-rejects-delimitation-linked-constitution-amendment-bill-101797944615269.html"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "23 Dec 2026, 01:57 AM IST",
-      "brief": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests. Covered by The Hindu and Hindustan Times.",
-      "image": "images/karnataka-legislature-passes-resolution-rejecting-delimitati.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "Karnataka assembly rejects delimitation-linked Constitution Amendment Bill. Covered by The Hindu and Hindustan Times.",
+      "image_credit": "The Hindu",
+      "image": "images/karnataka-assembly-rejects-delimitation-linked-constitution-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "cyberattack-downs-india-meteorological-department-websites-f",
