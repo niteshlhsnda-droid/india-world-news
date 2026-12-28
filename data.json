@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 22:54 UTC",
+  "generated_at": "2026-12-28 23:24 UTC",
   "feeds_ok": 13,
   "feeds_failed": [
     "Google News — India",
@@ -33,7 +33,7 @@
       "items": 0,
       "undated_dropped": 0,
       "newest_ist": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — PTI",
@@ -72,7 +72,7 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 03:32 AM IST",
+      "newest_ist": "29 Dec 2026, 04:47 AM IST",
       "error": null
     },
     {
@@ -136,7 +136,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 03:07 AM IST",
+      "newest_ist": "29 Dec 2026, 04:26 AM IST",
       "error": null
     },
     {
@@ -144,7 +144,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 03:09 AM IST",
+      "newest_ist": "29 Dec 2026, 04:16 AM IST",
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 03:29 AM IST",
+      "newest_ist": "29 Dec 2026, 04:31 AM IST",
       "error": null
     },
     {
@@ -244,17 +244,17 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 04:24 AM IST",
-  "story_count": 24,
-  "india_count": 18,
-  "world_count": 6,
+  "generated_at_ist": "29 Dec 2026, 04:54 AM IST",
+  "story_count": 22,
+  "india_count": 17,
+  "world_count": 5,
   "method": "RSS (Google News + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; world stories flagged needs_india_angle",
   "stories": [
     {
       "id": "us-cuba-tensions-live-updates-trump-warns-cuba-with-cripplin",
       "headline": "US-Cuba Tensions Live Updates: Trump Warns Cuba With \"Crippling\" Attacks If It Retaliates To US Strikes",
       "summary": "",
-      "date": "2026-12-29",
+      "date": "2026-12-28",
       "scope": "india",
       "topics": [
         "india"
@@ -375,12 +375,32 @@
         {
           "outlet": "Al Jazeera",
           "type": "news",
+          "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
           "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss"
         },
         {
           "outlet": "The Hindu",
           "type": "news",
           "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece"
         },
         {
           "outlet": "The Indian Express",
@@ -391,6 +411,11 @@
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/world/us-cuba-tensions-trump-strike-attack-military-action-latest-11023847/"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/300-drones-russia-and-iran-why-trump-targeted-cubas-arsenal-12521697#publisher=newsstand"
         },
         {
           "outlet": "Hindustan Times",
@@ -408,14 +433,9 @@
           "url": "https://www.hindustantimes.com/world-news/us-news/the-us-strike-on-cuba-was-almost-certainly-a-violation-of-international-law-experts-say-101798483714951.html"
         },
         {
-          "outlet": "Al Jazeera",
+          "outlet": "BBC World",
           "type": "news",
-          "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece"
+          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "source_count": 6,
@@ -424,7 +444,8 @@
       "published_at_ist": "29 Dec 2026, 04:04 AM IST",
       "brief": "US-Cuba Tensions Live Updates: Trump Warns Cuba With \"Crippling\" Attacks If It Retaliates To US Strikes. Covered by 6 outlets, including The Hindu and The Indian Express.",
       "image": "images/us-cuba-tensions-live-updates-trump-warns-cuba-with-cripplin.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "what-to-know-about-rising-tensions-between-the-u-s-and-cuba",
@@ -455,7 +476,8 @@
       "published_at_ist": "29 Dec 2026, 01:58 AM IST",
       "brief": "What to know about rising tensions between the U.S. and Cuba. World story — read it for the India impact. Covered by The Hindu and BBC World.",
       "image": "images/what-to-know-about-rising-tensions-between-the-u-s-and-cuba.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "sheikh-hasina-s-first-public-appearance-in-2-years-to-failed",
@@ -817,7 +839,8 @@
       "published_at_ist": "29 Dec 2026, 01:58 AM IST",
       "brief": "Sheikh Hasina’s first public appearance in 2 years to failed return bid: Scenes from a tense day at Petrapole-Benapole border. Covered by 7 outlets, including The Hindu and BBC Asia.",
       "image": "images/sheikh-hasina-s-first-public-appearance-in-2-years-to-failed.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "putin-confirms-russian-missile-crossed-into-finland-last-wee",
@@ -869,7 +892,8 @@
       "published_at_ist": "29 Dec 2026, 01:50 AM IST",
       "brief": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident. World story — read it for the India impact. Covered by 4 outlets, including The Hindu and NDTV.",
       "image": "images/putin-confirms-russian-missile-crossed-into-finland-last-wee.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "parliament-winter-session-2026-highlights-adivasis-are-origi",
@@ -957,7 +981,8 @@
       "published_at_ist": "29 Dec 2026, 01:42 AM IST",
       "brief": "Rajya Sabha clears Delhi encroachment bill till 2030 as Ajay Maken flags 168-year backlog. Covered by 4 outlets, including The Hindu and The Indian Express.",
       "image": "images/rajya-sabha-clears-delhi-encroachment-bill-till-2030-as-ajay.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "armed-forces-fully-combat-ready-cuba-president-miguel-d-az-c",
@@ -1008,7 +1033,8 @@
       "published_at_ist": "29 Dec 2026, 01:14 AM IST",
       "brief": "'Armed forces fully combat-ready': Cuba president Miguel Díaz Canel after US strikes escalate tensions. World story — read it for the India impact. Covered by 3 outlets, including The Hindu and NDTV.",
       "image": "images/armed-forces-fully-combat-ready-cuba-president-miguel-d-az-c.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "bernie-sanders-what-do-they-know-that-we-don-t-know-post-goe",
@@ -1135,7 +1161,8 @@
       "published_at_ist": "29 Dec 2026, 12:20 AM IST",
       "brief": "Shami hits back at SP leader Azam Khan's ‘honour’ remark: ‘Look at yourself first’. Covered by NDTV and Hindustan Times.",
       "image": "images/shami-hits-back-at-sp-leader-azam-khan-s-honour-remark-look-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "who-is-namrata-patnaik-indian-origin-ceo-who-has-pleaded-gui",
@@ -1316,39 +1343,8 @@
       "published_at_ist": "28 Dec 2026, 10:17 PM IST",
       "brief": "Tamil Nadu all-party meeting, chaired by CM Vijay, adopts resolution against Mekedatu. Covered by The Hindu and Hindustan Times.",
       "image": "images/tamil-nadu-all-party-meeting-chaired-by-cm-vijay-adopts-reso.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "avalanche-orange-alert-issued-for-five-uttarakhand-districts",
-      "headline": "Avalanche orange alert issued for five Uttarakhand districts; snowfall disrupts life in Himachal",
-      "summary": "",
-      "date": "2026-12-28",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/orange-alert-issued-for-avalanches-in-5-uttarakhand-districts-till-tuesday-evening-101798471295655.html"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/avalanche-orange-alert-issued-for-five-uttarakhand-districts-snowfall-disrupts-life-in-himachal/articleshow/137113056.cms"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 08:51 PM IST",
-      "brief": "Avalanche orange alert issued for five Uttarakhand districts; snowfall disrupts life in Himachal. Covered by Hindustan Times and Times of India.",
-      "image": "images/avalanche-orange-alert-issued-for-five-uttarakhand-districts.jpg",
       "image_kind": "photo",
-      "image_credit": "Hindustan Times"
+      "image_credit": ""
     },
     {
       "id": "govt-flags-meta-s-automated-content-takedowns-on-facebook-an",
@@ -1425,58 +1421,6 @@
       "image_credit": "The Indian Express"
     },
     {
-      "id": "trump-still-lobbying-against-bill-restricting-china-chip-exp",
-      "headline": "Trump still lobbying against bill restricting China chip exports, says Taiwan attack now 'inevitable': Report",
-      "summary": "",
-      "date": "2026-12-28",
-      "scope": "world",
-      "topics": [
-        "world",
-        "economy"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-lets-china-ai-chip-restriction-bill-become-law-without-signing-warns-of-damage-to-us-china-ties-101798452048384.html"
-        },
-        {
-          "outlet": "BBC World",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-still-lobbying-against-bill-restricting-china-chip-exports-says-taiwan-attack-now-inevitable-report-101798402930230.html"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 03:36 PM IST",
-      "brief": "Trump still lobbying against bill restricting China chip exports, says Taiwan attack now 'inevitable': Report. World story — read it for the India impact. Covered by 4 outlets, including The Hindu and The Indian Express.",
-      "image": "images/trump-still-lobbying-against-bill-restricting-china-chip-exp.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "indian-courts-have-more-than-50-million-pending-cases-can-ai",
       "headline": "Indian courts have more than 50 million pending cases - can AI help?",
       "summary": "",
@@ -1506,7 +1450,8 @@
       "published_at_ist": "28 Dec 2026, 03:26 PM IST",
       "brief": "Indian courts have more than 50 million pending cases - can AI help? Covered by Hindustan Times and BBC Asia.",
       "image": "images/indian-courts-have-more-than-50-million-pending-cases-can-ai.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "highway-shut-flights-cancelled-tourists-stranded-as-heavy-sn",
@@ -1589,7 +1534,8 @@
       "published_at_ist": "28 Dec 2026, 07:19 AM IST",
       "brief": "10 pilgrims killed in road accident in Karnataka on Bengaluru-Mysuru highway. Covered by The Indian Express and Hindustan Times.",
       "image": "images/10-pilgrims-killed-in-road-accident-in-karnataka-on-bengalur.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "a-hooch-tragedy-claimed-42-lives-in-odisha-25-days-later-mai",
@@ -1626,7 +1572,8 @@
       "published_at_ist": "27 Dec 2026, 06:58 PM IST",
       "brief": "A hooch tragedy claimed 42 lives in Odisha. 25 days later, main accused nabbed in Ranchi. Covered by The Indian Express and Hindustan Times.",
       "image": "images/a-hooch-tragedy-claimed-42-lives-in-odisha-25-days-later-mai.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     }
   ]
 }
