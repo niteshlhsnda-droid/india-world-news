@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28 09:54 UTC",
-  "feeds_ok": 13,
+  "generated_at": "2026-12-28 10:24 UTC",
+  "feeds_ok": 12,
   "feeds_failed": [
     "Google News — India",
     "Google News — India (Hindi)",
@@ -9,6 +9,7 @@
     "Google News — India economy",
     "Google News — World",
     "India Today",
+    "Times of India — World",
     "PIB (official)",
     "MEA (official)",
     "ISRO (official)",
@@ -57,7 +58,7 @@
       "items": 0,
       "undated_dropped": 0,
       "newest_ist": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — World",
@@ -72,7 +73,7 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 02:53 PM IST",
+      "newest_ist": "28 Dec 2026, 03:37 PM IST",
       "error": null
     },
     {
@@ -80,7 +81,7 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 02:54 PM IST",
+      "newest_ist": "28 Dec 2026, 03:49 PM IST",
       "error": null
     },
     {
@@ -96,7 +97,7 @@
       "ok": true,
       "items": 200,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 12:48 PM IST",
+      "newest_ist": "28 Dec 2026, 03:40 PM IST",
       "error": null
     },
     {
@@ -104,7 +105,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 02:15 PM IST",
+      "newest_ist": "28 Dec 2026, 03:34 PM IST",
       "error": null
     },
     {
@@ -128,7 +129,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 02:51 PM IST",
+      "newest_ist": "28 Dec 2026, 03:26 PM IST",
       "error": null
     },
     {
@@ -136,7 +137,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 02:46 PM IST",
+      "newest_ist": "28 Dec 2026, 03:34 PM IST",
       "error": null
     },
     {
@@ -149,11 +150,11 @@
     },
     {
       "feed": "Times of India — World",
-      "ok": true,
-      "items": 20,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 03:10 PM IST",
-      "error": null
+      "newest_ist": null,
+      "error": "RemoteDisconnected: Remote end closed connection without response"
     },
     {
       "feed": "PIB (official)",
@@ -208,7 +209,7 @@
       "ok": true,
       "items": 22,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 03:23 PM IST",
+      "newest_ist": "28 Dec 2026, 03:41 PM IST",
       "error": null
     },
     {
@@ -224,7 +225,7 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 02:36 PM IST",
+      "newest_ist": "28 Dec 2026, 03:20 PM IST",
       "error": null
     },
     {
@@ -244,154 +245,21 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 03:24 PM IST",
-  "story_count": 18,
-  "india_count": 14,
-  "world_count": 4,
+  "generated_at_ist": "28 Dec 2026, 03:54 PM IST",
+  "story_count": 20,
+  "india_count": 15,
+  "world_count": 5,
   "method": "RSS (Google News + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; world stories flagged needs_india_angle",
   "stories": [
     {
-      "id": "what-to-know-about-rising-tensions-between-the-u-s-and-cuba",
-      "headline": "What to know about rising tensions between the U.S. and Cuba",
-      "summary": "",
-      "date": "2026-12-28",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece"
-        },
-        {
-          "outlet": "BBC World",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 03:23 PM IST",
-      "brief": "What to know about rising tensions between the U.S. and Cuba. World story — read it for the India impact. Covered by The Hindu and BBC World.",
-      "image_credit": "The Hindu",
-      "image": "images/what-to-know-about-rising-tensions-between-the-u-s-and-cuba.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "us-carries-out-strikes-on-cuba-destroys-havana-naval-shipyar",
-      "headline": "US carries out strikes on Cuba, destroys Havana naval shipyard; Trump warns against 'offensive move'",
-      "summary": "",
-      "date": "2026-12-28",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/world-news/us-cuba-tensions-live-updates-us-president-donald-trump-launches-strike-on-cuba-trump-claims-missile-programme-destroyed-12520615#publisher=newsstand"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/donald-trump-announces-military-strike-on-cuba-locked-and-loaded-and-ready-to-go-101798441843828.html"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/world/us-cuba-tensions-trump-strike-attack-military-action-latest-11023847/"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/world-news/trump-says-us-launched-strike-against-cuba-hit-havana-military-facility-12520510#publisher=newsstand"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-claims-cuba-has-missiles-and-drones-nationwide-says-us-has-chance-to-free-cuba-report-101798405134095.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-envoy-to-un-says-cuba-regime-shaky-isolated-as-trump-weighs-military-action-101798356011288.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/florida-official-calls-cuba-a-national-security-threat-as-trump-weighs-military-action-101798358851610.html"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/world/us/we-are-locked-and-loaded-trump-announces-us-strike-on-cuba-military-facility-naval-shipyard-destroyed/articleshow/137101301.cms"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/world/us/cuba-secretly-stockpiling-weapons-why-donald-trump-ordered-military-strikes/articleshow/137103124.cms"
-        },
-        {
-          "outlet": "BBC World",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/world/us-warship-spotted-off-cuba-trump-military-action-11022070/"
-        }
-      ],
-      "source_count": 7,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 03:00 PM IST",
-      "brief": "US carries out strikes on Cuba, destroys Havana naval shipyard; Trump warns against 'offensive move'. World story — read it for the India impact. Covered by 7 outlets, including The Hindu and NDTV.",
-      "image": "images/us-carries-out-strikes-on-cuba-destroys-havana-naval-shipyar.jpg",
-      "image_kind": "photo",
-      "image_credit": "Hindustan Times"
-    },
-    {
-      "id": "sheikh-hasina-bangladesh-return-news-live-country-liberated-",
-      "headline": "Sheikh Hasina Bangladesh Return News Live: ‘Country liberated by my father denied me entry’, Hasina vows Bangladesh return",
+      "id": "sheikh-hasina-s-first-public-appearance-in-2-years-to-failed",
+      "headline": "Sheikh Hasina’s first public appearance in 2 years to failed return bid: Scenes from a tense day at Petrapole-Benapole border",
       "summary": "",
       "date": "2026-12-28",
       "scope": "india",
       "topics": [
-        "india"
+        "india",
+        "defence"
       ],
       "needs_india_angle": false,
       "india_angle_in_headline": false,
@@ -409,7 +277,17 @@
         {
           "outlet": "The Hindu",
           "type": "news",
+          "url": "https://www.thehindu.com/news/international/sheikh-hasina-unsuccessful-attempt-to-return-to-bangladesh-december-28-latest-updates/article71864587.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
           "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece"
         },
         {
           "outlet": "The Hindu",
@@ -420,6 +298,11 @@
           "outlet": "The Hindu",
           "type": "news",
           "url": "https://www.thehindu.com/news/international/bangladesh-on-edge-amid-unrest-ahead-of-hasinas-planned-return/article71863151.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/bangladesh-sends-fresh-request-for-hasinas-extradition/article71863146.ece"
         },
         {
           "outlet": "The Hindu",
@@ -435,6 +318,11 @@
           "outlet": "The Hindu",
           "type": "news",
           "url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/sheikh-hasina-return-request-vikram-misri-india-sources-extradition-bangladesh-11023917/"
         },
         {
           "outlet": "The Indian Express",
@@ -474,6 +362,11 @@
         {
           "outlet": "The Indian Express",
           "type": "news",
+          "url": "https://indianexpress.com/article/world/sheikh-hasina-unlikely-attempt-another-bangladesh-return-son-sajeeb-wazed-11024100/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
           "url": "https://indianexpress.com/article/world/sheikh-hasina-return-bangladesh-india-extradition-letter-mea-awami-league-11022913/"
         },
         {
@@ -495,6 +388,11 @@
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/world/sheikh-hasina-bangladesh-return-when-why-december-2026-11020549/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/world/sheikh-hasina-homecoming-playbook-1981-2007-bangladesh-return-11020096/"
         },
         {
           "outlet": "The Indian Express",
@@ -664,6 +562,11 @@
         {
           "outlet": "Times of India",
           "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/hasina-wants-to-return-safety-fears-real-india-draws-line-on-extradition-sends-message-to-bangladesh/articleshow/137102986.cms"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
           "url": "https://timesofindia.indiatimes.com/india/bid-to-assassinate-sheikh-hasina-ahead-of-planned-bangladesh-return-bengal-cops-arrest-3-men-2-guns-recovered/articleshow/137096708.cms"
         },
         {
@@ -702,16 +605,6 @@
           "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-homecoming-updates/article71863834.ece"
         },
         {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/bangladesh-sends-fresh-request-for-hasinas-extradition/article71863146.ece"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/sheikh-hasina-return-request-vikram-misri-india-sources-extradition-bangladesh-11023917/"
-        },
-        {
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/india/sheikh-hasina-took-special-flight-from-delhi-to-kolkata-on-way-to-petrapole-border-in-a-chopper-11023533/"
@@ -744,11 +637,6 @@
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/world/sheikh-hasina-homecoming-playbook-1981-2007-bangladesh-return-11020096/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
           "url": "https://indianexpress.com/article/world/sajeeb-wazed-accuses-tarique-rahman-govt-blocking-sheikh-hasina-return-11018645/"
         },
         {
@@ -760,20 +648,241 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/india-news/hasina-in-bengal-to-spend-night-at-safe-house-before-heading-to-bangladesh-awami-league-leader-101798373310129.html"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/hasina-wants-to-return-safety-fears-real-india-draws-line-on-extradition-sends-message-to-bangladesh/articleshow/137102986.cms"
         }
       ],
       "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 02:54 PM IST",
-      "brief": "Sheikh Hasina Bangladesh Return News Live: ‘Country liberated by my father denied me entry’, Hasina vows Bangladesh return. Covered by 7 outlets, including The Hindu and The Indian Express.",
+      "published_at_ist": "28 Dec 2026, 03:49 PM IST",
+      "brief": "Sheikh Hasina’s first public appearance in 2 years to failed return bid: Scenes from a tense day at Petrapole-Benapole border. Covered by 7 outlets, including The Hindu and The Indian Express.",
       "image_credit": "The Hindu",
-      "image": "images/sheikh-hasina-bangladesh-return-news-live-country-liberated-.jpg",
+      "image": "images/sheikh-hasina-s-first-public-appearance-in-2-years-to-failed.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "what-to-know-about-rising-tensions-between-the-u-s-and-cuba",
+      "headline": "What to know about rising tensions between the U.S. and Cuba",
+      "summary": "",
+      "date": "2026-12-28",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece"
+        },
+        {
+          "outlet": "BBC World",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 03:41 PM IST",
+      "brief": "What to know about rising tensions between the U.S. and Cuba. World story — read it for the India impact. Covered by The Hindu and BBC World.",
+      "image": "images/what-to-know-about-rising-tensions-between-the-u-s-and-cuba.jpg",
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
+    },
+    {
+      "id": "us-strikes-cuba-live-updates-cuban-government-leader-says-ho",
+      "headline": "US Strikes Cuba Live Updates: Cuban government leader says ‘homeland or death, we shall overcome!’",
+      "summary": "",
+      "date": "2026-12-28",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/world/us-israel-iran-war-bangladesh-sheikh-hasina-return-live-updates-trump-warns-tehran-strike-hormuz-shipping-india-oil-prices-11023347/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 03:36 PM IST",
+      "brief": "US Strikes Cuba Live Updates: Cuban government leader says ‘homeland or death, we shall overcome!’. World story — read it for the India impact. Covered by The Hindu and The Indian Express.",
+      "image_credit": "The Hindu",
+      "image": "images/us-strikes-cuba-live-updates-cuban-government-leader-says-ho.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "indian-courts-have-more-than-50-million-pending-cases-can-ai",
+      "headline": "Indian courts have more than 50 million pending cases - can AI help?",
+      "summary": "",
+      "date": "2026-12-28",
+      "scope": "india",
+      "topics": [
+        "india",
+        "science"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/6575-million-pending-cases-in-high-courts-govt-tells-rajya-sabha-101798451790801.html"
+        },
+        {
+          "outlet": "BBC Asia",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 03:26 PM IST",
+      "brief": "Indian courts have more than 50 million pending cases - can AI help? Covered by Hindustan Times and BBC Asia.",
+      "image_credit": "Hindustan Times",
+      "image": "images/indian-courts-have-more-than-50-million-pending-cases-can-ai.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "parliament-winter-session-2026-live-updates-opposition-raise",
+      "headline": "Parliament Winter Session 2026 LIVE Updates: Opposition Raises Tribal Rights, Reservation Issues In Lok Sabha",
+      "summary": "",
+      "date": "2026-12-28",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-resume-today-lok-sabha-to-debate-tribal-rights-today-amid-government-opposition-12519941#publisher=newsstand"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/bjp-issues-3-line-whip-to-rajya-sabha-mps-ahead-of-discussion-on-tribal-issues-in-parliament-101798362656155.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/bjp-likely-to-field-only-tribal-mps-for-debate-on-adivasi-issues-in-both-houses-of-parliament-issues-whip-101798383031759.html"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 03:22 PM IST",
+      "brief": "Parliament Winter Session 2026 LIVE Updates: Opposition Raises Tribal Rights, Reservation Issues In Lok Sabha. Covered by NDTV and Hindustan Times.",
+      "image_credit": "Hindustan Times",
+      "image": "images/parliament-winter-session-2026-live-updates-opposition-raise.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "us-strikes-cuba-live-trump-says-not-looking-to-strike-cuba-a",
+      "headline": "US strikes Cuba LIVE: Trump says ‘not looking’ to strike Cuba again, releases footage of strikes by F-35s",
+      "summary": "",
+      "date": "2026-12-28",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/trump-says-us-launched-strike-against-cuba-hit-havana-military-facility-12520510#publisher=newsstand"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-attacks-cuba-live-updates-donald-trump-havana-naval-shipyard-drones-weapons-destroyed-miguel-diaz-canel-pete-hegseth-101798443699504.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/donald-trump-announces-military-strike-on-cuba-locked-and-loaded-and-ready-to-go-101798441843828.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-claims-cuba-has-missiles-and-drones-nationwide-says-us-has-chance-to-free-cuba-report-101798405134095.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-envoy-to-un-says-cuba-regime-shaky-isolated-as-trump-weighs-military-action-101798356011288.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-news/florida-official-calls-cuba-a-national-security-threat-as-trump-weighs-military-action-101798358851610.html"
+        },
+        {
+          "outlet": "BBC World",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/world/us-cuba-tensions-trump-strike-attack-military-action-latest-11023847/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/world/us-warship-spotted-off-cuba-trump-military-action-11022070/"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/us-cuba-tensions-live-updates-us-president-donald-trump-launches-strike-on-cuba-trump-claims-missile-programme-destroyed-12520615#publisher=newsstand"
+        }
+      ],
+      "source_count": 6,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "28 Dec 2026, 03:00 PM IST",
+      "brief": "US strikes Cuba LIVE: Trump says ‘not looking’ to strike Cuba again, releases footage of strikes by F-35s. World story — read it for the India impact. Covered by 6 outlets, including The Hindu and NDTV.",
+      "image_credit": "The Hindu",
+      "image": "images/us-strikes-cuba-live-trump-says-not-looking-to-strike-cuba-a.jpg",
       "image_kind": "photo"
     },
     {
@@ -967,9 +1076,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "28 Dec 2026, 01:39 PM IST",
       "brief": "PM Modi interacts with Bal Puraskar winners, urges them to learn about Sahibzadas' sacrifice. Covered by The Hindu and Times of India.",
-      "image_credit": "The Hindu",
       "image": "images/pm-modi-interacts-with-bal-puraskar-winners-urges-them-to-le.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
     },
     {
       "id": "nadda-accuses-opposition-of-hijacking-house-warns-of-retalia",
@@ -1095,11 +1204,6 @@
           "url": "https://timesofindia.indiatimes.com/india/meghalaya-coal-mine-blast-3-arrested-in-illegal-rat-hole-mining-case/articleshow/137096813.cms"
         },
         {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/india-news/3-arrested-in-meghalaya-coal-mine-blast-case-2-bodies-exhumed-in-assam-12519779#publisher=newsstand"
-        },
-        {
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/india-news/three-arrested-in-connection-with-meghalaya-coal-mine-blast-police-101798440041256.html"
@@ -1115,14 +1219,14 @@
           "url": "https://www.hindustantimes.com/india-news/bodies-taken-to-assam-after-meghalaya-coal-mine-blast-ndrf-national-disaster-response-force-search-operations-101798334568311.html"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "28 Dec 2026, 12:50 PM IST",
-      "brief": "Meghalaya mine explosion: Day later, area abandoned, officials probe in the dark. Covered by 4 outlets, including The Indian Express and Times of India.",
-      "image_credit": "The Indian Express",
+      "brief": "Meghalaya mine explosion: Day later, area abandoned, officials probe in the dark. Covered by 3 outlets, including The Indian Express and Times of India.",
       "image": "images/meghalaya-mine-explosion-day-later-area-abandoned-officials-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "The Indian Express"
     },
     {
       "id": "mumbai-based-saraswat-bank-temporarily-suspends-banking-serv",
@@ -1153,7 +1257,8 @@
       "published_at_ist": "28 Dec 2026, 12:39 PM IST",
       "brief": "Mumbai-based Saraswat Bank temporarily suspends banking services after cyber incident. Covered by The Hindu and Hindustan Times.",
       "image": "images/mumbai-based-saraswat-bank-temporarily-suspends-banking-serv.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "9-pilgrims-returning-from-tirupati-killed-in-suv-crash-on-be",
@@ -1198,9 +1303,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "28 Dec 2026, 12:00 PM IST",
       "brief": "9 pilgrims returning from Tirupati killed in SUV crash on Bengaluru-Mysuru highway. Covered by 3 outlets, including The Hindu and The Indian Express.",
-      "image_credit": "The Hindu",
       "image": "images/9-pilgrims-returning-from-tirupati-killed-in-suv-crash-on-be.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
     },
     {
       "id": "india-news-live-updates-27-december-2026-rti-activist-shot-d",
@@ -1233,38 +1338,6 @@
       "image": "images/india-news-live-updates-27-december-2026-rti-activist-shot-d.jpg",
       "image_kind": "photo",
       "image_credit": "The Hindu"
-    },
-    {
-      "id": "parliament-winter-session-2026-live-updates-lok-sabha-to-deb",
-      "headline": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Debate Tribal Rights Today Amid Government-Opposition Face-Off",
-      "summary": "",
-      "date": "2026-12-28",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/kiren-rijiju-lok-sabha-tribal-issues-parliament-debate-stalemate-opposition-congress-11016164/"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-resume-today-lok-sabha-to-debate-tribal-rights-today-amid-government-opposition-12519941#publisher=newsstand"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 11:13 AM IST",
-      "brief": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Debate Tribal Rights Today Amid Government-Opposition Face-Off. Covered by The Indian Express and NDTV.",
-      "image": "images/parliament-winter-session-2026-live-updates-lok-sabha-to-deb.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "highway-shut-flights-cancelled-tourists-stranded-as-heavy-sn",
