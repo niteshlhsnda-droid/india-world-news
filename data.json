@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28 10:24 UTC",
-  "feeds_ok": 12,
+  "generated_at": "2026-12-28 10:54 UTC",
+  "feeds_ok": 13,
   "feeds_failed": [
     "Google News — India",
     "Google News — India (Hindi)",
@@ -9,7 +9,6 @@
     "Google News — India economy",
     "Google News — World",
     "India Today",
-    "Times of India — World",
     "PIB (official)",
     "MEA (official)",
     "ISRO (official)",
@@ -58,7 +57,7 @@
       "items": 0,
       "undated_dropped": 0,
       "newest_ist": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — World",
@@ -73,7 +72,7 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 03:37 PM IST",
+      "newest_ist": "28 Dec 2026, 04:07 PM IST",
       "error": null
     },
     {
@@ -129,7 +128,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 03:26 PM IST",
+      "newest_ist": "28 Dec 2026, 04:16 PM IST",
       "error": null
     },
     {
@@ -137,7 +136,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 03:34 PM IST",
+      "newest_ist": "28 Dec 2026, 04:03 PM IST",
       "error": null
     },
     {
@@ -145,16 +144,16 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 01:53 PM IST",
+      "newest_ist": "28 Dec 2026, 04:04 PM IST",
       "error": null
     },
     {
       "feed": "Times of India — World",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 20,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "error": "RemoteDisconnected: Remote end closed connection without response"
+      "newest_ist": "28 Dec 2026, 03:39 PM IST",
+      "error": null
     },
     {
       "feed": "PIB (official)",
@@ -209,7 +208,7 @@
       "ok": true,
       "items": 22,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 03:41 PM IST",
+      "newest_ist": "28 Dec 2026, 03:58 PM IST",
       "error": null
     },
     {
@@ -217,7 +216,7 @@
       "ok": true,
       "items": 17,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 12:41 PM IST",
+      "newest_ist": "28 Dec 2026, 04:02 PM IST",
       "error": null
     },
     {
@@ -225,7 +224,7 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 03:20 PM IST",
+      "newest_ist": "28 Dec 2026, 03:59 PM IST",
       "error": null
     },
     {
@@ -245,12 +244,44 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 03:54 PM IST",
-  "story_count": 20,
-  "india_count": 15,
+  "generated_at_ist": "28 Dec 2026, 04:24 PM IST",
+  "story_count": 22,
+  "india_count": 17,
   "world_count": 5,
   "method": "RSS (Google News + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; world stories flagged needs_india_angle",
   "stories": [
+    {
+      "id": "no-response-yet-priyanka-gandhi-vadra-says-congress-awaiting",
+      "headline": "‘No response yet’: Priyanka Gandhi Vadra says Congress awaiting SP’s response to its seat wishlist for UP polls",
+      "summary": "",
+      "date": "2026-12-28",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/no-response-yet-were-waiting-priyanka-gandhi-on-congress-list-given-to-sp-over-up-seats-101798446765161.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/6-days-no-response-priyanka-gandhi-says-she-is-yet-to-hear-from-akhilesh-on-congress-up-seat-list/articleshow/137106209.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 04:04 PM IST",
+      "brief": "‘No response yet’: Priyanka Gandhi Vadra says Congress awaiting SP’s response to its seat wishlist for UP polls. Covered by Hindustan Times and Times of India.",
+      "image_credit": "Hindustan Times",
+      "image": "images/no-response-yet-priyanka-gandhi-vadra-says-congress-awaiting.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "sheikh-hasina-s-first-public-appearance-in-2-years-to-failed",
       "headline": "Sheikh Hasina’s first public appearance in 2 years to failed return bid: Scenes from a tense day at Petrapole-Benapole border",
@@ -492,7 +523,7 @@
         {
           "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/bsf-tightens-security-at-petrapole-border-amid-sheikh-hasina-return-speculation-on-december-28-101798333698871.html"
+          "url": "https://www.hindustantimes.com/world-news/after-failed-return-bid-hasinas-son-says-she-is-unlikely-to-try-again-until-government-changes-101798451471851.html"
         },
         {
           "outlet": "Hindustan Times",
@@ -653,10 +684,90 @@
       "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 03:49 PM IST",
+      "published_at_ist": "28 Dec 2026, 04:03 PM IST",
       "brief": "Sheikh Hasina’s first public appearance in 2 years to failed return bid: Scenes from a tense day at Petrapole-Benapole border. Covered by 7 outlets, including The Hindu and The Indian Express.",
-      "image_credit": "The Hindu",
       "image": "images/sheikh-hasina-s-first-public-appearance-in-2-years-to-failed.jpg",
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
+    },
+    {
+      "id": "winter-session-of-parliament-day-5-live-bjp-accuses-oppositi",
+      "headline": "Winter Session of Parliament Day 5 LIVE: BJP accuses Opposition of 'ignoring tribals'; Congress says 'tribals worse under Modi'",
+      "summary": "",
+      "date": "2026-12-28",
+      "scope": "india",
+      "topics": [
+        "india",
+        "sport"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/parliament-session-live-updates-tribal-adivasi-issues-debate-bjp-congress-lok-sabha-rajya-sabha-pm-modi-rahul-gandhi-101798427753069.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/winter-session-bjp-to-take-on-congress-in-parliament-riding-wave-of-success/articleshow/137093340.cms"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "28 Dec 2026, 04:01 PM IST",
+      "brief": "Winter Session of Parliament Day 5 LIVE: BJP accuses Opposition of 'ignoring tribals'; Congress says 'tribals worse under Modi'. Covered by 3 outlets, including The Hindu and Hindustan Times.",
+      "image_credit": "The Hindu",
+      "image": "images/winter-session-of-parliament-day-5-live-bjp-accuses-oppositi.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "us-strikes-cuba-live-cuba-condemns-us-attack-as-unjustified-",
+      "headline": "US strikes Cuba LIVE: Cuba condemns US attack as unjustified ‘aggression’, violation of international law",
+      "summary": "",
+      "date": "2026-12-28",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/world/us-israel-iran-war-bangladesh-sheikh-hasina-return-live-updates-trump-warns-tehran-strike-hormuz-shipping-india-oil-prices-11023347/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-attacks-cuba-live-updates-donald-trump-havana-naval-shipyard-drones-weapons-destroyed-miguel-diaz-canel-pete-hegseth-101798443699504.html"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "28 Dec 2026, 03:59 PM IST",
+      "brief": "US strikes Cuba LIVE: Cuba condemns US attack as unjustified ‘aggression’, violation of international law. World story — read it for the India impact. Covered by 4 outlets, including The Hindu and The Indian Express.",
+      "image_credit": "The Hindu",
+      "image": "images/us-strikes-cuba-live-cuba-condemns-us-attack-as-unjustified-.jpg",
       "image_kind": "photo"
     },
     {
@@ -685,80 +796,15 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 03:41 PM IST",
+      "published_at_ist": "28 Dec 2026, 03:58 PM IST",
       "brief": "What to know about rising tensions between the U.S. and Cuba. World story — read it for the India impact. Covered by The Hindu and BBC World.",
       "image": "images/what-to-know-about-rising-tensions-between-the-u-s-and-cuba.jpg",
       "image_kind": "photo",
       "image_credit": "The Hindu"
     },
     {
-      "id": "us-strikes-cuba-live-updates-cuban-government-leader-says-ho",
-      "headline": "US Strikes Cuba Live Updates: Cuban government leader says ‘homeland or death, we shall overcome!’",
-      "summary": "",
-      "date": "2026-12-28",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/world/us-israel-iran-war-bangladesh-sheikh-hasina-return-live-updates-trump-warns-tehran-strike-hormuz-shipping-india-oil-prices-11023347/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 03:36 PM IST",
-      "brief": "US Strikes Cuba Live Updates: Cuban government leader says ‘homeland or death, we shall overcome!’. World story — read it for the India impact. Covered by The Hindu and The Indian Express.",
-      "image_credit": "The Hindu",
-      "image": "images/us-strikes-cuba-live-updates-cuban-government-leader-says-ho.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "indian-courts-have-more-than-50-million-pending-cases-can-ai",
-      "headline": "Indian courts have more than 50 million pending cases - can AI help?",
-      "summary": "",
-      "date": "2026-12-28",
-      "scope": "india",
-      "topics": [
-        "india",
-        "science"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/6575-million-pending-cases-in-high-courts-govt-tells-rajya-sabha-101798451790801.html"
-        },
-        {
-          "outlet": "BBC Asia",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 03:26 PM IST",
-      "brief": "Indian courts have more than 50 million pending cases - can AI help? Covered by Hindustan Times and BBC Asia.",
-      "image_credit": "Hindustan Times",
-      "image": "images/indian-courts-have-more-than-50-million-pending-cases-can-ai.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "parliament-winter-session-2026-live-updates-opposition-raise",
-      "headline": "Parliament Winter Session 2026 LIVE Updates: Opposition Raises Tribal Rights, Reservation Issues In Lok Sabha",
+      "id": "meghalaya-mine-explosion-day-later-area-abandoned-officials-",
+      "headline": "Meghalaya mine explosion: Day later, area abandoned, officials probe in the dark",
       "summary": "",
       "date": "2026-12-28",
       "scope": "india",
@@ -766,171 +812,47 @@
         "india"
       ],
       "needs_india_angle": false,
-      "india_angle_in_headline": true,
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-resume-today-lok-sabha-to-debate-tribal-rights-today-amid-government-opposition-12519941#publisher=newsstand"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/bjp-issues-3-line-whip-to-rajya-sabha-mps-ahead-of-discussion-on-tribal-issues-in-parliament-101798362656155.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/bjp-likely-to-field-only-tribal-mps-for-debate-on-adivasi-issues-in-both-houses-of-parliament-issues-whip-101798383031759.html"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 03:22 PM IST",
-      "brief": "Parliament Winter Session 2026 LIVE Updates: Opposition Raises Tribal Rights, Reservation Issues In Lok Sabha. Covered by NDTV and Hindustan Times.",
-      "image_credit": "Hindustan Times",
-      "image": "images/parliament-winter-session-2026-live-updates-opposition-raise.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "us-strikes-cuba-live-trump-says-not-looking-to-strike-cuba-a",
-      "headline": "US strikes Cuba LIVE: Trump says ‘not looking’ to strike Cuba again, releases footage of strikes by F-35s",
-      "summary": "",
-      "date": "2026-12-28",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
       "india_angle_in_headline": false,
       "sources": [
         {
           "outlet": "The Hindu",
           "type": "news",
-          "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/world-news/trump-says-us-launched-strike-against-cuba-hit-havana-military-facility-12520510#publisher=newsstand"
+          "url": "https://www.thehindu.com/news/national/other-states/reports-from-assam-put-the-death-toll-at-18-as-rescue-workers-continue-search-operation-for-the-third-successive-day-pressure-groups-and-activists-demand-independent-probe/article71864518.ece"
         },
         {
           "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-attacks-cuba-live-updates-donald-trump-havana-naval-shipyard-drones-weapons-destroyed-miguel-diaz-canel-pete-hegseth-101798443699504.html"
+          "url": "https://www.hindustantimes.com/india-news/three-arrested-in-connection-with-meghalaya-coal-mine-blast-police-101798440041256.html"
         },
         {
           "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/donald-trump-announces-military-strike-on-cuba-locked-and-loaded-and-ready-to-go-101798441843828.html"
+          "url": "https://www.hindustantimes.com/india-news/3-arrested-in-meghalaya-illegal-coal-mine-blast-case-accused-confess-police-101798441771145.html"
         },
         {
-          "outlet": "Hindustan Times",
+          "outlet": "Times of India",
           "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-claims-cuba-has-missiles-and-drones-nationwide-says-us-has-chance-to-free-cuba-report-101798405134095.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-envoy-to-un-says-cuba-regime-shaky-isolated-as-trump-weighs-military-action-101798356011288.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/us-news/florida-official-calls-cuba-a-national-security-threat-as-trump-weighs-military-action-101798358851610.html"
-        },
-        {
-          "outlet": "BBC World",
-          "type": "news",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece"
+          "url": "https://timesofindia.indiatimes.com/india/meghalaya-coal-mine-blast-3-arrested-in-illegal-rat-hole-mining-case/articleshow/137096813.cms"
         },
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/world/us-cuba-tensions-trump-strike-attack-military-action-latest-11023847/"
+          "url": "https://indianexpress.com/article/india/meghalaya-rat-hole-coal-mine-explosion-east-jaintia-hills-trapped-workers-11021041/"
         },
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/world/us-warship-spotted-off-cuba-trump-military-action-11022070/"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/world-news/us-cuba-tensions-live-updates-us-president-donald-trump-launches-strike-on-cuba-trump-claims-missile-programme-destroyed-12520615#publisher=newsstand"
-        }
-      ],
-      "source_count": 6,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 03:00 PM IST",
-      "brief": "US strikes Cuba LIVE: Trump says ‘not looking’ to strike Cuba again, releases footage of strikes by F-35s. World story — read it for the India impact. Covered by 6 outlets, including The Hindu and NDTV.",
-      "image_credit": "The Hindu",
-      "image": "images/us-strikes-cuba-live-trump-says-not-looking-to-strike-cuba-a.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "singapore-charges-megaspeed-over-alleged-transfer-of-161-8-m",
-      "headline": "Singapore charges Megaspeed over alleged transfer of $161.8 million Nvidia servers",
-      "summary": "",
-      "date": "2026-12-28",
-      "scope": "world",
-      "topics": [
-        "world"
-      ],
-      "needs_india_angle": true,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://www.ndtv.com/world-news/singapore-charges-megaspeed-over-diversion-of-nvidia-ai-chips-to-china-12521026#publisher=newsstand"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-101798444273852.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/singapore-charges-megaspeed-over-alleged-transfer-of-161-8-million-nvidia-servers-101798432314583.html"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+          "url": "https://indianexpress.com/article/india/meghalaya-thangsko-mine-explosion-sit-probe-assam-casualties-11021815/"
         }
       ],
       "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 02:46 PM IST",
-      "brief": "Singapore charges Megaspeed over alleged transfer of $161.8 million Nvidia servers. World story — read it for the India impact. Covered by 4 outlets, including The Hindu and NDTV.",
-      "image": "images/singapore-charges-megaspeed-over-alleged-transfer-of-161-8-m.jpg",
+      "published_at_ist": "28 Dec 2026, 03:53 PM IST",
+      "brief": "Meghalaya mine explosion: Day later, area abandoned, officials probe in the dark. Covered by 4 outlets, including The Hindu and Hindustan Times.",
+      "image": "images/meghalaya-mine-explosion-day-later-area-abandoned-officials-.jpg",
       "image_kind": "photo",
-      "image_credit": "Al Jazeera"
+      "image_credit": "The Indian Express"
     },
     {
       "id": "trump-still-lobbying-against-bill-restricting-china-chip-exp",
@@ -988,6 +910,11 @@
         {
           "outlet": "Hindustan Times",
           "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-lets-china-ai-chip-restriction-bill-become-law-without-signing-warns-of-damage-to-us-china-ties-101798452048384.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
           "url": "https://www.hindustantimes.com/world-news/us-news/trump-calls-federal-reserve-nation-s-most-dangerous-enemy-renews-demand-for-lowest-interest-101798408403363.html"
         },
         {
@@ -1009,11 +936,246 @@
       "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 02:40 PM IST",
+      "published_at_ist": "28 Dec 2026, 03:36 PM IST",
       "brief": "Trump still lobbying against bill restricting China chip exports, says Taiwan attack now 'inevitable': Report. World story — read it for the India impact. Covered by 6 outlets, including The Hindu and Al Jazeera.",
       "image": "images/trump-still-lobbying-against-bill-restricting-china-chip-exp.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "india-news-live-updates-28-december-2026-centre-introduces-t",
+      "headline": "India News Live Updates, 28 December 2026: Centre introduces three bills to amend design, trademark, GI laws",
+      "summary": "",
+      "date": "2026-12-28",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/india-news-live-updates-28-december-2026-delhi-rain-aqi-mumbai-lucknow-weather-parliament-winter-session-breaking-news-11023568/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/three-bills-to-amend-laws-on-designs-trademarks-gis-introduced-in-rajya-sabha-101798451916511.html"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/parliament-winter-session-gst-bills-delhi-laws-anti-doping-amendment-2026-11015504/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 03:28 PM IST",
+      "brief": "India News Live Updates, 28 December 2026: Centre introduces three bills to amend design, trademark, GI laws. Covered by The Indian Express and Hindustan Times.",
+      "image_credit": "The Indian Express",
+      "image": "images/india-news-live-updates-28-december-2026-centre-introduces-t.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "indian-courts-have-more-than-50-million-pending-cases-can-ai",
+      "headline": "Indian courts have more than 50 million pending cases - can AI help?",
+      "summary": "",
+      "date": "2026-12-28",
+      "scope": "india",
+      "topics": [
+        "india",
+        "science"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/6575-million-pending-cases-in-high-courts-govt-tells-rajya-sabha-101798451790801.html"
+        },
+        {
+          "outlet": "BBC Asia",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 03:26 PM IST",
+      "brief": "Indian courts have more than 50 million pending cases - can AI help? Covered by Hindustan Times and BBC Asia.",
+      "image": "images/indian-courts-have-more-than-50-million-pending-cases-can-ai.jpg",
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
+    },
+    {
+      "id": "parliament-winter-session-2026-live-updates-opposition-raise",
+      "headline": "Parliament Winter Session 2026 LIVE Updates: Opposition Raises Tribal Rights, Reservation Issues In Lok Sabha",
+      "summary": "",
+      "date": "2026-12-28",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": true,
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-resume-today-lok-sabha-to-debate-tribal-rights-today-amid-government-opposition-12519941#publisher=newsstand"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/bjp-issues-3-line-whip-to-rajya-sabha-mps-ahead-of-discussion-on-tribal-issues-in-parliament-101798362656155.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/bjp-likely-to-field-only-tribal-mps-for-debate-on-adivasi-issues-in-both-houses-of-parliament-issues-whip-101798383031759.html"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 03:22 PM IST",
+      "brief": "Parliament Winter Session 2026 LIVE Updates: Opposition Raises Tribal Rights, Reservation Issues In Lok Sabha. Covered by NDTV and Hindustan Times.",
+      "image": "images/parliament-winter-session-2026-live-updates-opposition-raise.jpg",
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
+    },
+    {
+      "id": "us-carries-out-strikes-on-cuba-destroys-havana-naval-shipyar",
+      "headline": "US carries out strikes on Cuba, destroys Havana naval shipyard; Trump warns against 'offensive move'",
+      "summary": "",
+      "date": "2026-12-28",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/trump-says-us-launched-strike-against-cuba-hit-havana-military-facility-12520510#publisher=newsstand"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/donald-trump-announces-military-strike-on-cuba-locked-and-loaded-and-ready-to-go-101798441843828.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-claims-cuba-has-missiles-and-drones-nationwide-says-us-has-chance-to-free-cuba-report-101798405134095.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/world/us/we-are-locked-and-loaded-trump-announces-us-strike-on-cuba-military-facility-naval-shipyard-destroyed/articleshow/137101301.cms"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/world/us/cuba-secretly-stockpiling-weapons-why-donald-trump-ordered-military-strikes/articleshow/137103124.cms"
+        },
+        {
+          "outlet": "BBC World",
+          "type": "news",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/world/us-cuba-tensions-trump-strike-attack-military-action-latest-11023847/"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/us-cuba-tensions-live-updates-us-president-donald-trump-launches-strike-on-cuba-trump-claims-missile-programme-destroyed-12520615#publisher=newsstand"
+        }
+      ],
+      "source_count": 7,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "28 Dec 2026, 03:00 PM IST",
+      "brief": "US carries out strikes on Cuba, destroys Havana naval shipyard; Trump warns against 'offensive move'. World story — read it for the India impact. Covered by 7 outlets, including The Hindu and NDTV.",
+      "image": "images/us-carries-out-strikes-on-cuba-destroys-havana-naval-shipyar.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "singapore-charges-megaspeed-over-alleged-transfer-of-161-8-m",
+      "headline": "Singapore charges Megaspeed over alleged transfer of $161.8 million Nvidia servers",
+      "summary": "",
+      "date": "2026-12-28",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://www.ndtv.com/world-news/singapore-charges-megaspeed-over-diversion-of-nvidia-ai-chips-to-china-12521026#publisher=newsstand"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-101798444273852.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/singapore-charges-megaspeed-over-alleged-transfer-of-161-8-million-nvidia-servers-101798432314583.html"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "28 Dec 2026, 02:46 PM IST",
+      "brief": "Singapore charges Megaspeed over alleged transfer of $161.8 million Nvidia servers. World story — read it for the India impact. Covered by 4 outlets, including The Hindu and NDTV.",
+      "image": "images/singapore-charges-megaspeed-over-alleged-transfer-of-161-8-m.jpg",
+      "image_kind": "photo",
+      "image_credit": "Al Jazeera"
     },
     {
       "id": "farmers-time-should-be-spent-in-fields-not-govt-offices-piyu",
@@ -1145,8 +1307,8 @@
       "image_credit": "The Hindu"
     },
     {
-      "id": "flight-operations-suspended-at-srinagar-airport-for-third-da",
-      "headline": "Flight operations suspended at Srinagar airport for third day amid heavy snow",
+      "id": "highway-shut-flights-cancelled-tourists-stranded-as-heavy-sn",
+      "headline": "Highway shut, flights cancelled, tourists stranded as heavy snowfall blankets Jammu and Kashmir; Videos",
       "summary": "",
       "date": "2026-12-28",
       "scope": "india",
@@ -1165,68 +1327,36 @@
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/india/flight-operations-suspended-at-srinagar-airport-for-third-day-amid-heavy-snow-11023760/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 01:04 PM IST",
-      "brief": "Flight operations suspended at Srinagar airport for third day amid heavy snow. Covered by The Hindu and The Indian Express.",
-      "image": "images/flight-operations-suspended-at-srinagar-airport-for-third-da.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "meghalaya-mine-explosion-day-later-area-abandoned-officials-",
-      "headline": "Meghalaya mine explosion: Day later, area abandoned, officials probe in the dark",
-      "summary": "",
-      "date": "2026-12-28",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/meghalaya-thangsko-mine-explosion-sit-probe-assam-casualties-11021815/"
         },
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/india/meghalaya-rat-hole-coal-mine-explosion-east-jaintia-hills-trapped-workers-11021041/"
+          "url": "https://indianexpress.com/article/india/flights-srinagar-airport-cancelled-snow-blankets-kashmir-11020610/"
         },
         {
-          "outlet": "Times of India",
+          "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://timesofindia.indiatimes.com/india/meghalaya-coal-mine-blast-3-arrested-in-illegal-rat-hole-mining-case/articleshow/137096813.cms"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/three-arrested-in-connection-with-meghalaya-coal-mine-blast-police-101798440041256.html"
+          "url": "https://indianexpress.com/article/india/delhi-airport-dense-fog-flight-cancelled-delayed-indigo-air-india-advisory-11018880/"
         },
         {
           "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/3-arrested-in-meghalaya-illegal-coal-mine-blast-case-accused-confess-police-101798441771145.html"
+          "url": "https://www.hindustantimes.com/india-news/highway-shut-flights-cancelled-tourists-stranded-as-heavy-snowfall-blankets-jammu-and-kashmir-videos-101798380275610.html"
         },
         {
-          "outlet": "Hindustan Times",
+          "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/bodies-taken-to-assam-after-meghalaya-coal-mine-blast-ndrf-national-disaster-response-force-search-operations-101798334568311.html"
+          "url": "https://indianexpress.com/article/india/all-flights-from-srinagar-airport-jammu-and-kashmir-cancelled-on-saturday-due-to-adverse-weather-11021504/"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 12:50 PM IST",
-      "brief": "Meghalaya mine explosion: Day later, area abandoned, officials probe in the dark. Covered by 3 outlets, including The Indian Express and Times of India.",
-      "image": "images/meghalaya-mine-explosion-day-later-area-abandoned-officials-.jpg",
+      "published_at_ist": "28 Dec 2026, 01:04 PM IST",
+      "brief": "Highway shut, flights cancelled, tourists stranded as heavy snowfall blankets Jammu and Kashmir; Videos. Covered by 3 outlets, including The Hindu and The Indian Express.",
+      "image": "images/highway-shut-flights-cancelled-tourists-stranded-as-heavy-sn.jpg",
       "image_kind": "photo",
-      "image_credit": "The Indian Express"
+      "image_credit": ""
     },
     {
       "id": "mumbai-based-saraswat-bank-temporarily-suspends-banking-serv",
@@ -1338,48 +1468,6 @@
       "image": "images/india-news-live-updates-27-december-2026-rti-activist-shot-d.jpg",
       "image_kind": "photo",
       "image_credit": "The Hindu"
-    },
-    {
-      "id": "highway-shut-flights-cancelled-tourists-stranded-as-heavy-sn",
-      "headline": "Highway shut, flights cancelled, tourists stranded as heavy snowfall blankets Jammu and Kashmir; Videos",
-      "summary": "",
-      "date": "2026-12-27",
-      "scope": "india",
-      "topics": [
-        "india"
-      ],
-      "needs_india_angle": false,
-      "india_angle_in_headline": false,
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/all-flights-from-srinagar-airport-jammu-and-kashmir-cancelled-on-saturday-due-to-adverse-weather-11021504/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/flights-srinagar-airport-cancelled-snow-blankets-kashmir-11020610/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/india/delhi-airport-dense-fog-flight-cancelled-delayed-indigo-air-india-advisory-11018880/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/india-news/highway-shut-flights-cancelled-tourists-stranded-as-heavy-snowfall-blankets-jammu-and-kashmir-videos-101798380275610.html"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 08:42 PM IST",
-      "brief": "Highway shut, flights cancelled, tourists stranded as heavy snowfall blankets Jammu and Kashmir; Videos. Covered by The Indian Express and Hindustan Times.",
-      "image": "images/highway-shut-flights-cancelled-tourists-stranded-as-heavy-sn.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "a-hooch-tragedy-claimed-42-lives-in-odisha-25-days-later-mai",
