@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 15:55 UTC",
+  "generated_at": "2026-12-29 16:25 UTC",
   "feeds_ok": 13,
   "feeds_failed": [
     "Google News — India",
@@ -57,7 +57,7 @@
       "items": 0,
       "undated_dropped": 0,
       "newest_ist": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — World",
@@ -72,7 +72,7 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 09:24 PM IST",
+      "newest_ist": "29 Dec 2026, 09:52 PM IST",
       "error": null
     },
     {
@@ -88,7 +88,7 @@
       "ok": true,
       "items": 200,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 09:05 PM IST",
+      "newest_ist": "29 Dec 2026, 09:19 PM IST",
       "error": null
     },
     {
@@ -128,7 +128,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:37 PM IST",
+      "newest_ist": "29 Dec 2026, 09:17 PM IST",
       "error": null
     },
     {
@@ -144,7 +144,7 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:39 PM IST",
+      "newest_ist": "29 Dec 2026, 09:42 PM IST",
       "error": null
     },
     {
@@ -206,9 +206,9 @@
     {
       "feed": "BBC World",
       "ok": true,
-      "items": 26,
+      "items": 27,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:57 PM IST",
+      "newest_ist": "29 Dec 2026, 08:32 PM IST",
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:37 PM IST",
+      "newest_ist": "29 Dec 2026, 09:23 PM IST",
       "error": null
     },
     {
@@ -244,12 +244,75 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 09:25 PM IST",
-  "story_count": 26,
-  "india_count": 20,
-  "world_count": 6,
+  "generated_at_ist": "29 Dec 2026, 09:55 PM IST",
+  "story_count": 29,
+  "india_count": 22,
+  "world_count": 7,
   "method": "RSS (Google News + direct outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; world stories flagged needs_india_angle",
   "stories": [
+    {
+      "id": "3-workers-killed-as-granite-block-falls-on-them-in-andhra-pr",
+      "headline": "3 workers killed as granite block falls on them in Andhra Pradesh quarry: Police",
+      "summary": "",
+      "date": "2026-12-29",
+      "scope": "india",
+      "topics": [
+        "india",
+        "defence"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/three-workers-killed-as-granite-block-falls-on-them-in-prakasam-quarry/article71869681.ece"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/india-news/3-workers-killed-as-granite-block-falls-on-them-in-andhra-pradesh-quarry-police-101798516250474.html"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "29 Dec 2026, 09:26 PM IST",
+      "brief": "3 workers killed as granite block falls on them in Andhra Pradesh quarry: Police. Covered by The Hindu and Hindustan Times.",
+      "image": "images/3-workers-killed-as-granite-block-falls-on-them-in-andhra-pr.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "watch-buried-under-10-feet-of-snow-for-4-days-man-rescued-al",
+      "headline": "Watch: Buried under 10 feet of snow for 4 days, man rescued alive near J&amp;K's Drass",
+      "summary": "",
+      "date": "2026-12-29",
+      "scope": "india",
+      "topics": [
+        "india"
+      ],
+      "needs_india_angle": false,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/india/ladakh-avalanche-rescue-drass-srinagar-leh-highway-11025973/"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/india/watch-buried-under-10-feet-of-snow-for-4-days-man-rescued-alive-from-minamarg-avalanche/articleshow/137140691.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "29 Dec 2026, 09:19 PM IST",
+      "brief": "Watch: Buried under 10 feet of snow for 4 days, man rescued alive near J&amp;K's Drass. Covered by The Indian Express and Times of India.",
+      "image": "images/watch-buried-under-10-feet-of-snow-for-4-days-man-rescued-al.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "google-faces-data-breach-says-code-of-two-gemini-ai-models-s",
       "headline": "Google faces data breach, says code of two Gemini AI models stolen in cyberattack",
@@ -284,9 +347,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "29 Dec 2026, 09:04 PM IST",
       "brief": "Google faces data breach, says code of two Gemini AI models stolen in cyberattack. World story — read it for the India impact. Covered by NDTV and Hindustan Times.",
-      "image_credit": "Hindustan Times",
       "image": "images/google-faces-data-breach-says-code-of-two-gemini-ai-models-s.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Hindustan Times"
     },
     {
       "id": "u-s-strikes-cuba-from-india-to-france-how-the-world-has-reac",
@@ -371,9 +434,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "29 Dec 2026, 09:03 PM IST",
       "brief": "U.S. strikes Cuba: From India to France, how the world has reacted to American attack. Covered by 5 outlets, including The Hindu and The Indian Express.",
-      "image_credit": "The Hindu",
       "image": "images/u-s-strikes-cuba-from-india-to-france-how-the-world-has-reac.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "The Hindu"
     },
     {
       "id": "awami-league-office-in-dhaka-vandalised-set-on-fire-after-bu",
@@ -409,11 +472,6 @@
           "url": "https://indianexpress.com/article/world/sheikh-hasina-return-bangladesh-mea-travel-documents-140-awami-league-leaders-flights-dhaka-11018259/"
         },
         {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/world/bangladesh-awami-league-leaders-kolkata-dhaka-flights-sheikh-hasina-11017001/"
-        },
-        {
           "outlet": "NDTV",
           "type": "news",
           "url": "https://www.ndtv.com/india-news/sheikh-hasina-wanted-to-return-to-bangladesh-but-wasnt-allowed-centre-12526871#publisher=newsstand"
@@ -447,11 +505,6 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/world-news/17-killed-100-injured-in-bangladesh-violence-amid-sheikh-hasina-s-return-bid-101798525763497.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/world-news/history-cant-be-erased-with-bulldozers-sheikh-hasina-s-party-on-awami-league-office-demolition-in-dhaka-101798519488196.html"
         },
         {
           "outlet": "Hindustan Times",
@@ -646,11 +699,6 @@
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/world/bangladesh-india-ties-hasina-return-3-awami-league-suspect-arrested-kolkata-at-dhaka-airport-11022287/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
           "url": "https://indianexpress.com/article/world/bangladesh-tightens-border-security-arrest-plan-for-hasina-return-from-india-11022284/"
         },
         {
@@ -702,6 +750,11 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/opinion/who-really-wants-hasina-back-in-dhaka-101798556861700.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/history-cant-be-erased-with-bulldozers-sheikh-hasina-s-party-on-awami-league-office-demolition-in-dhaka-101798519488196.html"
         },
         {
           "outlet": "BBC World",
@@ -1091,6 +1144,11 @@
         {
           "outlet": "Hindustan Times",
           "type": "news",
+          "url": "https://www.hindustantimes.com/world-news/us-attacks-cuba-live-updates-trump-havana-naval-shipyard-destroyed-miguel-diaz-canel-pete-hegseth-drone-strikes-protest-101798513794677.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
           "url": "https://www.hindustantimes.com/world-news/us-news/may-have-to-get-them-out-ourselves-us-officials-worried-about-diplomats-in-cuba-as-ties-nosedive-after-donald-trumps-strike-101798510620068.html"
         }
       ],
@@ -1125,18 +1183,13 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/india-news/7-killed-in-gunfire-in-manipur-s-kamjong-district-says-police-official-101798471194134.html"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "type": "news",
-          "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "29 Dec 2026, 07:37 PM IST",
-      "brief": "Militants from Myanmar may have killed seven Nagas, Manipur deputy CM says. Covered by 3 outlets, including The Indian Express and Hindustan Times.",
+      "brief": "Militants from Myanmar may have killed seven Nagas, Manipur deputy CM says. Covered by The Indian Express and Hindustan Times.",
       "image": "images/militants-from-myanmar-may-have-killed-seven-nagas-manipur-d.jpg",
       "image_kind": "photo",
       "image_credit": "The Indian Express"
@@ -1382,6 +1435,37 @@
       "image_credit": ""
     },
     {
+      "id": "stop-the-wars-cristiano-ronaldo-makes-peace-plea-hours-after",
+      "headline": "'Stop the wars': Cristiano Ronaldo makes peace plea hours after US Cuba strikes",
+      "summary": "",
+      "date": "2026-12-29",
+      "scope": "world",
+      "topics": [
+        "world"
+      ],
+      "needs_india_angle": true,
+      "india_angle_in_headline": false,
+      "sources": [
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/please-the-big-leaders-stop-the-wars-cristiano-ronaldo-pleads-for-global-peace-in-2027-amid-us-strikes-on-cuba/articleshow/137139551.cms"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "type": "news",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "29 Dec 2026, 06:24 PM IST",
+      "brief": "'Stop the wars': Cristiano Ronaldo makes peace plea hours after US Cuba strikes. World story — read it for the India impact. Covered by Times of India and Al Jazeera.",
+      "image": "images/stop-the-wars-cristiano-ronaldo-makes-peace-plea-hours-after.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "they-don-t-want-alliance-akhilesh-yadav-s-envelope-explanati",
       "headline": "‘They don’t want alliance’: Akhilesh Yadav's 'envelope' explanation and a warning to SP-Congress leaders",
       "summary": "",
@@ -1511,9 +1595,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "29 Dec 2026, 11:25 AM IST",
       "brief": "Tamil Nadu sailor killed after drone strikes vessel carrying 17 Indian seafarers near UAE. Covered by 3 outlets, including The Indian Express and NDTV.",
-      "image_credit": "The Indian Express",
       "image": "images/tamil-nadu-sailor-killed-after-drone-strikes-vessel-carrying.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "The Indian Express"
     },
     {
       "id": "rajya-sabha-passes-bill-to-boost-rail-safety-provide-legal-f",
